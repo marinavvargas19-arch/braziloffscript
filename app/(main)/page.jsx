@@ -59,6 +59,8 @@ const COPY = {
 };
 
 export const metadata = {
+  title: { absolute: "Brazil Off Script — Tailor-Made Brazil Travel Agency, Planned by Locals" },
+  description: "Brazil Off Script is a local travel agency designing private, tailor-made trips across Brazil — Rio, Bahia, the Amazon, Pantanal, Lençóis Maranhenses, Iguaçu and more. Real Brazil, curated for you.",
   alternates: { canonical: "/", languages: homeLanguages },
 };
 

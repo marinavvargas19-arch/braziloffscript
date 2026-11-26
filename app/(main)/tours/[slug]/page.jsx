@@ -1,3 +1,4 @@
+import { JsonLd, tourDescription, tourTitle, tripLd } from "@/lib/seo";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Container } from "@/components/ui/section";
@@ -110,7 +111,7 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }) {
   const { slug } = await params;
   const t = resolveTour(slug, EN, "en");
-  return { title: t ? t.title : "Journey", description: t?.blurb, alternates: { canonical: `/tours/${slug}`, languages: languageAlternates(`/tours/${slug}`) } };
+  return { title: t ? tourTitle(t, "en") : "Journey", description: tourDescription(t, "en"), alternates: { canonical: `/tours/${slug}`, languages: languageAlternates(`/tours/${slug}`) } };
 }
 
 export async function TourRoutePage({ params, locale = "en" }) {
@@ -153,6 +154,7 @@ export async function TourRoutePage({ params, locale = "en" }) {
         </div>
       </Container>
 
+      <JsonLd data={tripLd(tour, localePath(`/tours/${slug}`, locale), locale)}/>
       <TourPageContent tour={tour} cat={cat} dayPlanBase={dayPlanBase} locale={locale}/>
     </>
   );

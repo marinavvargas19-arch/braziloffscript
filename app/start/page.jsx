@@ -1,9 +1,10 @@
+import { pageMeta } from "@/lib/seo";
 import { languageAlternates } from "@/lib/i18n";
 import Link from "next/link";
 import { ArrowLeft, ArrowRight, MapPin, Sparkles } from "lucide-react";
 import { IMG, SITE } from "@/lib/data";
 
-export const metadata = { title: "Start your journey — Brazil Off Script", alternates: { canonical: "/start", languages: languageAlternates("/start") } };
+export const metadata = { ...pageMeta("start", "en"), alternates: { canonical: "/start", languages: languageAlternates("/start") } };
 
 export default function StartPage() {
   return (

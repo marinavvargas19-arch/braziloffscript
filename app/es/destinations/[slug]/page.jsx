@@ -1,4 +1,5 @@
 import { languageAlternates } from "@/lib/i18n";
+import { destinationTitle } from "@/lib/seo";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArrowRight } from "lucide-react";
@@ -15,7 +16,8 @@ export async function generateMetadata({ params }) {
   const { slug } = await params;
   const destination = DESTINATIONS.find(item => item.slug === slug);
   return {
-    title: destination?.name || "Destino",
+    title: destination ? destinationTitle(slug, destination.name, "es") : "Destino",
+    description: destination?.blurb,
     alternates: { canonical: `/es/destinations/${slug}`, languages: languageAlternates(`/destinations/${slug}`) },
   };
 }

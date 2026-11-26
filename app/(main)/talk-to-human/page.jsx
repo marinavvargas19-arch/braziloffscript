@@ -1,8 +1,9 @@
+import { pageMeta } from "@/lib/seo";
 import { languageAlternates } from "@/lib/i18n";
 import ContactClient from "@/components/contact-client";
 
 export const metadata = {
-  title: "Talk to a local expert — Brazil Off Script",
+  ...pageMeta("talk", "en"),
   alternates: {
     canonical: "/talk-to-human",
     languages: languageAlternates("/talk-to-human"),

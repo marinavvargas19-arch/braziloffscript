@@ -1,8 +1,9 @@
+import { pageMeta } from "@/lib/seo";
 import { languageAlternates } from "@/lib/i18n";
 import QuizDiscoveryClient from "@/components/quiz-discovery-client";
 
 export const metadata = {
-  title: "¿Qué Brasil te está llamando?",
+  ...pageMeta("quizDiscovery", "es"),
   alternates: { canonical: "/es/quiz-discovery", languages: languageAlternates("/quiz-discovery") },
 };
 

@@ -1,8 +1,9 @@
+import { pageMeta } from "@/lib/seo";
 import { languageAlternates } from "@/lib/i18n";
 import JourneysList from "@/components/journeys-list";
 
 export const metadata = {
-  title: "Nuestros viajes",
+  ...pageMeta("journeys", "es"),
   alternates: { canonical: "/es/journeys", languages: languageAlternates("/journeys") },
 };
 

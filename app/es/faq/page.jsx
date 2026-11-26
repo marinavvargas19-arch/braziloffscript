@@ -1,4 +1,6 @@
+import { pageMeta } from "@/lib/seo";
 import { languageAlternates } from "@/lib/i18n";
+import { JsonLd, faqLd } from "@/lib/seo";
 import { Mail, Phone } from "lucide-react";
 import { Container } from "@/components/ui/section";
 import { Accordion } from "@/components/ui/accordion";
@@ -6,13 +8,14 @@ import { Button } from "@/components/ui/button";
 import { FAQS, SITE } from "@/lib/data-es";
 
 export const metadata = {
-  title: "Preguntas frecuentes",
+  ...pageMeta("faq", "es"),
   alternates: { canonical: "/es/faq", languages: languageAlternates("/faq") },
 };
 
 export default function FaqPage() {
   return (
     <>
+      <JsonLd data={faqLd(FAQS)}/>
       <section className="bg-paper border-b border-line">
         <Container className="py-12">
           <div className="text-[11px] tracking-[.22em] uppercase font-semibold text-terra mb-3">Preguntas frecuentes</div>

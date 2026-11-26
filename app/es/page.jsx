@@ -6,7 +6,7 @@ export default function SpanishHomePage() {
 }
 
 export const metadata = {
-  title: "Viajes a medida por Brasil",
+  title: "Agencia de viajes a medida por Brasil",
   description: "Descubre Brasil con viajes privados y a medida, diseñados por expertos locales.",
   alternates: {
     canonical: "/es",

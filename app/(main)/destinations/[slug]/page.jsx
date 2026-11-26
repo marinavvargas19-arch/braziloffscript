@@ -1,4 +1,5 @@
 import { languageAlternates } from "@/lib/i18n";
+import { destinationTitle } from "@/lib/seo";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArrowRight } from "lucide-react";
@@ -16,7 +17,7 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }) {
   const { slug } = await params;
   const d = DESTINATIONS.find((x) => x.slug === slug);
-  return { title: d ? d.name : "Destination", alternates: { canonical: `/destinations/${slug}`, languages: languageAlternates(`/destinations/${slug}`) } };
+  return { title: d ? destinationTitle(slug, d.name, "en") : "Destination", description: d?.blurb, alternates: { canonical: `/destinations/${slug}`, languages: languageAlternates(`/destinations/${slug}`) } };
 }
 
 export default async function DestinationPage({ params }) {

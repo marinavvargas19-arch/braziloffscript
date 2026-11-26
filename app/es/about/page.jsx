@@ -1,3 +1,4 @@
+import { pageMeta } from "@/lib/seo";
 import { languageAlternates } from "@/lib/i18n";
 import { Container, SectionHead } from "@/components/ui/section";
 import { NewsletterBand } from "@/components/layout/newsletter";
@@ -5,7 +6,7 @@ import { Button } from "@/components/ui/button";
 import { Sparkles, Users, Compass, Heart, Shield, Phone, ArrowRight } from "lucide-react";
 
 export const metadata = {
-  title: "Sobre nosotros — Brazil Off Script",
+  ...pageMeta("about", "es"),
   alternates: { canonical: "/es/about", languages: languageAlternates("/about") },
 };
 
