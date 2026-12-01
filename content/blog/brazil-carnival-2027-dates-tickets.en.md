@@ -2,7 +2,7 @@
 
 *The dates to know, how to buy Sambódromo tickets and which Carnival to choose.*
 
-::photo sambodromo
+::photo carnivalbsb
 
 **Brazil's Carnival 2027 runs from Saturday, February 6, to Tuesday, February 9**, ending on Ash Wednesday, February 10. In Rio de Janeiro, the main samba-school parades at the Sambódromo take place on **February 7, 8 and 9**, with the Champions' Parade on **Saturday, February 13**. Grandstand tickets start at **R$ 250 per night**. In Salvador, the official street party runs from **February 4 to 9**.
 

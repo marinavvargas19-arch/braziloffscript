@@ -2,7 +2,7 @@
 
 *Le date da segnare, come comprare i biglietti per il Sambódromo e quale carnevale scegliere.*
 
-::photo sambodromo
+::photo carnivalbsb
 
 **Il Carnevale in Brasile 2027 va da sabato 6 a martedì 9 febbraio** e finisce il mercoledì delle Ceneri, il 10 febbraio. A Rio de Janeiro le grandi sfilate delle scuole di samba al Sambódromo si tengono il **7, 8 e 9 febbraio**, con la Sfilata delle Campionesse **sabato 13 febbraio**. I posti in tribuna partono da **250 reais a serata**. A Salvador la festa ufficiale per le strade va dal **4 al 9 febbraio**.
 
