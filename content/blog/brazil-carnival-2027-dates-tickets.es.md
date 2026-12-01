@@ -2,7 +2,7 @@
 
 *Las fechas clave, cómo comprar entradas para el Sambódromo y qué Carnaval elegir.*
 
-::photo rio
+::photo sambodromo
 
 **El Carnaval de Brasil 2027 va del sábado 6 al martes 9 de febrero** y termina el Miércoles de Ceniza, 10 de febrero. En Río de Janeiro, los desfiles principales del Sambódromo son el **7, 8 y 9 de febrero**, y el Desfile de las Campeonas, el **sábado 13**. Las entradas a las gradas cuestan desde **R$ 250 por noche**. En Salvador, la fiesta oficial va del **4 al 9 de febrero**.
 

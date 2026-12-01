@@ -2,7 +2,7 @@
 
 *As datas, como comprar ingressos para a Sapucaí e qual Carnaval escolher.*
 
-::photo rio
+::photo sambodromo
 
 **O Carnaval 2027 vai do sábado, 6 de fevereiro, à terça-feira, 9 de fevereiro**, e termina na Quarta-feira de Cinzas, dia 10. No Rio, os desfiles do Grupo Especial na Sapucaí acontecem em **7, 8 e 9 de fevereiro**, com o Desfile das Campeãs no **sábado, 13**. Arquibancadas a partir de **R$ 250 por noite**. Em Salvador, a festa oficial vai de **4 a 9 de fevereiro**.
 
