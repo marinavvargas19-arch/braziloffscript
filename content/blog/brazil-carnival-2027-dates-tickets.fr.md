@@ -2,7 +2,7 @@
 
 *Les dates à retenir, comment acheter ses billets pour le Sambódromo et quel carnaval choisir.*
 
-::photo sambodromo
+::photo carnivalbsb
 
 **Le carnaval du Brésil 2027 a lieu du samedi 6 au mardi 9 février**, et se termine le mercredi des Cendres, le 10 février. À Rio de Janeiro, les grands défilés des écoles de samba au Sambódromo ont lieu les **7, 8 et 9 février**, et le défilé des Champions le **samedi 13 février**. Les places en tribune commencent à **250 reais par soirée**. À Salvador, la fête officielle dans les rues va du **4 au 9 février**.
 
