@@ -8,6 +8,7 @@ import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
 import { NewsletterBand } from "@/components/layout/newsletter";
+import { destinationFacts } from "@/lib/destination-facts";
 import { DESTINATIONS, CATEGORIES, TOURS, DESTINATION_HIGHLIGHTS, IMG } from "@/lib/data";
 
 export function generateStaticParams() {
@@ -28,6 +29,7 @@ export default async function DestinationPage({ params }) {
   if (!d) return notFound();
   const cat = CATEGORIES.find(c=>c.slug===d.category);
   const highlights = DESTINATION_HIGHLIGHTS[d.slug] || [];
+  const facts = destinationFacts(d.slug, "en");
   const relatedTours = TOURS.filter(t => t.category===d.category || t.regions.some(r=>r.toLowerCase().includes(d.name.split(" ")[0].toLowerCase()))).slice(0,3);
 
   return (
@@ -59,8 +61,8 @@ export default async function DestinationPage({ params }) {
       <section className="bg-paper border-b border-line">
         <Container className="py-6 grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
           {[
-            {stat:"4–9", v:"recommended days"},
-            {stat:"Apr–Oct", v:"best season"},
+            {stat:facts.days, v:"recommended days"},
+            {stat:facts.season, v:"best season"},
             {stat:"Tailor-made", v:"every itinerary"},
             {stat:cat.name, v:"Collection"},
           ].map((s,i)=>(
@@ -78,10 +80,10 @@ export default async function DestinationPage({ params }) {
             <div className="text-[11px] tracking-[.22em] uppercase font-semibold text-terra mb-3">Why here</div>
             <h2 className="font-serif text-[clamp(28px,3.4vw,44px)] leading-tight text-ink">A region that rewards travelers who slow down.</h2>
             <p className="mt-5 text-ink-soft text-[16.5px] leading-relaxed">
-              {d.name} is one of the most photographed corners of Brazil — and one of the most misunderstood. Beyond the postcards, there&apos;s a daily rhythm: family-run kitchens, river-side mornings, music that begins as background and ends as the entire room. We design trips that find that rhythm.
+              {facts.intro}
             </p>
             <p className="mt-4 text-ink-soft text-[16.5px] leading-relaxed">
-              Every itinerary is shaped privately with one of our local experts who lives, eats, and works in the region — not a remote desk.
+              {facts.note}
             </p>
           </div>
           <div className="md:col-span-7 grid grid-cols-3 gap-2.5">
