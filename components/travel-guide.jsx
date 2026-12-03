@@ -10,18 +10,20 @@ function Inline({ text }) {
     part.startsWith('**') ? <strong key={i}>{part.slice(2, -2)}</strong> :
     part.startsWith('*') ? <em key={i}>{part.slice(1, -1)}</em> : part);
 }
-export function Photo({ id, locale = 'en', hero = false, compact = false }) {
+export function Photo({ id, locale = 'en', hero = false, compact = false, eager = false, ratio, bare = false }) {
   const photo = blogPhotos[id];
   if (!photo) throw new Error(`Unknown blog photo: ${id}`);
   const [caption, alt] = blogPhotoText(id, locale);
+  // Card thumbnails skip the caption, but licences that require attribution (CC) always keep the credit.
+  const needsCredit = photo.credit && /^CC/.test(photo.credit.license);
   return <figure className={styles.photo}>
     <img src={`/blog/optimized/${id}-960.webp`}
       srcSet={[640, 960, 1600].map(w => `/blog/optimized/${id}-${w}.webp ${w}w`).join(', ')}
-      sizes={hero ? '(max-width: 1240px) 100vw, 1200px' : compact ? '(max-width: 639px) 100vw, (max-width: 1023px) 45vw, 400px' : '(max-width: 1023px) 100vw, 820px'}
+      sizes={hero ? '(max-width: 800px) 100vw, 760px' : compact ? '(max-width: 639px) 100vw, (max-width: 1023px) 45vw, 520px' : '(max-width: 1023px) 100vw, 700px'}
       alt={alt} width={1600} height={1067}
-      loading={hero ? 'eager' : 'lazy'} fetchPriority={hero ? 'high' : undefined} decoding="async"
-      style={hero ? { aspectRatio: '2 / 1' } : undefined} />
-    <figcaption>{caption}{photo.credit && <> · <a href={photo.credit.source}>{photo.credit.name}</a> · <a href={photo.credit.url}>{photo.credit.license}</a> · {blogCopy[locale].adapted}</>}</figcaption>
+      loading={hero || eager ? 'eager' : 'lazy'} fetchPriority={hero ? 'high' : undefined} decoding="async"
+      style={ratio ? { aspectRatio: ratio } : hero ? { aspectRatio: '16 / 10' } : undefined} />
+    {(!bare || needsCredit) && <figcaption>{!bare && caption}{photo.credit && (!bare || needsCredit) && <>{!bare && ' · '}<a href={photo.credit.source}>{photo.credit.name}</a> · <a href={photo.credit.url}>{photo.credit.license}</a> · {blogCopy[locale].adapted}</>}</figcaption>}
   </figure>;
 }
 
@@ -55,33 +57,51 @@ export function blogMetadata(locale = 'en') {
 }
 
 function AuthorLine({ article }) {
-  return <div className="flex items-center gap-3 text-sm mt-7">
-    <img src="/marina-vargas-avatar.jpg" width={48} height={48} alt="Marina Vargas" className="w-12 h-12 object-cover rounded-full" />
+  return <div className="flex items-center justify-center gap-3 text-sm mt-5 text-left">
+    <img src="/marina-vargas-avatar.jpg" width={40} height={40} alt="Marina Vargas" className="w-10 h-10 object-cover rounded-full" />
     <div><a href="#author" className="font-semibold underline decoration-line underline-offset-4">Marina Vargas</a><div className="text-muted text-xs mt-1">{blogCopy[article.locale].founder}</div></div>
-    <span className="hidden sm:block ml-auto text-muted text-xs">{article.readMinutes} {blogCopy[article.locale].readTime}</span>
+    <span className="hidden sm:block text-muted text-xs border-l border-line pl-3 ml-1">{article.readMinutes} {blogCopy[article.locale].readTime}</span>
   </div>;
+}
+
+function Divider({ children, as: Tag = 'p' }) {
+  return <div className="flex items-center gap-5 text-center"><span className="flex-1 h-px bg-line" aria-hidden="true" />
+    <Tag className="text-[11px] uppercase tracking-[.24em] text-ink-soft font-semibold">{children}</Tag>
+    <span className="flex-1 h-px bg-line" aria-hidden="true" /></div>;
+}
+
+function PostCard({ article, locale, ratio, featured = false, eager = false, className = '' }) {
+  const href = blogPath(article.slug, locale);
+  return <article className={`${styles.card} text-center ${className}`}>
+    <Link href={href} aria-label={article.title} className="block"><Photo id={article.cover} locale={locale} compact bare ratio={ratio} eager={eager} /></Link>
+    <p className="text-[10.5px] uppercase tracking-[.2em] text-terra-d font-bold mt-4">{article.category}</p>
+    <h2 className={`font-serif leading-[1.2] mt-2 mx-auto ${featured ? 'text-[26px] max-w-[30ch]' : 'text-[20px] max-w-[26ch]'}`}><Link href={href} className="hover:text-leaf">{article.title}</Link></h2>
+    {featured && <p className={`${styles.clamp3} text-ink-soft text-[14.5px] leading-relaxed mt-2 max-w-[52ch] mx-auto`}>{article.description}</p>}
+  </article>;
 }
 
 export function BlogHome({ locale = 'en' }) {
   const copy = blogCopy[locale];
   const posts = articles.map(a => getArticle(a.slug, locale));
-  return <div lang={LANGUAGES[locale].tag} className="max-w-[1240px] mx-auto px-5 sm:px-8 py-12 sm:py-20">
-    <div className="text-terra-d uppercase tracking-[.24em] text-xs font-bold">{copy.journal}</div>
-    <div className="grid md:grid-cols-[1.2fr_1fr] gap-6 md:gap-16 items-end mt-5 pb-10 border-b border-line">
-      <h1 className="font-serif text-[clamp(44px,6vw,76px)] leading-[.98] text-ink">{copy.heading}</h1>
-      <p className="text-ink-soft leading-relaxed max-w-md">{copy.intro}</p>
+  const [featured, left, right, ...rest] = posts;
+  return <div lang={LANGUAGES[locale].tag} className="max-w-[1160px] mx-auto px-5 sm:px-8 pt-12 sm:pt-16 pb-16">
+    <header className="text-center max-w-[620px] mx-auto">
+      <p className="text-terra-d uppercase tracking-[.24em] text-[11px] font-bold">{copy.journal}</p>
+      <h1 className="font-serif text-[clamp(30px,3.2vw,40px)] leading-[1.15] text-ink mt-3">{copy.heading}</h1>
+      <p className="text-ink-soft text-[15px] leading-relaxed mt-3">{copy.intro}</p>
+    </header>
+    <div className="mt-12"><Divider>{copy.latest}</Divider></div>
+    <div className="grid gap-x-7 gap-y-10 mt-8 md:grid-cols-[1fr_2fr_1fr] items-start">
+      {left && <PostCard article={left} locale={locale} ratio="4 / 5" eager className="order-2 md:order-1" />}
+      {featured && <PostCard article={featured} locale={locale} ratio="5 / 4" featured eager className="order-1 md:order-2" />}
+      {right && <PostCard article={right} locale={locale} ratio="4 / 5" eager className="order-3" />}
     </div>
-    <div className="space-y-14 mt-10">
-      {posts.map((article, i) => <article key={article.slug} className="grid md:grid-cols-[1.25fr_1fr] gap-8 md:gap-12 items-center">
-        <Link href={blogPath(article.slug, locale)} aria-label={article.title} className="block"><Photo id={article.cover} locale={locale} hero={i === 0} /></Link>
-        <div><p className="text-xs uppercase tracking-[.18em] text-terra-d font-bold">{article.category}</p>
-          <h2 className="font-serif text-[clamp(32px,4vw,46px)] leading-[1.08] mt-4"><Link href={blogPath(article.slug, locale)} className="hover:text-leaf">{article.title}</Link></h2>
-          <p className="text-ink-soft leading-relaxed mt-5">{article.description}</p>
-          <p className="text-xs text-muted mt-5">Marina Vargas · {article.readMinutes} {copy.readTime}</p>
-          <Link href={blogPath(article.slug, locale)} className="inline-flex items-center gap-5 mt-7 py-3 border-b border-ink font-semibold text-sm">{copy.read} <span aria-hidden="true">↗</span></Link>
-        </div>
-      </article>)}
-    </div>
+    {rest.length > 0 && <>
+      <div className="mt-14"><Divider>{copy.more}</Divider></div>
+      <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-x-7 gap-y-10 mt-8">
+        {rest.map(article => <PostCard key={article.slug} article={article} locale={locale} ratio="4 / 5" />)}
+      </div>
+    </>}
   </div>;
 }
 
@@ -140,19 +160,19 @@ export default function TravelGuide({ article }) {
     image: [`${BLOG_ORIGIN}/blog/brazil-travel-guide-og.jpg`],
     articleBody: blocks.filter(b => !b.startsWith('::')).join('\n\n').replace(/^[#>]+ /gm, '').replace(/\*/g, ''),
   };
-  return <article lang={LANGUAGES[locale].tag} className={`${styles.article} max-w-[1240px] mx-auto px-5 sm:px-8 pt-8 sm:pt-12 pb-20`}>
+  return <article lang={LANGUAGES[locale].tag} className={`${styles.article} max-w-[1080px] mx-auto px-5 sm:px-8 pt-6 sm:pt-8 pb-16`}>
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema).replace(/</g, '\\u003c') }} />
     <nav aria-label={copy.breadcrumb} className="text-xs text-muted flex gap-3"><Link href={localePath('/',locale)}>{copy.home}</Link><span aria-hidden="true">/</span><Link href={blogPath('',locale)}>Blog</Link><span aria-hidden="true">/</span><span>{article.category}</span></nav>
-    <header className="max-w-[900px] mx-auto mt-10 sm:mt-14">
-      <p className="text-terra-d uppercase tracking-[.22em] text-xs font-bold mb-5">{article.category}</p>
-      <h1 className="font-serif text-[clamp(40px,5.5vw,72px)] leading-[1.02] tracking-[-.02em]">{article.title}</h1>
-      <p className="font-serif italic text-[24px] sm:text-[28px] leading-snug text-ink-soft mt-6">{subtitle}</p>
+    <header className="max-w-[760px] mx-auto mt-8 sm:mt-10 text-center">
+      <Divider>{article.category}</Divider>
+      <h1 className="font-serif text-[clamp(30px,3.4vw,42px)] leading-[1.12] tracking-[-.005em] mt-5">{article.title}</h1>
+      <p className="font-serif italic text-[19px] sm:text-[20px] leading-snug text-ink-soft mt-3">{subtitle}</p>
       <AuthorLine article={article} />
     </header>
-    <Photo id={article.cover} locale={locale} hero />
-    <div className="grid lg:grid-cols-[230px_minmax(0,1fr)] gap-8 lg:gap-16 mt-10 sm:mt-14">
-      <aside><nav aria-label={copy.contents} className={`${styles.toc} lg:sticky lg:top-32 border-t border-ink pt-5`}>
-        <p className="text-xs uppercase tracking-[.18em] font-bold mb-3">{copy.inGuide}</p>
+    <div className={`${styles.layout} mt-8 sm:mt-10`}>
+      <div className={styles.hero}><Photo id={article.cover} locale={locale} hero /></div>
+      <aside className={styles.side}><nav aria-label={copy.contents} className={`${styles.toc} lg:sticky lg:top-28 border-t border-ink pt-4`}>
+        <p className="text-[11px] uppercase tracking-[.16em] font-bold mb-2">{copy.inGuide}</p>
         <ol>{sections.slice(0,5).map((section,i) => <li key={i}><a href={`#section-${i+1}`}>{section.heading}</a></li>)}</ol>
       </nav></aside>
       <div className={styles.body}>
