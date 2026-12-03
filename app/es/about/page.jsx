@@ -36,7 +36,7 @@ export default function AboutPage() {
   return (
     <>
       <section className="relative">
-        <div className="absolute inset-0"><img src="/quiz-region-left.jpg" className="w-full h-full object-cover" alt="Dunas y lagunas de Lençóis Maranhenses"/><div className="absolute inset-0 bg-leaf-d/55"/></div>
+        <div className="absolute inset-0"><img fetchPriority="high" decoding="async" src="/quiz-region-left.jpg" srcSet="/quiz-region-left-800.jpg 800w, /quiz-region-left.jpg 1280w" sizes="100vw" className="w-full h-full object-cover" alt="Dunas y lagunas de Lençóis Maranhenses"/><div className="absolute inset-0 bg-leaf-d/55"/></div>
         <Container className="relative py-16 md:py-20 text-cream-50">
           <div className="text-[11px] tracking-[.22em] uppercase opacity-85 mb-3">Sobre nosotros</div>
           <h1 className="font-serif font-medium text-[clamp(32px,4vw,54px)] leading-[1.06] tracking-tight">Brasil, fuera de guion.</h1>
@@ -53,7 +53,7 @@ export default function AboutPage() {
             <div><div className="text-terra font-bold text-[14px] tracking-wide uppercase mb-2">Hecho para ti</div><p className="text-ink-soft text-[16.5px] leading-relaxed">Nada de paquetes armados. Cada viaje parte de lo que te gusta, de tu forma de viajar y del tiempo que tienes, para que sea realmente tuyo.</p></div>
           </div>
         </Container>
-        <Container className="mt-12"><div className="grid grid-cols-3 md:grid-cols-4 gap-3">{GALLERY.map((src, index) => <div key={src} className="overflow-hidden rounded-xl aspect-square"><img src={src} alt="" className="w-full h-full object-cover transition duration-700 hover:scale-105"/></div>)}</div></Container>
+        <Container className="mt-12"><div className="grid grid-cols-3 md:grid-cols-4 gap-3">{GALLERY.map((src, index) => <div key={src} className="overflow-hidden rounded-xl aspect-square"><img loading="lazy" decoding="async" src={src} alt="" className="w-full h-full object-cover transition duration-700 hover:scale-105"/></div>)}</div></Container>
       </section>
 
       <section className="bg-leaf-d text-cream-50 py-20">

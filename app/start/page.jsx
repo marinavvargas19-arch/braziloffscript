@@ -13,6 +13,7 @@ export default function StartPage() {
       {/* Left — sticky image panel */}
       <aside className="lg:w-2/5 relative lg:sticky lg:top-0 lg:h-screen overflow-hidden min-h-[280px]">
         <img
+          fetchPriority="high" decoding="async"
           src={IMG.rioChrist}
           alt=""
           className="absolute inset-0 w-full h-full object-cover"

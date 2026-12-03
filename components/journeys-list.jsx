@@ -35,7 +35,7 @@ export default function JourneysList({ initialCategory, locale = "en" }) {
       {/* Hero */}
       <section className="relative">
         <div className="absolute inset-0">
-          <img src="/start-beach.jpg" className="w-full h-full object-cover" alt="Aerial view of a beach in northeastern Brazil"/>
+          <img fetchPriority="high" decoding="async" src="/start-beach.jpg" className="w-full h-full object-cover" alt="Aerial view of a beach in northeastern Brazil"/>
           <div className="absolute inset-0 bg-leaf-d/55"/>
         </div>
         <Container className="relative py-12 sm:py-16 md:py-20 text-cream-50">
@@ -112,6 +112,7 @@ export default function JourneysList({ initialCategory, locale = "en" }) {
                   <Card className="h-full flex flex-col">
                     <div className="aspect-[4/3] overflow-hidden relative">
                       <img
+                        loading="lazy" decoding="async"
                         src={d.img}
                         alt={d.name}
                         className="w-full h-full object-cover transition duration-700 group-hover:scale-[1.05]"

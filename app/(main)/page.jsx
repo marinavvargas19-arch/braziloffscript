@@ -89,16 +89,18 @@ export default function HomePage({ locale = "en", Newsletter = NewsletterBand })
       {/* HERO */}
       <section className="relative min-h-[calc(100svh-69px)] sm:min-h-[calc(100svh-93px)] lg:min-h-[calc(100svh-105px)] overflow-hidden">
         <div className="absolute inset-0">
+          {/* 720p, no audio, ~0.4 MB; the poster is a frame of the same video, served locally. */}
           <video
-            src="/hero.mp4"
             autoPlay
             muted
             loop
             playsInline
             preload="metadata"
-            poster={IMG.rioSugar}
+            poster="/hero-poster.jpg"
             className="absolute inset-0 w-full h-full object-cover"
-          />
+          >
+            <source src="/hero.mp4" type="video/mp4" />
+          </video>
           {/* Light base wash keeps the landscape visible away from the copy. */}
           <div className="absolute inset-0" style={{background: "linear-gradient(to bottom, rgba(10,25,15,.28), rgba(10,25,15,.08) 42%, rgba(10,25,15,.18) 72%, rgba(10,25,15,.38))"}}></div>
           {/* Left-side vignette where the text sits */}
@@ -191,7 +193,7 @@ export default function HomePage({ locale = "en", Newsletter = NewsletterBand })
               const tint = c.color === "terra" ? "224,122,78" : c.color === "leaf" ? "31,74,47" : "45,90,138";
               return (
                 <Link key={c.slug} href={href(`/journeys/${c.slug}`)} className="group relative rounded-2xl overflow-hidden block aspect-[4/3] md:aspect-[3/4]">
-                  <img src={heroImg} alt={c.name} className="absolute inset-0 w-full h-full object-cover transition duration-700 group-hover:scale-[1.06]"/>
+                  <img loading="lazy" decoding="async" src={heroImg} alt={c.name} className="absolute inset-0 w-full h-full object-cover transition duration-700 group-hover:scale-[1.06]"/>
                   {/* Soft brand-color tint, stronger near the bottom but never hiding the image */}
                   <div className="absolute inset-0" style={{background: `linear-gradient(to top, rgba(${tint},.5) 0%, rgba(${tint},.22) 55%, rgba(${tint},.08) 100%)`}}></div>
                   {/* Dark scrim concentrated at the bottom for text legibility */}
@@ -255,7 +257,7 @@ export default function HomePage({ locale = "en", Newsletter = NewsletterBand })
                     { src:"https://upload.wikimedia.org/wikipedia/commons/7/75/Dunas_e_lagoas_dos_Len%C3%A7ois_Maranhenses_%28cropped%29.jpg", label:"Lençóis Maranhenses", alt:"Lençóis Maranhenses dunes and lagoons", cls:"col-span-2 sm:col-start-1 sm:row-start-4" },
                   ].map((img, index) => (
                     <div key={img.src} className={`group relative overflow-hidden rounded-2xl shadow-[0_22px_50px_-32px_rgba(0,0,0,.75)] ${img.cls}`}>
-                      <img src={img.src} className="absolute inset-0 h-full w-full object-cover transition duration-700 group-hover:scale-[1.05]" alt={copy.places ? (copy.places[index] || img.label) : img.alt}/>
+                      <img loading="lazy" decoding="async" src={img.src} className="absolute inset-0 h-full w-full object-cover transition duration-700 group-hover:scale-[1.05]" alt={copy.places ? (copy.places[index] || img.label) : img.alt}/>
                       <div className="absolute inset-0 bg-gradient-to-t from-ink/82 via-ink/20 to-transparent"></div>
                       <div className="absolute inset-x-0 bottom-0 h-16 bg-gradient-to-t from-ink/78 to-transparent"></div>
                       <div className="absolute bottom-3 left-3 max-w-[calc(100%-1.5rem)] rounded-full bg-ink/92 px-3 py-1.5 text-[11.5px] font-bold leading-none text-cream-50 shadow-[0_14px_28px_-14px_rgba(0,0,0,.95)] ring-1 ring-cream-50/25 backdrop-blur-md [text-shadow:0_1px_2px_rgba(0,0,0,.85)]">
@@ -299,7 +301,7 @@ export default function HomePage({ locale = "en", Newsletter = NewsletterBand })
                 <Link key={t.slug} href={href(`/tours/${t.slug}`)} className="group h-full">
                   <Card className="h-full flex flex-col">
                     <div className="relative aspect-[4/3] overflow-hidden">
-                      <img src={t.img} alt={t.title} className="w-full h-full object-cover transition duration-700 group-hover:scale-[1.05]"/>
+                      <img loading="lazy" decoding="async" src={t.img} alt={t.title} className="w-full h-full object-cover transition duration-700 group-hover:scale-[1.05]"/>
                       <div className="absolute top-4 left-4 flex flex-wrap gap-2">
                         <Badge variant="inkSolid">{t.days} {copy.days}</Badge>
                         {isWomensJourney && <Badge variant="terraSolid">{copy.women}</Badge>}

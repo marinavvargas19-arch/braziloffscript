@@ -14,7 +14,7 @@ export function FounderSection({ locale = "en" }) {
         <div className="grid md:grid-cols-12 gap-7 md:gap-10 items-start">
           <div className="md:col-span-4 md:sticky md:top-24">
             <div className="overflow-hidden rounded-2xl aspect-[4/5] max-w-[320px] md:max-w-none mx-auto shadow-[0_18px_42px_-22px_rgba(25,40,30,.35)]">
-              <img src={FOUNDER_PHOTO} alt={t.photoAlt} width={900} height={1125} loading="lazy" className="w-full h-full object-cover"/>
+              <img src={FOUNDER_PHOTO} alt={t.photoAlt} width={900} height={1125} fetchPriority="high" decoding="async" className="w-full h-full object-cover"/>
             </div>
           </div>
           <div className="md:col-span-8">

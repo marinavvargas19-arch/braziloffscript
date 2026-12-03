@@ -37,7 +37,7 @@ export default async function DestinationPage({ params }) {
       <JsonLd data={breadcrumbLd([["Brazil Off Script", "/"], [cat.name, `/journeys/${cat.slug}`], [d.name, `/destinations/${d.slug}`]])}/>
       <section className="relative">
         <div className="absolute inset-0">
-          <img src={d.img} className="w-full h-full object-cover" alt={d.name}/>
+          <img fetchPriority="high" decoding="async" src={d.img} className="w-full h-full object-cover" alt={d.name}/>
           <div className="absolute inset-0 bg-gradient-to-b from-black/30 via-black/10 to-leaf-d/65"></div>
         </div>
         <Container className="relative pt-16 pb-20 md:pt-20 md:pb-24 text-cream-50">
@@ -87,11 +87,11 @@ export default async function DestinationPage({ params }) {
             </p>
           </div>
           <div className="md:col-span-7 grid grid-cols-3 gap-2.5">
-            <img src={IMG.beach} className="rounded-xl aspect-square object-cover col-span-1" alt=""/>
-            <img src={IMG.market} className="rounded-xl aspect-square object-cover col-span-1" alt=""/>
-            <img src={IMG.food} className="rounded-xl aspect-square object-cover col-span-1" alt=""/>
-            <img src={d.img} className="rounded-xl col-span-2 aspect-[2/1] object-cover" alt={d.name}/>
-            <img src={IMG.bossa} className="rounded-xl aspect-square object-cover col-span-1" alt=""/>
+            <img loading="lazy" decoding="async" src={IMG.beach} className="rounded-xl aspect-square object-cover col-span-1" alt=""/>
+            <img loading="lazy" decoding="async" src={IMG.market} className="rounded-xl aspect-square object-cover col-span-1" alt=""/>
+            <img loading="lazy" decoding="async" src={IMG.food} className="rounded-xl aspect-square object-cover col-span-1" alt=""/>
+            <img loading="lazy" decoding="async" src={d.img} className="rounded-xl col-span-2 aspect-[2/1] object-cover" alt={d.name}/>
+            <img loading="lazy" decoding="async" src={IMG.bossa} className="rounded-xl aspect-square object-cover col-span-1" alt=""/>
           </div>
         </Container>
       </section>
@@ -126,7 +126,7 @@ export default async function DestinationPage({ params }) {
               <Link key={t.slug} href={`/tours/${t.slug}`} className="group">
                 <Card>
                   <div className="aspect-[4/3] overflow-hidden">
-                    <img src={t.img} className="w-full h-full object-cover transition duration-700 group-hover:scale-105" alt={t.title}/>
+                    <img loading="lazy" decoding="async" src={t.img} className="w-full h-full object-cover transition duration-700 group-hover:scale-105" alt={t.title}/>
                   </div>
                   <div className="p-6">
                     <div className="text-[11px] tracking-[.16em] uppercase text-terra font-semibold">{t.days} days</div>

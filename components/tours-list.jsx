@@ -270,6 +270,7 @@ export default function ToursList({ locale = "en" }) {
                       <Card className="h-full flex flex-col">
                         <div className="relative aspect-[16/10] overflow-hidden">
                           <img
+                            loading="lazy" decoding="async"
                             src={t.img}
                             alt={t.title}
                             className="w-full h-full object-cover transition duration-700 group-hover:scale-[1.04]"

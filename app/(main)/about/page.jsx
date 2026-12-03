@@ -29,7 +29,7 @@ export default function AboutPage() {
       {/* Hero */}
       <section className="relative">
         <div className="absolute inset-0">
-          <img src="/quiz-region-left.jpg" className="w-full h-full object-cover" alt="Lençóis Maranhenses dunes and lagoons"/>
+          <img fetchPriority="high" decoding="async" src="/quiz-region-left.jpg" srcSet="/quiz-region-left-800.jpg 800w, /quiz-region-left.jpg 1280w" sizes="100vw" className="w-full h-full object-cover" alt="Lençóis Maranhenses dunes and lagoons"/>
           <div className="absolute inset-0 bg-leaf-d/55"/>
         </div>
         <Container className="relative py-12 sm:py-16 md:py-20 text-cream-50">
@@ -65,7 +65,7 @@ export default function AboutPage() {
           <div className="grid grid-cols-3 md:grid-cols-4 gap-3">
             {GALLERY.map((src, i) => (
               <div key={i} className="overflow-hidden rounded-xl aspect-square">
-                <img src={src} alt="" className="w-full h-full object-cover transition duration-700 hover:scale-105"/>
+                <img loading="lazy" decoding="async" src={src} alt="" className="w-full h-full object-cover transition duration-700 hover:scale-105"/>
               </div>
             ))}
           </div>

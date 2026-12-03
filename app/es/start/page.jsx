@@ -13,7 +13,7 @@ export default function StartPage() {
   return (
     <div className="flex flex-col lg:flex-row min-h-screen">
       <aside className="lg:w-2/5 relative lg:sticky lg:top-0 lg:h-screen overflow-hidden min-h-[280px]">
-        <img src={IMG.rioChrist} alt="" className="absolute inset-0 w-full h-full object-cover"/>
+        <img fetchPriority="high" decoding="async" src={IMG.rioChrist} alt="" className="absolute inset-0 w-full h-full object-cover"/>
         <div className="absolute inset-0" style={{ background: "linear-gradient(to bottom, rgba(20,53,33,.35), rgba(20,53,33,.1) 40%, rgba(20,53,33,.75))" }}/>
         <div className="relative h-full flex flex-col p-7 md:p-10 text-cream-50">
           <Link href="/es" className="inline-flex items-center gap-2 text-[13px] font-semibold opacity-90 hover:opacity-100 transition-opacity"><ArrowLeft size={16}/> Volver a Brazil Off Script</Link>
