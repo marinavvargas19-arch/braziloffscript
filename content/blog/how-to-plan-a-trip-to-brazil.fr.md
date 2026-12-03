@@ -1,8 +1,8 @@
 # Comment organiser un voyage au Brésil : le guide d'une agence locale
 
-*Où aller, quand partir et comment vivre le Brésil au-delà des sentiers battus.*
+*Où aller, quand partir et comment vivre le vrai Brésil, comme les gens d'ici.*
 
-::photo cover
+::photo paraty
 
 Le Brésil est sans doute bien plus grand, plus varié et plus surprenant que vous ne l'imaginez.
 
@@ -10,7 +10,7 @@ Peut-être rêvez-vous déjà de Rio de Janeiro, d'une caïpirinha au bord de la
 
 C'est toute la beauté d'un voyage au Brésil : il y a toujours une autre facette du pays à découvrir.
 
-En tant qu'agence de voyages brésilienne qui connaît le terrain de l'intérieur, nous avons conçu ce guide pour vous aider à organiser un voyage qui sorte des sentiers battus.
+En tant qu'agence de voyages brésilienne qui connaît le terrain de l'intérieur, nous avons conçu ce guide pour vous aider à organiser un voyage qui ne suit pas le scénario habituel.
 
 ## 1. Trouvez votre Brésil
 
@@ -18,7 +18,7 @@ Avant de choisir vos destinations, demandez-vous ce que vous avez vraiment envie
 
 Le Brésil est un pays aux contrastes extraordinaires, où chaque région a ses propres paysages, traditions, saveurs et rythmes.
 
-::gallery rio jaguar cover bahia
+::gallery capoeira amazonsunset dunes trancosogarden
 
 - **Culture, plages et paysages emblématiques :** Rio de Janeiro et Salvador.
 - **Faune sauvage et nature en immersion :** le Pantanal et la forêt amazonienne.
@@ -45,7 +45,7 @@ La meilleure période pour visiter le Brésil dépend de l'expérience dont vous
 
 ### De décembre à mars — Été, plages et culture vibrante
 
-::gallery rio trancoso
+::gallery ipanema trancosoboat
 
 L'été brésilien est synonyme de longues journées à la plage, de soirées tropicales et de certaines des fêtes les plus emblématiques du pays.
 
@@ -58,7 +58,7 @@ C'est une période très demandée : attendez-vous à une forte affluence pendan
 
 ### D'avril à juin — Un rythme plus lent et une nature en immersion
 
-::gallery amazon chapada
+::gallery riverboat chapada
 
 Quand la foule de l'été s'en va, le Brésil dévoile son visage le plus paisible.
 
@@ -71,7 +71,7 @@ Une période idéale pour se reconnecter à la nature et explorer à son rythme.
 
 ### De juillet à septembre — Des merveilles naturelles extraordinaires
 
-::gallery cover jaguar
+::gallery lencoissunset macaws
 
 C'est l'hiver au Brésil, mais certaines des destinations naturelles les plus spectaculaires du pays connaissent alors leurs meilleures conditions.
 
@@ -84,7 +84,7 @@ C'est l'hiver au Brésil, mais certaines des destinations naturelles les plus sp
 
 ### D'octobre à novembre — Escapades tropicales et aventures sous-marines
 
-::gallery noronha alagoas
+::gallery noronhabay alagoas
 
 Découvrez le littoral du Nordeste avant les grandes vacances d'été.
 
@@ -99,7 +99,7 @@ Si vos dates sont flexibles, choisissez d'abord les expériences dont vous rêve
 
 ## 3. Combien de jours faut-il vraiment pour visiter le Brésil ?
 
-::photo sunset
+::photo ilhagrande
 
 L'une des plus grandes erreurs que nous voyons chez les voyageurs étrangers qui organisent un séjour au Brésil, c'est de vouloir visiter trop de destinations en trop peu de temps.
 
@@ -240,7 +240,7 @@ Après tout, vos vacances sont faites pour vivre le Brésil, pas pour attendre d
 
 ## Prêt à découvrir votre Brésil ?
 
-::photo sunset
+::photo sunsetwatch
 
 Le Brésil est bien plus qu'une destination. C'est un ensemble de paysages, de saveurs, de rencontres et d'histoires qui rendent chaque voyage unique.
 

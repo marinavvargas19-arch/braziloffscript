@@ -2,7 +2,7 @@
 
 *Como dividir 14 dias sem passar metade deles em aeroportos, com os tempos reais de deslocamento.*
 
-::photo itinerary
+::photo jangada
 
 Duas semanas no Brasil dão para **três ou quatro bases**, não seis. Os roteiros que melhor funcionam juntam o Rio de Janeiro com uma ou duas paisagens bem diferentes: Cataratas do Iguaçu e litoral da Bahia, Pantanal e Bonito, ou as dunas dos Lençóis Maranhenses e Jericoacoara, na Rota das Emoções.
 
@@ -42,7 +42,7 @@ Troque Trancoso por Salvador se a cultura afro-brasileira, a música e a comida 
 
 Se ver onça é o principal objetivo, troque o Pantanal Sul pelo Pantanal Norte (chegando por Cuiabá) e viaje entre julho e outubro, quando os avistamentos nas margens dos rios são mais frequentes.
 
-::photo jaguar
+::photo bonito
 
 ::tour /tours/pantanal
 
@@ -61,7 +61,7 @@ Se ver onça é o principal objetivo, troque o Pantanal Sul pelo Pantanal Norte 
 
 A época conta muito aqui: as lagoas dos Lençóis estão mais cheias mais ou menos de junho a setembro, e a temporada de vento em Jericoacoara começa por volta de julho. Por isso, de julho a setembro é o melhor momento para este roteiro.
 
-::photo lagoon
+::photo lagoonjump
 
 ::tour /tours/lencois
 

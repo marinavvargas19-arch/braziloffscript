@@ -2,7 +2,7 @@
 
 *Cosa dicono gli avvisi ufficiali, dove sono i rischi reali e come evitarli.*
 
-::photo rio
+::photo bonde
 
 Sì, il Brasile è sicuro per chi viaggia con la stessa attenzione che avrebbe in qualsiasi grande città, e la grande maggioranza dei circa nove milioni di visitatori stranieri arrivati nel 2025 è tornata a casa senza alcun problema. I rischi reali sono precisi ed evitabili: furto del cellulare, scippi sulle spiagge urbane, bevande drogate e taxi abusivi nelle grandi città, non nelle destinazioni naturalistiche che la maggior parte dei viaggiatori sogna.
 

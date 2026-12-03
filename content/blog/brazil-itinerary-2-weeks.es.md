@@ -2,7 +2,7 @@
 
 *Cómo repartir 14 días sin pasar la mitad en aeropuertos, con los tiempos reales de traslado.*
 
-::photo itinerary
+::photo jangada
 
 Dos semanas en Brasil alcanzan para **tres o cuatro bases**, no seis. Las rutas que mejor funcionan combinan Río de Janeiro con uno o dos paisajes muy distintos: las Cataratas del Iguazú y la costa de Bahía, el Pantanal y Bonito, o las dunas de los Lençóis Maranhenses y Jericoacoara, por la Rota das Emoções.
 
@@ -42,7 +42,7 @@ Cambia Trancoso por Salvador si te interesan más la cultura afrobrasileña, la 
 
 Si ver un jaguar es el objetivo principal, cambia el Pantanal Sur por el Pantanal Norte (llegando por Cuiabá) y viaja entre julio y octubre, cuando los avistamientos en las orillas de los ríos son más frecuentes.
 
-::photo jaguar
+::photo bonito
 
 ::tour /tours/pantanal
 
@@ -61,7 +61,7 @@ Si ver un jaguar es el objetivo principal, cambia el Pantanal Sur por el Pantana
 
 Aquí la fecha importa: las lagunas de los Lençóis están más llenas más o menos de junio a septiembre, y la temporada de viento en Jericoacoara empieza alrededor de julio. Por eso, de julio a septiembre es el mejor momento para esta ruta.
 
-::photo lagoon
+::photo lagoonjump
 
 ::tour /tours/lencois
 

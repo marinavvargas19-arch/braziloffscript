@@ -2,7 +2,7 @@
 
 *Quem precisa de e-visa, como pedir e os erros que deixam viajantes no portão de embarque.*
 
-::photo iguazu
+::photo pelourinho
 
 Depende do seu passaporte. **Cidadãos de Portugal e de qualquer país da União Europeia, além do Reino Unido, não precisam de visto** para viagens de turismo de até 90 dias. Já quem tem passaporte dos **Estados Unidos, do Canadá ou da Austrália** precisa de um **e-visa**, pedido on-line no portal oficial brazil.vfsevisa.com, por **US$ 80,90**. A maioria dos sul-americanos entra só com a carteira de identidade.
 

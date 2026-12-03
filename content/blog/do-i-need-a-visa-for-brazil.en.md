@@ -2,7 +2,7 @@
 
 *Who needs the e-visa, how to apply and the mistakes that leave travelers at the gate.*
 
-::photo iguazu
+::photo pelourinho
 
 It depends on your passport. If you are a citizen of the **United States, Canada or Australia**, yes: you need a Brazil **e-visa** for tourism, business or even transit, and you apply online at the official portal, brazil.vfsevisa.com, for **US$80.90**. If you hold a passport from the **UK or any EU country**, you don't need a visa for tourist stays of up to 90 days. Most South Americans can enter with just a national ID card.
 

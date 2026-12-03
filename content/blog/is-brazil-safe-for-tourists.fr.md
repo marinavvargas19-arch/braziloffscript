@@ -2,7 +2,7 @@
 
 *Ce que disent les avis officiels, où se trouvent les vrais risques et comment les éviter.*
 
-::photo rio
+::photo bonde
 
 Oui, le Brésil est sûr pour les voyageurs qui gardent les mêmes réflexes que dans n'importe quelle grande ville, et la grande majorité des quelque neuf millions de visiteurs étrangers venus en 2025 sont rentrés sans le moindre problème. Les vrais risques sont précis et évitables : vol de téléphone, vols à l'arraché sur les plages urbaines, boissons droguées et taxis non officiels dans les grandes villes, pas dans les destinations nature dont rêvent la plupart des voyageurs.
 

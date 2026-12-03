@@ -2,7 +2,7 @@
 
 *Comment répartir 14 jours sans en passer la moitié dans les aéroports, avec les vrais temps de trajet entre les étapes.*
 
-::photo itinerary
+::photo jangada
 
 Deux semaines au Brésil, c'est assez pour **trois ou quatre étapes**, pas six. Les circuits qui fonctionnent le mieux associent Rio de Janeiro à un ou deux paysages très différents : les chutes d'Iguaçu et la côte de Bahia, le Pantanal et Bonito, ou les dunes des Lençóis Maranhenses et Jericoacoara, sur la Rota das Emoções.
 
@@ -42,7 +42,7 @@ Remplacez Trancoso par Salvador si la culture afro-brésilienne, la musique et l
 
 Si voir un jaguar est votre objectif principal, remplacez le sud du Pantanal par le nord (en arrivant par Cuiabá) et voyagez entre juillet et octobre, quand les observations le long des rivières sont les plus fréquentes.
 
-::photo jaguar
+::photo bonito
 
 ::tour /tours/pantanal
 
@@ -61,7 +61,7 @@ Si voir un jaguar est votre objectif principal, remplacez le sud du Pantanal par
 
 Ici, la saison compte : les lagunes des Lençóis sont les plus pleines d'environ juin à septembre, et la saison du vent à Jericoacoara commence vers juillet. De juillet à septembre, c'est donc la meilleure période pour ce circuit.
 
-::photo lagoon
+::photo lagoonjump
 
 ::tour /tours/lencois
 

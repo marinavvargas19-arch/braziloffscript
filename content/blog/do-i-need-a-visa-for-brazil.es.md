@@ -2,7 +2,7 @@
 
 *Quién necesita e-visa, cómo tramitarla y los errores que dejan a los viajeros en tierra.*
 
-::photo iguazu
+::photo pelourinho
 
 Depende de tu pasaporte. Si eres **español o de cualquier país de la Unión Europea, no necesitas visa** para viajes de turismo de hasta 90 días. Los ciudadanos de **Argentina, Uruguay, Paraguay, Chile, Colombia** y otros países del Mercosur y asociados pueden entrar incluso **solo con su documento de identidad** vigente. En cambio, quienes tienen pasaporte de **Estados Unidos, Canadá o Australia** necesitan una **e-visa** de **US$80,90**, que se tramita en línea en el portal oficial brazil.vfsevisa.com.
 
