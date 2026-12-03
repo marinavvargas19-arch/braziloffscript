@@ -2,7 +2,7 @@
 
 *Where cards work, when you need cash, how Pix works for visitors and which fees to avoid.*
 
-::photo trancoso
+::photo cards
 
 Yes. **Visa and Mastercard credit and debit cards are accepted almost everywhere in Brazil's cities**, from restaurants and supermarkets to taxis and many beach kiosks, and contactless payment is common. American Express and Discover are much less accepted, so don't travel with them alone. The real surprise for visitors isn't cards, though: it's **Pix**, the instant-payment system that Brazilians use for almost everything, and that tourists can't use by default.
 

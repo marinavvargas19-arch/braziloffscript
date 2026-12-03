@@ -2,7 +2,7 @@
 
 *Dónde funciona la tarjeta, cuándo llevar efectivo, cómo usar Pix siendo turista y qué comisiones evitar.*
 
-::photo trancoso
+::photo cards
 
 Lo más práctico es **pagar con tarjeta Visa o Mastercard**, que se acepta en casi todos los comercios de las ciudades brasileñas, de restaurantes y supermercados a taxis y muchos paradores de playa, casi siempre sin contacto. American Express y Discover se aceptan mucho menos. Pero lo que más sorprende a quien llega no es la tarjeta, sino el **Pix**: el sistema de pagos instantáneos que los brasileños usan para todo y que el turista, en principio, no puede usar.
 

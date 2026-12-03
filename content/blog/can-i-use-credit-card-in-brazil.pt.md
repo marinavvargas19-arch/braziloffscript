@@ -2,7 +2,7 @@
 
 *Onde o cartão funciona, quando levar dinheiro vivo, como o Pix funciona para turistas e que taxas evitar.*
 
-::photo trancoso
+::photo cards
 
 Pode, sim. **Cartões Visa e Mastercard, de crédito e de débito, são aceitos em quase todo lugar nas cidades brasileiras**, de restaurantes e supermercados a táxis e muitos quiosques de praia, e o pagamento por aproximação é comum. American Express e Discover são bem menos aceitos. A grande surpresa para quem chega de fora não é o cartão, é o **Pix**: o sistema de pagamento instantâneo que os brasileiros usam para quase tudo e que o turista, em regra, não consegue usar.
 

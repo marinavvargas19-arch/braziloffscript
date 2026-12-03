@@ -2,7 +2,7 @@
 
 *Où la carte suffit, quand il faut du liquide, comment fonctionne le Pix et quels frais éviter.*
 
-::photo trancoso
+::photo cards
 
 Oui. **Les cartes Visa et Mastercard, de crédit comme de débit, sont acceptées presque partout dans les villes brésiliennes** : restaurants, supermarchés, taxis et beaucoup de kiosques de plage. Le paiement sans contact est courant. American Express est beaucoup moins accepté : ne partez pas avec cette seule carte. La vraie surprise pour les voyageurs, ce n’est pas la carte, c’est le **Pix**, le système de paiement instantané que les Brésiliens utilisent pour presque tout et auquel les touristes n’ont pas accès par défaut.
 
