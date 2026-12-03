@@ -3,7 +3,7 @@ import { ArrowRight } from "lucide-react";
 import { Container } from "@/components/ui/section";
 import { Button } from "@/components/ui/button";
 
-export default function NotFound() {
+export function NotFoundContent() {
   return (
     <Container className="py-24 text-center">
       <div className="font-serif text-[120px] leading-none text-leaf-d/30">404</div>

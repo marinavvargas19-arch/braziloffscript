@@ -1,5 +1,8 @@
-import { LocaleDocument } from "@/components/layout/locale-document";
+import { SiteDocument } from "@/components/layout/site-document";
+import { siteMetadata } from "@/lib/site-metadata";
+
+export const metadata = siteMetadata;
 
 export default function Layout({ children }) {
-  return <LocaleDocument locale="fr">{children}</LocaleDocument>;
+  return <SiteDocument lang="fr">{children}</SiteDocument>;
 }

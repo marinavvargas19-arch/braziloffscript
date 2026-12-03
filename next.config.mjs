@@ -1,5 +1,8 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
+  // Each language has its own root layout (so <html lang> is right on the server);
+  // global-not-found.jsx renders 404s for URLs that match none of them.
+  experimental: { globalNotFound: true },
   images: {
     remotePatterns: [
       { protocol: "https", hostname: "images.unsplash.com" },

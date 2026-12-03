@@ -1,6 +1,9 @@
+import { SiteDocument } from "@/components/layout/site-document";
+import { siteMetadata } from "@/lib/site-metadata";
 import { SpanishChrome } from "@/components/layout/spanish-chrome";
 
 export const metadata = {
+  ...siteMetadata,
   title: {
     default: "Brazil Off Script — Viajes a medida por Brasil",
     template: "%s · Brazil Off Script",
@@ -10,5 +13,5 @@ export const metadata = {
 };
 
 export default function SpanishLayout({ children }) {
-  return <div lang="es-ES"><SpanishChrome>{children}</SpanishChrome></div>;
+  return <SiteDocument lang="es-ES"><SpanishChrome>{children}</SpanishChrome></SiteDocument>;
 }
