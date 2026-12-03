@@ -2,7 +2,7 @@
 
 *Pas de visa pour les Européens, un e-visa pour les Américains, les Canadiens et les Australiens : tout ce qu’il faut savoir avant de partir.*
 
-::photo iguazu
+::photo pelourinho
 
 Si vous avez un passeport français, ou de n’importe quel pays de l’Union européenne, vous n’avez pas besoin de visa pour un voyage touristique au Brésil : vous pouvez rester jusqu’à 90 jours. En revanche, depuis le 10 avril 2025, les citoyens des États-Unis, du Canada et de l’Australie doivent demander un e-visa avant de partir. Si vous voyagez avec l’un d’eux, c’est la partie à ne pas oublier.
 

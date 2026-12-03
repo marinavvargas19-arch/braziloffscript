@@ -2,7 +2,7 @@
 
 *Come dividere 14 giorni senza passarne metà negli aeroporti, con i tempi reali di spostamento tra una tappa e l'altra.*
 
-::photo itinerary
+::photo jangada
 
 Due settimane in Brasile bastano per **tre o quattro basi**, non sei. I percorsi che funzionano meglio abbinano Rio de Janeiro a uno o due paesaggi molto diversi: le cascate dell'Iguaçu e la costa di Bahia, il Pantanal e Bonito, oppure le dune dei Lençóis Maranhenses e Jericoacoara lungo la Rota das Emoções.
 
@@ -42,7 +42,7 @@ Sostituite Trancoso con Salvador se vi interessano più la cultura afro-brasilia
 
 Se vedere un giaguaro è l'obiettivo principale, sostituite il Pantanal meridionale con quello settentrionale (arrivando a Cuiabá) e viaggiate tra luglio e ottobre, quando gli avvistamenti lungo i fiumi sono più frequenti.
 
-::photo jaguar
+::photo bonito
 
 ::tour /tours/pantanal
 
@@ -61,7 +61,7 @@ Se vedere un giaguaro è l'obiettivo principale, sostituite il Pantanal meridion
 
 Qui il periodo conta: le lagune dei Lençóis sono più piene più o meno da giugno a settembre, e la stagione del vento a Jericoacoara comincia verso luglio. Per questo, da luglio a settembre è il momento migliore per questo percorso.
 
-::photo lagoon
+::photo lagoonjump
 
 ::tour /tours/lencois
 

@@ -2,7 +2,7 @@
 
 *Qué dicen los avisos oficiales, dónde están los riesgos reales y cómo evitarlos.*
 
-::photo rio
+::photo bonde
 
 Sí, viajar a Brasil es seguro si se toman las mismas precauciones que en cualquier gran ciudad, y la gran mayoría de los más de nueve millones de turistas extranjeros que llegaron en 2025 regresó sin problemas. Los riesgos reales son concretos y evitables: robo de celulares, arrebatos en playas urbanas, bebidas con droga y taxis no oficiales en las grandes ciudades, no en los destinos de naturaleza.
 

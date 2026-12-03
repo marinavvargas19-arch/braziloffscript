@@ -22,7 +22,7 @@ export function Photo({ id, locale = 'en', hero = false, compact = false, eager 
       sizes={hero ? '(max-width: 800px) 100vw, 760px' : compact ? '(max-width: 639px) 100vw, (max-width: 1023px) 45vw, 520px' : '(max-width: 1023px) 100vw, 700px'}
       alt={alt} width={1600} height={1067}
       loading={hero || eager ? 'eager' : 'lazy'} fetchPriority={hero ? 'high' : undefined} decoding="async"
-      style={ratio ? { aspectRatio: ratio } : hero ? { aspectRatio: '16 / 10' } : undefined} />
+      style={{ ...(ratio ? { aspectRatio: ratio } : hero ? { aspectRatio: '16 / 10' } : {}), ...(photo.position ? { objectPosition: photo.position } : {}) }} />
     {(!bare || needsCredit) && <figcaption>{!bare && caption}{photo.credit && (!bare || needsCredit) && <>{!bare && ' · '}<a href={photo.credit.source}>{photo.credit.name}</a> · <a href={photo.credit.url}>{photo.credit.license}</a> · {blogCopy[locale].adapted}</>}</figcaption>}
   </figure>;
 }

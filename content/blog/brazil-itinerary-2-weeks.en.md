@@ -2,7 +2,7 @@
 
 *How to split 14 days without spending half of them in airports, with real travel times between stops.*
 
-::photo itinerary
+::photo jangada
 
 Two weeks in Brazil is enough for **three or four bases**, not six. The routes that work best pair Rio de Janeiro with one or two very different landscapes: Iguaçu Falls and the Bahia coast, the Pantanal and Bonito, or the Lençóis Maranhenses dunes and Jericoacoara along the Rota das Emoções.
 
@@ -42,7 +42,7 @@ Swap Bahia for Salvador if you care more about Afro-Brazilian culture, music and
 
 If seeing a jaguar is the main goal, swap the southern Pantanal for the northern Pantanal (flying into Cuiabá) and travel between July and October, when sightings along the rivers are most reliable.
 
-::photo jaguar
+::photo bonito
 
 ::tour /tours/pantanal
 
@@ -61,7 +61,7 @@ If seeing a jaguar is the main goal, swap the southern Pantanal for the northern
 
 Timing matters here: the lagoons in Lençóis are fullest from about June to September, and the windy season in Jericoacoara starts around July. That makes July to September the sweet spot for this route.
 
-::photo lagoon
+::photo lagoonjump
 
 ::tour /tours/lencois
 

@@ -2,7 +2,7 @@
 
 *Niente visto per gli europei, e-visa per americani, canadesi e australiani: cosa sapere prima di partire.*
 
-::photo iguazu
+::photo pelourinho
 
 Se hai un passaporto italiano, o di qualsiasi paese dell’Unione europea, non ti serve il visto per un viaggio turistico in Brasile: puoi restare fino a 90 giorni. Dal 10 aprile 2025, però, i cittadini di Stati Uniti, Canada e Australia devono richiedere un e-visa prima di partire. Se viaggi con uno di loro, è il dettaglio da non dimenticare.
 

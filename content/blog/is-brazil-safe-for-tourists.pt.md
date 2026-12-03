@@ -2,7 +2,7 @@
 
 *O que dizem os avisos oficiais, onde estão os riscos reais e como evitá-los.*
 
-::photo rio
+::photo bonde
 
 Sim, o Brasil é seguro para turistas que viajam com a mesma atenção que teriam em qualquer cidade grande, e a imensa maioria dos cerca de nove milhões de estrangeiros que vieram em 2025 voltou para casa sem nenhum problema. Os riscos reais são específicos e evitáveis: furto de celular, arrastões em praias urbanas, bebida batizada (o golpe do Boa Noite Cinderela) e táxis piratas nas grandes cidades, não nos destinos de natureza.
 

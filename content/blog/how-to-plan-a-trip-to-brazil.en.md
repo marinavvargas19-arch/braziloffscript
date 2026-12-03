@@ -1,8 +1,8 @@
 # How to Plan a Trip to Brazil: A Local's Travel Guide
 
-*Where to go, when to visit and how to experience Brazil beyond the obvious.*
+*Where to go, when to visit and how to experience the real Brazil, the way locals do.*
 
-::photo cover
+::photo paraty
 
 Brazil is probably much bigger, more diverse and more surprising than you imagine.
 
@@ -10,7 +10,7 @@ You might already be dreaming of Rio de Janeiro, sipping a caipirinha by the bea
 
 That's the beauty of traveling through Brazil. There's always another side of the country waiting to be discovered.
 
-As a local Brazilian travel agency, we've put together this guide to help you plan a journey that goes beyond the obvious.
+As a local Brazilian travel agency, we've put together this guide to help you plan a trip that doesn't follow the usual script.
 
 ## 1. Find your kind of Brazil
 
@@ -18,7 +18,7 @@ Before choosing destinations, think about what you actually want to experience.
 
 Brazil is a country of extraordinary contrasts, where each region has its own landscapes, traditions, flavors and rhythms.
 
-::gallery rio jaguar cover bahia
+::gallery capoeira amazonsunset dunes trancosogarden
 
 - **Culture, beaches and iconic landscapes:** Rio de Janeiro and Salvador.
 - **Wildlife and immersive nature:** The Pantanal and the Amazon rainforest.
@@ -45,7 +45,7 @@ The best time to visit Brazil depends on the experience you're dreaming of.
 
 ### December to March — Summer, beaches and vibrant culture
 
-::gallery rio trancoso
+::gallery ipanema trancosoboat
 
 Brazilian summer brings long beach days, tropical evenings and some of the country's most iconic celebrations.
 
@@ -58,7 +58,7 @@ This is a popular travel period, so expect higher demand around the holidays and
 
 ### April to June — Slower days and immersive nature
 
-::gallery amazon chapada
+::gallery riverboat chapada
 
 As the summer crowds disappear, Brazil reveals a quieter side.
 
@@ -71,7 +71,7 @@ A wonderful period for travelers looking to connect with nature and explore at a
 
 ### July to September — Extraordinary natural wonders
 
-::gallery cover jaguar
+::gallery lencoissunset macaws
 
 While it's winter in Brazil, some of the country's most spectacular natural destinations are experiencing excellent travel conditions.
 
@@ -84,7 +84,7 @@ While it's winter in Brazil, some of the country's most spectacular natural dest
 
 ### October to November — Tropical escapes and underwater adventures
 
-::gallery noronha alagoas
+::gallery noronhabay alagoas
 
 Discover Brazil's northeastern coastline before the busiest summer holidays.
 
@@ -99,7 +99,7 @@ If your travel dates are flexible, choose the experiences you're dreaming of fir
 
 ## 3. How many days do you really need in Brazil?
 
-::photo sunset
+::photo ilhagrande
 
 One of the biggest mistakes we see international travelers make when planning a trip to Brazil is trying to visit too many destinations in too little time.
 
@@ -240,7 +240,7 @@ After all, your vacation should be spent experiencing Brazil, not waiting at air
 
 ## Ready to discover your Brazil?
 
-::photo sunset
+::photo sunsetwatch
 
 Brazil is so much more than a destination. It's a collection of landscapes, flavors, people and stories that make every journey feel completely different.
 

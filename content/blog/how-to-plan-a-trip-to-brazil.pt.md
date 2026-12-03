@@ -1,8 +1,8 @@
 # Como planejar uma viagem ao Brasil: o guia de quem é daqui
 
-*Para onde ir, quando viajar e como viver o Brasil além do óbvio.*
+*Para onde ir, quando viajar e como viver o Brasil de verdade, do jeito de quem mora aqui.*
 
-::photo cover
+::photo paraty
 
 O Brasil é, muito provavelmente, maior, mais diverso e mais surpreendente do que você imagina.
 
@@ -10,7 +10,7 @@ Talvez você já sonhe com o Rio de Janeiro, com uma caipirinha à beira-mar ou 
 
 É essa a beleza de viajar pelo Brasil: há sempre outro lado do país à espera de ser descoberto.
 
-Como agência de viagens brasileira, com conhecimento local, preparamos este guia para ajudar você a planejar uma viagem que vá além do óbvio.
+Como agência de viagens brasileira, com conhecimento local, preparamos este guia para ajudar você a planejar uma viagem que fuja do roteiro de sempre.
 
 ## 1. Descubra o seu Brasil
 
@@ -18,7 +18,7 @@ Antes de escolher os destinos, pense no que você realmente quer viver.
 
 O Brasil é um país de contrastes extraordinários, em que cada região tem as suas próprias paisagens, tradições, sabores e ritmos.
 
-::gallery rio jaguar cover bahia
+::gallery capoeira amazonsunset dunes trancosogarden
 
 - **Cultura, praias e paisagens icônicas:** Rio de Janeiro e Salvador.
 - **Vida selvagem e natureza imersiva:** o Pantanal e a Floresta Amazônica.
@@ -45,7 +45,7 @@ A melhor época para visitar o Brasil depende da experiência com que você sonh
 
 ### De dezembro a março — Verão, praia e cultura vibrante
 
-::gallery rio trancoso
+::gallery ipanema trancosoboat
 
 O verão brasileiro traz longos dias de praia, noites tropicais e algumas das celebrações mais emblemáticas do país.
 
@@ -58,7 +58,7 @@ O verão brasileiro traz longos dias de praia, noites tropicais e algumas das ce
 
 ### De abril a junho — Dias mais calmos e natureza imersiva
 
-::gallery amazon chapada
+::gallery riverboat chapada
 
 Quando as multidões do verão vão embora, o Brasil revela o seu lado mais tranquilo.
 
@@ -71,7 +71,7 @@ Um período maravilhoso para quem quer se conectar com a natureza e explorar com
 
 ### De julho a setembro — Maravilhas naturais extraordinárias
 
-::gallery cover jaguar
+::gallery lencoissunset macaws
 
 Embora seja inverno no Brasil, alguns dos destinos naturais mais espetaculares do país vivem nesta época as suas melhores condições.
 
@@ -84,7 +84,7 @@ Embora seja inverno no Brasil, alguns dos destinos naturais mais espetaculares d
 
 ### De outubro a novembro — Refúgios tropicais e aventuras debaixo d'água
 
-::gallery noronha alagoas
+::gallery noronhabay alagoas
 
 Descubra o litoral do Nordeste antes das férias de verão mais movimentadas.
 
@@ -99,7 +99,7 @@ Se as suas datas são flexíveis, escolha primeiro as experiências com que sonh
 
 ## 3. De quantos dias você realmente precisa no Brasil?
 
-::photo sunset
+::photo ilhagrande
 
 Um dos maiores erros que vemos quem vem de fora cometer ao planejar uma viagem ao Brasil é tentar visitar destinos demais em pouco tempo.
 
@@ -240,7 +240,7 @@ Afinal, as suas férias devem ser para viver o Brasil, e não para esperar em ae
 
 ## Pronto para descobrir o seu Brasil?
 
-::photo sunset
+::photo sunsetwatch
 
 O Brasil é muito mais do que um destino. É um conjunto de paisagens, sabores, pessoas e histórias que tornam cada viagem completamente diferente.
 

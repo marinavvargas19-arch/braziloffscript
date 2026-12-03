@@ -1,8 +1,8 @@
 # Cómo planificar un viaje a Brasil: una guía local
 
-*Dónde ir, cuándo viajar y cómo descubrir Brasil más allá de lo evidente.*
+*Dónde ir, cuándo viajar y cómo vivir el Brasil de verdad, como lo viven los locales.*
 
-::photo cover
+::photo paraty
 
 Brasil es probablemente mucho más grande, diverso y sorprendente de lo que imaginas.
 
@@ -10,7 +10,7 @@ Quizá ya sueñes con Río de Janeiro, con saborear una caipirinha junto al mar 
 
 Esa es la belleza de viajar por Brasil. Siempre hay otra faceta del país esperando a ser descubierta.
 
-Como agencia de viajes brasileña con conocimiento local, hemos preparado esta guía para ayudarte a planificar un viaje que vaya más allá de lo evidente.
+Como agencia de viajes brasileña con conocimiento local, hemos preparado esta guía para ayudarte a planificar un viaje que no siga el guion de siempre.
 
 ## 1. Encuentra tu manera de vivir Brasil
 
@@ -18,7 +18,7 @@ Antes de elegir destinos, piensa en lo que realmente quieres vivir.
 
 Brasil es un país de contrastes extraordinarios, donde cada región tiene sus propios paisajes, tradiciones, sabores y ritmos.
 
-::gallery rio jaguar cover bahia
+::gallery capoeira amazonsunset dunes trancosogarden
 
 - **Cultura, playas y paisajes icónicos:** Río de Janeiro y Salvador.
 - **Fauna y naturaleza inmersiva:** El Pantanal y la selva amazónica.
@@ -45,7 +45,7 @@ La mejor época para visitar Brasil depende de la experiencia con la que sueñas
 
 ### De diciembre a marzo — Verano, playas y cultura vibrante
 
-::gallery rio trancoso
+::gallery ipanema trancosoboat
 
 El verano brasileño trae largos días de playa, noches tropicales y algunas de las celebraciones más emblemáticas del país.
 
@@ -58,7 +58,7 @@ Es una época muy popular para viajar, así que encontrarás mayor demanda duran
 
 ### De abril a junio — Días tranquilos y naturaleza inmersiva
 
-::gallery amazon chapada
+::gallery riverboat chapada
 
 Cuando desaparecen las multitudes del verano, Brasil revela su lado más tranquilo.
 
@@ -71,7 +71,7 @@ Una época maravillosa para quienes buscan conectar con la naturaleza y explorar
 
 ### De julio a septiembre — Maravillas naturales extraordinarias
 
-::gallery cover jaguar
+::gallery lencoissunset macaws
 
 Aunque es invierno en Brasil, algunos de los destinos naturales más espectaculares del país disfrutan de excelentes condiciones para viajar.
 
@@ -84,7 +84,7 @@ Aunque es invierno en Brasil, algunos de los destinos naturales más espectacula
 
 ### De octubre a noviembre — Escapadas tropicales y aventuras submarinas
 
-::gallery noronha alagoas
+::gallery noronhabay alagoas
 
 Descubre la costa del nordeste de Brasil antes de las vacaciones de verano más concurridas.
 
@@ -99,7 +99,7 @@ Si tus fechas son flexibles, elige primero las experiencias con las que sueñas.
 
 ## 3. ¿Cuántos días necesitas realmente en Brasil?
 
-::photo sunset
+::photo ilhagrande
 
 Uno de los mayores errores que vemos entre los viajeros internacionales al planificar un viaje a Brasil es intentar visitar demasiados destinos en muy poco tiempo.
 
@@ -240,7 +240,7 @@ Al fin y al cabo, tus vacaciones son para vivir Brasil, no para esperar en aerop
 
 ## ¿Listo para descubrir tu Brasil?
 
-::photo sunset
+::photo sunsetwatch
 
 Brasil es mucho más que un destino. Es un conjunto de paisajes, sabores, personas e historias que hacen que cada viaje sea completamente diferente.
 

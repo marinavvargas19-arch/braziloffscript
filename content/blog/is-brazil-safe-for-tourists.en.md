@@ -2,7 +2,7 @@
 
 *What the official advisories say, where the real risks are and how to avoid them.*
 
-::photo rio
+::photo bonde
 
 Yes, Brazil is safe for tourists who travel with the same street sense they would use in any big city, and most of the roughly nine million foreign visitors who came in 2025 went home with nothing worse than a sunburn. The real risks are specific and avoidable: phone theft, beach snatching, drink spiking and unlicensed taxis in the large cities, not the nature destinations most travelers dream about.
 
