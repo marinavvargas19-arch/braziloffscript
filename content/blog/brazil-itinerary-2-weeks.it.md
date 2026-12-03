@@ -2,7 +2,7 @@
 
 *Come dividere 14 giorni senza passarne metà negli aeroporti, con i tempi reali di spostamento tra una tappa e l'altra.*
 
-::photo iguazu
+::photo itinerary
 
 Due settimane in Brasile bastano per **tre o quattro basi**, non sei. I percorsi che funzionano meglio abbinano Rio de Janeiro a uno o due paesaggi molto diversi: le cascate dell'Iguaçu e la costa di Bahia, il Pantanal e Bonito, oppure le dune dei Lençóis Maranhenses e Jericoacoara lungo la Rota das Emoções.
 

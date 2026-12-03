@@ -2,7 +2,7 @@
 
 *Cómo repartir 14 días sin pasar la mitad en aeropuertos, con los tiempos reales de traslado.*
 
-::photo iguazu
+::photo itinerary
 
 Dos semanas en Brasil alcanzan para **tres o cuatro bases**, no seis. Las rutas que mejor funcionan combinan Río de Janeiro con uno o dos paisajes muy distintos: las Cataratas del Iguazú y la costa de Bahía, el Pantanal y Bonito, o las dunas de los Lençóis Maranhenses y Jericoacoara, por la Rota das Emoções.
 

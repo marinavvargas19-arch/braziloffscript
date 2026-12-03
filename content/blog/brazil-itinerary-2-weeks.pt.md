@@ -2,7 +2,7 @@
 
 *Como dividir 14 dias sem passar metade deles em aeroportos, com os tempos reais de deslocamento.*
 
-::photo iguazu
+::photo itinerary
 
 Duas semanas no Brasil dão para **três ou quatro bases**, não seis. Os roteiros que melhor funcionam juntam o Rio de Janeiro com uma ou duas paisagens bem diferentes: Cataratas do Iguaçu e litoral da Bahia, Pantanal e Bonito, ou as dunas dos Lençóis Maranhenses e Jericoacoara, na Rota das Emoções.
 

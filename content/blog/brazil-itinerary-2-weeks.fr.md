@@ -2,7 +2,7 @@
 
 *Comment répartir 14 jours sans en passer la moitié dans les aéroports, avec les vrais temps de trajet entre les étapes.*
 
-::photo iguazu
+::photo itinerary
 
 Deux semaines au Brésil, c'est assez pour **trois ou quatre étapes**, pas six. Les circuits qui fonctionnent le mieux associent Rio de Janeiro à un ou deux paysages très différents : les chutes d'Iguaçu et la côte de Bahia, le Pantanal et Bonito, ou les dunes des Lençóis Maranhenses et Jericoacoara, sur la Rota das Emoções.
 

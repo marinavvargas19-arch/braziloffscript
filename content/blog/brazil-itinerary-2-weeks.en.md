@@ -2,7 +2,7 @@
 
 *How to split 14 days without spending half of them in airports, with real travel times between stops.*
 
-::photo iguazu
+::photo itinerary
 
 Two weeks in Brazil is enough for **three or four bases**, not six. The routes that work best pair Rio de Janeiro with one or two very different landscapes: Iguaçu Falls and the Bahia coast, the Pantanal and Bonito, or the Lençóis Maranhenses dunes and Jericoacoara along the Rota das Emoções.
 
