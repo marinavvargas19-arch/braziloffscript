@@ -2,7 +2,7 @@
 
 *Quand aller à Rio, en Amazonie, dans le Pantanal, aux Lençóis Maranhenses, à Noronha et ailleurs, avec le calendrier que nous utilisons pour organiser de vrais voyages.*
 
-::photo lagoon
+::photo jerisunset
 
 Pour un premier voyage, la meilleure période pour partir au Brésil va en général **de juin à octobre** : le Pantanal est sec et les jaguars se laissent facilement observer, les lagunes des Lençóis Maranhenses sont pleines, les pistes de sable du Jalapão sont praticables et Rio profite du soleil, avec des maximales de 25 à 28 °C. De décembre à mars, c'est la saison des plages et du carnaval (en 2027, **du 6 au 9 février**), mais aussi la période la plus chaude, la plus pluvieuse et la plus chère dans une bonne partie du pays.
 
@@ -53,7 +53,7 @@ Vous savez déjà quand vous pouvez partir ? Commencez ici. Pour chaque mois, no
 
 **De juillet à septembre : faune et dunes.** C'est la saison sèche à l'intérieur des terres et la meilleure fenêtre pour le Pantanal, les Lençóis, le Jalapão et Bonito. Juillet est chargé à cause des vacances scolaires brésiliennes : réservez tôt vols intérieurs et lodges. Août et septembre sont nos mois préférés pour combiner nature et Rio.
 
-::photo jaguar
+::photo pantaneiro
 
 **Octobre et novembre : l'intersaison.** Les lagunes des Lençóis rétrécissent mais gardent de l'eau jusqu'en octobre la plupart des années, le Pantanal est à son plus sec (et à son plus chaud), et l'Amazonie dévoile ses plages de rivière. Rio se réchauffe sans la foule de l'été. Un bon rapport qualité-prix presque partout.
 

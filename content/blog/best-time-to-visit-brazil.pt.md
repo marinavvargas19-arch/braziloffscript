@@ -2,7 +2,7 @@
 
 *Quando ir ao Rio, à Amazônia, ao Pantanal, aos Lençóis Maranhenses, a Noronha e mais, com o calendário que usamos para montar viagens de verdade.*
 
-::photo lagoon
+::photo jerisunset
 
 Para quem vem ao Brasil pela primeira vez, a melhor época costuma ser **de junho a outubro**: o Pantanal está seco e as onças aparecem com facilidade, as lagoas dos Lençóis Maranhenses estão cheias, as estradas de areia do Jalapão estão abertas e o Rio tem sol com máximas entre 25 e 28°C. De dezembro a março é temporada de praia e de Carnaval (em 2027, **de 6 a 9 de fevereiro**), mas também o período mais quente, chuvoso e caro em boa parte do país.
 
@@ -53,7 +53,7 @@ Já sabe quando vai viajar? Comece por aqui. Para cada mês, escolhemos o único
 
 **Julho a setembro: bichos e dunas.** É a seca no interior e a melhor janela para Pantanal, Lençóis, Jalapão e Bonito. Julho é cheio por causa das férias escolares brasileiras, então vale reservar voos e pousadas cedo. Agosto e setembro são os nossos meses favoritos para juntar natureza e Rio.
 
-::photo jaguar
+::photo pantaneiro
 
 **Outubro e novembro: meia-estação.** As lagoas dos Lençóis diminuem, mas na maioria dos anos ainda têm água em outubro. O Pantanal está no auge da seca (e do calor) e a Amazônia mostra suas praias de rio. O Rio esquenta sem a multidão do verão. Bom custo-benefício em quase todo lugar.
 
