@@ -70,7 +70,7 @@ The national parks at Iguazu Falls and the Pantanal are specifically excluded fr
 
 Many women travel here alone and love it. The same rules apply, with extra attention to drinks, dating apps and late-night transport. Share your plans with someone at home, take Uber or a licensed taxi at night, and choose small, well-reviewed hotels in central areas.
 
-If you'd rather not go completely alone, there's a middle ground: travel with a group of women. At Brazil Off Script, we run women-only trips built around experiences that are harder to arrange on your own, from surf trips and kitesurfing to yoga retreats. You share the trip with women who like the same pace and the same kind of adventure, with local guides and every transfer arranged. It's the freedom of a solo trip, without having to worry about the logistics or about being on your own at night.
+If you'd rather not go completely alone, there's a middle ground: travel with a group of women. Brazil Off Script is preparing women-only group trips with partners we trust, built around experiences that are harder to arrange on your own, like surfing, kitesurfing and yoga retreats. In the meantime, we plan private trips for women traveling solo or with friends, with local guides and every transfer arranged. You get the freedom of a solo trip without worrying about logistics or about being on your own at night.
 
 ::tour /tours/rio-for-women
 

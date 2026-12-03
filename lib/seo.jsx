@@ -113,12 +113,13 @@ export const PAGE_SEO = {
     it: ["Chi siamo: un'agenzia di viaggi locale in Brasile", "Scopri Brazil Off Script: un'agenzia di viaggi brasiliana fondata da Marina Vargas che crea viaggi su misura, autentici e senza fretta."],
   },
   faq: {
-    en: ["Brazil Travel FAQ: Safety, Costs & Planning", "Answers to the questions travelers ask before a trip to Brazil: how far ahead to plan, safety, typical daily costs, flights, dietary needs, families and cancellations."],
-    es: ["Preguntas frecuentes sobre viajar a Brasil", "Respuestas a las dudas más comunes antes de viajar a Brasil: con cuánta antelación planificar, seguridad, costes, vuelos, dietas, familias y cancelaciones."],
-    pt: ["Perguntas frequentes: viajar pelo Brasil", "Respostas às dúvidas mais comuns antes de uma viagem pelo Brasil: antecedência, segurança, custos, voos, restrições alimentares, famílias e cancelamentos."],
-    fr: ["FAQ voyage au Brésil : sécurité, budget, organisation", "Les réponses aux questions qu'on se pose avant un voyage au Brésil : quand réserver, sécurité, budget, vols, régimes alimentaires, familles et annulations."],
-    it: ["FAQ viaggio in Brasile: sicurezza, costi e organizzazione", "Le risposte alle domande più comuni prima di un viaggio in Brasile: quando prenotare, sicurezza, costi, voli, esigenze alimentari, famiglie e cancellazioni."],
+    en: ["Brazil Travel FAQ: Visas, Best Time, Costs & Safety", "20 answers before your Brazil trip: e-Visa rules, best time to go, how many days, costs, safety, vaccines, tipping, getting around and how planning works."],
+    es: ["Preguntas frecuentes para viajar a Brasil: visa, época y costes", "20 respuestas antes de viajar a Brasil: visa, mejor época, cuántos días, costes, seguridad, vacunas, propinas, transporte y cómo planificamos."],
+    pt: ["Perguntas frequentes: visto, melhor época e custos no Brasil", "20 respostas antes de viajar pelo Brasil: visto, melhor época, quantos dias, custos, segurança, vacinas, gorjeta, transporte e como planejamos."],
+    fr: ["FAQ voyage au Brésil : visa, saison, budget et sécurité", "20 réponses avant votre voyage au Brésil : e-Visa, meilleure saison, durée, budget, sécurité, vaccins, pourboires, transports et organisation."],
+    it: ["FAQ viaggio in Brasile: visto, periodo, costi e sicurezza", "20 risposte prima del viaggio in Brasile: e-Visa, periodo migliore, quanti giorni, costi, sicurezza, vaccini, mance, spostamenti e organizzazione."],
   },
+
   contact: {
     en: ["Contact a Local Brazil Travel Expert", "Get in touch with Brazil Off Script by WhatsApp or email and start planning a private, tailor-made trip to Brazil with a local expert."],
     es: ["Contacto con una experta local en Brasil", "Escríbenos por WhatsApp o correo y empieza a planificar un viaje privado y a medida por Brasil con una experta local."],

@@ -70,7 +70,7 @@ Les parcs nationaux des chutes d'Iguaçu et du Pantanal sont expressément exclu
 
 Beaucoup de femmes voyagent seules au Brésil et adorent l'expérience. Les mêmes règles s'appliquent, avec une attention particulière aux boissons, aux applications de rencontre et aux transports tard le soir. Partagez votre programme avec un proche, prenez un Uber ou un taxi officiel la nuit et choisissez de petits hôtels bien notés dans des quartiers centraux.
 
-Si vous préférez ne pas partir complètement seule, il existe un juste milieu : voyager en groupe de femmes. Chez Brazil Off Script, nous organisons des voyages entre femmes autour d'expériences plus difficiles à monter seule, du surf et du kitesurf aux retraites de yoga. Vous partagez le voyage avec des femmes qui aiment le même rythme et le même genre d'aventure, avec des guides locaux et tous les transferts organisés. La liberté d'un voyage en solo, sans vous soucier de la logistique ni d'être seule le soir.
+Si vous préférez ne pas partir complètement seule, il existe un juste milieu : voyager en groupe de femmes. Chez Brazil Off Script, nous préparons des voyages de groupe entre femmes avec des partenaires de confiance, autour d'expériences plus difficiles à monter seule, comme le surf, le kitesurf et les retraites de yoga. En attendant, nous organisons des voyages privés pour les femmes qui voyagent seules ou entre amies, avec des guides locaux et tous les transferts organisés. La liberté d'un voyage en solo, sans vous soucier de la logistique ni d'être seule le soir.
 
 ::tour /tours/rio-for-women
 

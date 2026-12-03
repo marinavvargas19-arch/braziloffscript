@@ -64,7 +64,7 @@ En la naturaleza: Bonito, Fernando de Noronha, los Lençóis Maranhenses, Jalap�
 
 Muchas mujeres viajan solas y lo disfrutan. Presta más atención a las bebidas, las apps de citas y el transporte nocturno, comparte tu itinerario y elige hoteles pequeños y bien valorados en zonas céntricas.
 
-Y si no quieres ir completamente sola, hay un punto medio: viajar en un grupo solo de mujeres. En Brazil Off Script organizamos viajes para mujeres con experiencias que cuesta más armar por tu cuenta, como surf y kitesurf y retiros de yoga. Compartes el viaje con mujeres que disfrutan del mismo ritmo y del mismo tipo de aventura, con guías locales y todos los traslados resueltos. Es la libertad de un viaje sola, sin preocuparte por la logística ni por estar sola de noche.
+Y si no quieres ir completamente sola, hay un punto medio: viajar en un grupo solo de mujeres. En Brazil Off Script estamos preparando viajes en grupo solo para mujeres junto a socios de confianza, con experiencias que cuesta más armar por tu cuenta, como surf, kitesurf y retiros de yoga. Mientras tanto, planificamos viajes privados para mujeres que viajan solas o con amigas, con guías locales y todos los traslados resueltos. Es la libertad de un viaje sola, sin preocuparte por la logística ni por estar sola de noche.
 
 ::tour /tours/rio-for-women
 

@@ -60,7 +60,7 @@ Nos destinos de natureza: Bonito, Fernando de Noronha, Lençóis Maranhenses, Ja
 
 Muitas mulheres viajam sozinhas pelo país e amam a experiência. Redobre a atenção com bebidas, apps de namoro e transporte à noite, compartilhe o roteiro com alguém e prefira hotéis pequenos e bem avaliados em áreas centrais.
 
-E para quem não quer ir totalmente sozinha, existe um meio-termo: viajar em grupo só de mulheres. Na Brazil Off Script, organizamos viagens femininas com experiências que são mais difíceis de montar por conta própria, como surf e kitesurf e retiros de yoga. Você divide a viagem com mulheres que curtem o mesmo ritmo e o mesmo tipo de aventura, com guias locais e todos os traslados organizados. É a liberdade de uma viagem solo, sem a preocupação com a logística nem com ficar sozinha à noite.
+E para quem não quer ir totalmente sozinha, existe um meio-termo: viajar em grupo só de mulheres. Na Brazil Off Script, estamos preparando viagens em grupo só para mulheres com parceiros de confiança, com experiências que são mais difíceis de montar por conta própria, como surfe, kitesurfe e retiros de yoga. Enquanto isso, planejamos viagens privativas para mulheres que viajam sozinhas ou com amigas, com guias locais e todos os traslados organizados. É a liberdade de uma viagem solo, sem a preocupação com a logística nem com ficar sozinha à noite.
 
 ::tour /tours/rio-for-women
 

@@ -70,7 +70,7 @@ I parchi nazionali delle cascate dell'Iguaçu e del Pantanal sono espressamente 
 
 Molte donne viaggiano da sole in Brasile e lo adorano. Valgono le stesse regole, con un'attenzione in più a bevande, app di incontri e spostamenti a tarda sera. Condividi il tuo programma con qualcuno a casa, la sera prendi Uber o un taxi autorizzato e scegli piccoli hotel ben recensiti in zone centrali.
 
-Se preferisci non partire del tutto da sola, c'è una via di mezzo: viaggiare in un gruppo di sole donne. In Brazil Off Script organizziamo viaggi al femminile costruiti intorno a esperienze più difficili da organizzare da sola, dal surf e il kitesurf ai ritiri di yoga. Condividi il viaggio con donne che amano lo stesso ritmo e lo stesso tipo di avventura, con guide locali e tutti i trasferimenti organizzati. La libertà di un viaggio in solitaria, senza pensare alla logistica né al fatto di essere sola la sera.
+Se preferisci non partire del tutto da sola, c'è una via di mezzo: viaggiare in un gruppo di sole donne. In Brazil Off Script stiamo preparando viaggi di gruppo per sole donne insieme a partner di fiducia, con esperienze più difficili da organizzare da sola, come surf, kitesurf e ritiri di yoga. Nel frattempo organizziamo viaggi privati per donne che viaggiano da sole o con amiche, con guide locali e tutti i trasferimenti organizzati. La libertà di un viaggio in solitaria, senza pensare alla logistica né al fatto di essere sola la sera.
 
 ::tour /tours/rio-for-women
 
