@@ -110,7 +110,7 @@ export default function BookingPanel({ tour, locale = "en" }) {
       <div className="rounded-t-2xl bg-gradient-to-br from-leaf-d to-leaf p-6 flex items-center gap-4 text-cream-50 relative overflow-hidden">
         <div className="absolute -right-8 -top-8 w-40 h-40 rounded-full bg-gold/20 blur-2xl" />
         <Avatar
-          src="/marina-vargas-contact.jpeg"
+          src="/marina-vargas-avatar.jpg"
           size={64}
           alt="Marina Vargas"
           className="border-[3px] border-cream-50/25 relative [background-size:220%] [background-position:50%_72%]"

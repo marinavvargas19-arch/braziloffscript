@@ -96,4 +96,4 @@ Na Brazil Off Script, costumamos recomendar que quem vem pela primeira vez faça
 
 ### Sobre a autora
 
-Marina Vargas é a fundadora da Brazil Off Script, uma agência de viagens boutique brasileira dedicada a criar viagens personalizadas além do óbvio. Ela compartilha experiências vividas em primeira mão, conhecimento local e a paixão por ajudar viajantes a descobrir a extraordinária diversidade do país, uma viagem marcante de cada vez.
+Marina Vargas é economista e foi product manager em empresas de fintech. Passou anos planejando viagens para os amigos antes de transformar isso em profissão e fundou a Brazil Off Script para criar viagens privativas pelo Brasil, planejadas em detalhe e pensadas a partir das pessoas e dos lugares que os locais amam.

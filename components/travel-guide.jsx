@@ -33,7 +33,7 @@ export function guideMetadata(slug, locale = 'en') {
   const url = BLOG_ORIGIN + blogPath(slug, locale);
   return {
     title: { absolute: article.title }, description: article.description,
-    authors: [{ name: 'Marina Vargas', url: `${url}#author` }],
+    authors: [{ name: 'Marina Vargas', url: `${BLOG_ORIGIN}/about#marina` }],
     alternates: blogAlternates(slug, locale),
     openGraph: {
       title: article.title, description: article.description, type: 'article', url,
@@ -56,7 +56,7 @@ export function blogMetadata(locale = 'en') {
 
 function AuthorLine({ article }) {
   return <div className="flex items-center gap-3 text-sm mt-7">
-    <img src="/marina-vargas-contact.jpeg" width={48} height={48} alt="Marina Vargas" className="w-12 h-12 object-cover rounded-full" style={{ objectPosition: '50% 68%' }} />
+    <img src="/marina-vargas-avatar.jpg" width={48} height={48} alt="Marina Vargas" className="w-12 h-12 object-cover rounded-full" />
     <div><a href="#author" className="font-semibold underline decoration-line underline-offset-4">Marina Vargas</a><div className="text-muted text-xs mt-1">{blogCopy[article.locale].founder}</div></div>
     <span className="hidden sm:block ml-auto text-muted text-xs">{article.readMinutes} {blogCopy[article.locale].readTime}</span>
   </div>;
@@ -111,7 +111,7 @@ function Blocks({ blocks, locale }) {
       }
       nodes.push(<div key={`durations-${i}`} className={styles.durations}>{cards}</div>); i--;
     } else if (blocks[i] === `### ${blogCopy[locale].author}`) {
-      nodes.push(<section id="author" key="author" className={styles.author}><img src="/marina-vargas-contact.jpeg" alt="Marina Vargas" width={80} height={80} loading="lazy" className="w-20 h-20 rounded-full object-cover mb-5" style={{objectPosition:'50% 68%'}} />{blocks.slice(i).map((block,j) => <Block key={j} block={block} locale={locale} />)}</section>); break;
+      nodes.push(<section id="author" key="author" className={styles.author}><img src="/marina-vargas-avatar.jpg" alt="Marina Vargas" width={80} height={80} loading="lazy" className="w-20 h-20 rounded-full object-cover mb-5" />{blocks.slice(i).map((block,j) => <Block key={j} block={block} locale={locale} />)}</section>); break;
     } else nodes.push(<Block key={i} block={blocks[i]} locale={locale} />);
   }
   return nodes;
@@ -135,7 +135,7 @@ export default function TravelGuide({ article }) {
     datePublished: article.published, dateModified: article.modified,
     mainEntityOfPage: { '@type': 'WebPage', '@id': url }, inLanguage: LANGUAGES[locale].tag,
     articleSection: article.category,
-    author: { '@type': 'Person', name: 'Marina Vargas', jobTitle: copy.founder, url: `${url}#author` },
+    author: { '@type': 'Person', '@id': `${BLOG_ORIGIN}/about#marina`, name: 'Marina Vargas', jobTitle: copy.founder, url: `${BLOG_ORIGIN}/about#marina`, image: `${BLOG_ORIGIN}/marina-vargas-avatar.jpg`, sameAs: ['https://www.instagram.com/marina.offscript/'] },
     publisher: { '@type': 'Organization', name: 'Brazil Off Script', url: BLOG_ORIGIN, logo: { '@type': 'ImageObject', url: `${BLOG_ORIGIN}/logo.png` } },
     image: [`${BLOG_ORIGIN}/blog/brazil-travel-guide-og.jpg`],
     articleBody: blocks.filter(b => !b.startsWith('::')).join('\n\n').replace(/^[#>]+ /gm, '').replace(/\*/g, ''),

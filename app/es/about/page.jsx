@@ -1,3 +1,4 @@
+import { FounderSection } from "@/components/founder-section";
 import { pageMeta } from "@/lib/seo";
 import { languageAlternates } from "@/lib/i18n";
 import { Container, SectionHead } from "@/components/ui/section";
@@ -43,6 +44,7 @@ export default function AboutPage() {
         </Container>
       </section>
 
+      <FounderSection locale="es"/>
       <section className="py-20">
         <Container className="grid md:grid-cols-12 gap-8">
           <div className="md:col-span-5"><SectionHead eyebrow="Nuestra filosofía" title="Brasil, como lo vivimos aquí."/></div>

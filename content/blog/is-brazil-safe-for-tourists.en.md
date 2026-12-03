@@ -108,4 +108,4 @@ At Brazil Off Script, we usually recommend that first-time visitors spend their 
 
 ### About the author
 
-Marina Vargas is the founder of Brazil Off Script, a boutique Brazilian travel agency dedicated to creating personalized journeys beyond the obvious. She shares firsthand experiences, local insights and a passion for helping travelers discover the country's extraordinary diversity, one meaningful journey at a time.
+Marina Vargas is an economist and a former product manager at fintech companies. She spent years planning trips for friends before turning it into her job, and founded Brazil Off Script to design private trips across Brazil, planned in detail and built around the people and places locals love.

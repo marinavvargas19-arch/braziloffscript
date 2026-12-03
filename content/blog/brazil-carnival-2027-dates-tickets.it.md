@@ -86,4 +86,4 @@ Da Brazil Off Script creiamo viaggi su misura che ti portano al carnevale giusto
 
 ### L'autrice
 
-Marina Vargas è la fondatrice di Brazil Off Script, un'agenzia di viaggi boutique brasiliana che crea viaggi su misura oltre il già visto. Condivide esperienze vissute in prima persona, consigli da chi conosce il territorio e la passione di aiutare i viaggiatori a scoprire la straordinaria varietà del paese, un viaggio significativo alla volta.
+Marina Vargas è economista ed ex product manager nel settore fintech. Per anni ha organizzato i viaggi dei suoi amici prima di farne il suo lavoro, e ha fondato Brazil Off Script per creare viaggi privati in Brasile, curati nei dettagli e costruiti intorno alle persone e ai luoghi che la gente del posto ama.

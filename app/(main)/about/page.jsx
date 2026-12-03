@@ -4,6 +4,7 @@ import { Container, SectionHead } from "@/components/ui/section";
 import { NewsletterBand } from "@/components/layout/newsletter";
 import { Button } from "@/components/ui/button";
 import { ReviewsSection } from "@/components/reviews-section";
+import { FounderSection } from "@/components/founder-section";
 import { Sparkles, Users, Compass, Heart, Shield, Phone, ArrowRight } from "lucide-react";
 
 export const metadata = { ...pageMeta("about", "en"), alternates: { canonical: "/about", languages: languageAlternates("/about") } };
@@ -39,6 +40,8 @@ export default function AboutPage() {
           </p>
         </Container>
       </section>
+
+      <FounderSection locale="en"/>
 
       {/* Philosophy + gallery */}
       <section className="py-14 sm:py-20">
