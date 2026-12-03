@@ -11,7 +11,7 @@ export const metadata = { ...pageMeta("about", "en"), alternates: { canonical: "
 
 const HOW_STEPS = [
   { n: "01", t: "Tell us your dream",      d: "Take our 60-second quiz, or send us a note. We'll learn about your style, pace, and what kind of Brazil you're imagining.",                                                     icon: Sparkles },
-  { n: "02", t: "Meet your local expert",  d: "You're matched with a Brazil-based destination expert in the region(s) you want to explore. Real human, not a chatbot — and never a call center.",                             icon: Users    },
+  { n: "02", t: "Meet your Brazil expert",  d: "You're matched with a Brazil-based travel expert who knows the places you want to see. A real person, not a chatbot, and never a call center.",                             icon: Users    },
   { n: "03", t: "We design a draft",       d: "Within 48 hours, your expert sends a personalized proposal — accommodations, transfers, experiences, costs. Transparent, no obligation.",                                      icon: Compass  },
   { n: "04", t: "Refine it together",      d: "Unlimited revisions until it feels right. Move days, swap stays, add or remove experiences — we iterate as long as you need.",                                                 icon: Heart    },
   { n: "05", t: "Pay & relax",             d: "Confirm with a deposit through a secure payment link. We book and confirm everything, send your final document, and stay on call.",                                            icon: Shield   },
