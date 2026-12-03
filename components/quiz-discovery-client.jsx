@@ -228,7 +228,7 @@ export default function QuizDiscoveryClient({ locale = "en" }) {
                       <Link key={t.slug} href={href(`/tours/${t.slug}`)} className="group block">
                         <Card>
                           <div className="relative overflow-hidden aspect-[4/3]">
-                            <img src={t.img} className="w-full h-full object-cover transition duration-700 group-hover:scale-105" alt=""/>
+                            <img src={t.img} className="w-full h-full object-cover transition duration-700 group-hover:scale-105" alt={t.title}/>
                             <div className="absolute top-3 left-3 flex gap-2">
                               <Badge variant="light">{t.days} {es ? "días" : "days"}</Badge>
                               {i === 0 && <Badge variant="terra">{es ? "Mejor opción" : "Top pick"}</Badge>}

@@ -19,6 +19,37 @@ export const PLACE = {
 const LANG = { en: "en", es: "es", pt: "pt-BR", fr: "fr", it: "it" };
 const pick = (map, locale) => map?.[locale] ?? map?.en;
 
+// ---- Social previews (WhatsApp, X, LinkedIn, AI answer cards) ----
+
+export const DEFAULT_OG_IMAGE = `${ORIGIN}/blog/brazil-travel-guide-og.jpg`;
+
+const absolute = src => !src ? DEFAULT_OG_IMAGE : src.startsWith("http") ? src : ORIGIN + src;
+
+export function socialMeta(title, description, image) {
+  const url = absolute(image);
+  return {
+    openGraph: { title, description, type: "website", siteName: SITE.name, images: [url] },
+    twitter: { card: "summary_large_image", title, description, images: [url] },
+  };
+}
+
+// Search engines show ~155 characters; cut at a word boundary instead of mid-word.
+export function clipDescription(text, max = 158) {
+  if (!text || text.length <= max) return text;
+  const cut = text.slice(0, max - 1);
+  return cut.slice(0, cut.lastIndexOf(" ")).replace(/[\s,;:—–-]+$/, "") + "…";
+}
+
+// Search-friendly titles for the packaged itineraries (their display names are poetic).
+const TOUR_SEO_TITLE = {
+  "best-of-brazil-10-days":   { en: "Best of Brazil in 10 Days: Rio & Trancoso Itinerary", es: "Lo mejor de Brasil en 10 días: Río y Trancoso", pt: "O melhor do Brasil em 10 dias: Rio e Trancoso", fr: "Le meilleur du Brésil en 10 jours : Rio et Trancoso", it: "Il meglio del Brasile in 10 giorni: Rio e Trancoso" },
+  "women-who-explore":        { en: "Lençóis Maranhenses Women's Trip (6 Days)", es: "Viaje para mujeres a Lençóis Maranhenses (6 días)", pt: "Viagem para mulheres nos Lençóis Maranhenses (6 dias)", fr: "Voyage entre femmes aux Lençóis Maranhenses (6 jours)", it: "Viaggio per donne ai Lençóis Maranhenses (6 giorni)" },
+  "lencois-women-trek":       { en: "Lençóis Maranhenses Trek for Women (7 Days)", es: "Trekking en Lençóis Maranhenses para mujeres (7 días)", pt: "Travessia dos Lençóis Maranhenses para mulheres (7 dias)", fr: "Trek aux Lençóis Maranhenses entre femmes (7 jours)", it: "Trekking ai Lençóis Maranhenses per donne (7 giorni)" },
+  "rio-for-women":            { en: "Rio de Janeiro Women's Trip (6 Days)", es: "Viaje para mujeres a Río de Janeiro (6 días)", pt: "Viagem para mulheres no Rio de Janeiro (6 dias)", fr: "Voyage entre femmes à Rio de Janeiro (6 jours)", it: "Viaggio per donne a Rio de Janeiro (6 giorni)" },
+  "amazon-women-exploration": { en: "Amazon Rainforest Women's Trip (7 Days)", es: "Viaje para mujeres a la Amazonía (7 días)", pt: "Viagem para mulheres na Amazônia (7 dias)", fr: "Voyage entre femmes en Amazonie (7 jours)", it: "Viaggio per donne in Amazzonia (7 giorni)" },
+  "honeymoon-brazil":         { en: "Brazil Honeymoon: Trancoso or Fernando de Noronha", es: "Luna de miel en Brasil: Trancoso o Fernando de Noronha", pt: "Lua de mel no Brasil: Trancoso ou Fernando de Noronha", fr: "Lune de miel au Brésil : Trancoso ou Fernando de Noronha", it: "Luna di miele in Brasile: Trancoso o Fernando de Noronha" },
+};
+
 const DEST_TITLE = {
   en: p => `${p} Tailor-Made Trips & Local Travel Tips`,
   es: p => `${p}: viajes a medida y consejos locales`,
@@ -51,12 +82,18 @@ export function categoryTitle(slug, name, locale = "en") {
   return pick(CATEGORY_TITLE[slug], locale) || name;
 }
 
+export function placeName(slug, locale = "en") {
+  return pick(PLACE[slug], locale);
+}
+
 export function destinationTitle(slug, name, locale = "en") {
   const place = pick(PLACE[slug], locale);
   return place ? (DEST_TITLE[locale] || DEST_TITLE.en)(place) : name;
 }
 
 export function tourTitle(tour, locale = "en") {
+  const seo = pick(TOUR_SEO_TITLE[tour.slug], locale);
+  if (seo) return seo;
   const place = pick(PLACE[tour.slug], locale);
   return place ? (TOUR_TITLE[locale] || TOUR_TITLE.en)(place, tour.days) : tour.title;
 }
@@ -64,7 +101,7 @@ export function tourTitle(tour, locale = "en") {
 export function tourDescription(tour, locale = "en") {
   if (!tour) return undefined;
   const lead = tour.days ? (TOUR_DESC[locale] || TOUR_DESC.en)(tour.days) + " " : "";
-  return lead + (tour.blurb || "");
+  return clipDescription(lead + (tour.blurb || ""));
 }
 
 export const PAGE_SEO = {
@@ -135,7 +172,8 @@ export const PAGE_SEO = {
 
 export function pageMeta(key, locale = "en") {
   const [title, description] = pick(PAGE_SEO[key], locale);
-  return { title, description };
+  const short = clipDescription(description);
+  return { title, description: short, ...socialMeta(title, short) };
 }
 
 // ---- Structured data ----
@@ -159,6 +197,7 @@ export const organizationLd = {
   sameAs: [
     "https://www.instagram.com/offscriptbrazil/",
     "https://x.com/Braziloffscript",
+    "https://www.tiktok.com/@braziloffscript",
   ],
 };
 
@@ -201,6 +240,15 @@ export function tripLd(tour, path, locale = "en") {
   };
   if (tour.img) ld.image = tour.img.startsWith("http") ? tour.img : ORIGIN + tour.img;
   return ld;
+}
+
+// items: [[name, path], ...] — paths relative to the site root.
+export function breadcrumbLd(items) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: items.map(([name, path], i) => ({ "@type": "ListItem", position: i + 1, name, item: ORIGIN + path })),
+  };
 }
 
 export function JsonLd({ data }) {

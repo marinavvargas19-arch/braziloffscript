@@ -1,4 +1,4 @@
-import { tourDescription, tourTitle } from "@/lib/seo";
+import { socialMeta, tourDescription, tourTitle } from "@/lib/seo";
 import { languageAlternates } from "@/lib/i18n";
 import { TourRoutePage, resolveTour } from "@/app/(main)/tours/[slug]/page";
 import * as ES from "@/lib/data-es";
@@ -12,9 +12,12 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }) {
   const { slug } = await params;
   const tour = resolveTour(slug, ES, "es");
+  const title = tour ? tourTitle(tour, "es") : "Viaje";
+  const description = tourDescription(tour, "es");
   return {
-    title: tour ? tourTitle(tour, "es") : "Viaje",
-    description: tourDescription(tour, "es"),
+    title,
+    description,
+    ...socialMeta(title, description, tour?.img),
     alternates: {
       canonical: `/es/tours/${slug}`,
       languages: languageAlternates(`/tours/${slug}`),

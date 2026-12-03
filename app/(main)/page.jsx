@@ -10,6 +10,7 @@ import { NewsletterBand } from "@/components/layout/newsletter";
 import * as EN from "@/lib/data";
 import * as ES from "@/lib/data-es";
 import { HOME_LOCALES } from "@/lib/home-locales";
+import { socialMeta } from "@/lib/seo";
 import { homeLanguages, localePath } from "@/lib/i18n";
 
 const COPY = {
@@ -61,12 +62,13 @@ const COPY = {
 
 export const metadata = {
   title: { absolute: "Brazil Off Script — Tailor-Made Brazil Travel Agency, Planned by Locals" },
-  description: "Brazil Off Script is a local travel agency designing private, tailor-made trips across Brazil — Rio, Bahia, the Amazon, Pantanal, Lençóis Maranhenses, Iguaçu and more. Real Brazil, curated for you.",
+  description: "Local Brazil travel agency designing private, tailor-made trips: Rio, Bahia, the Amazon, Pantanal, Lençóis Maranhenses and more. Real Brazil, curated for you.",
+  ...socialMeta("Brazil Off Script — Tailor-Made Brazil Travel Agency", "Local Brazil travel agency designing private, tailor-made trips: Rio, Bahia, the Amazon, Pantanal, Lençóis Maranhenses and more. Real Brazil, curated for you.", "/start-beach.jpg"),
   alternates: { canonical: "/", languages: homeLanguages },
 };
 
 export default function HomePage({ locale = "en", Newsletter = NewsletterBand }) {
-  const { IMG, CATEGORIES, TOURS, REVIEWS, DESTINATIONS, DEST_TRIP } = locale === "es" ? ES : EN;
+  const { IMG, CATEGORIES, TOURS, DESTINATIONS, DEST_TRIP } = locale === "es" ? ES : EN;
   const copy = COPY[locale] || HOME_LOCALES[locale] || COPY.en;
   const href = path => localePath(path, locale);
   const pantanal = DESTINATIONS.find(destination => destination.slug === "pantanal");
@@ -93,7 +95,7 @@ export default function HomePage({ locale = "en", Newsletter = NewsletterBand })
             muted
             loop
             playsInline
-            preload="auto"
+            preload="metadata"
             poster={IMG.rioSugar}
             className="absolute inset-0 w-full h-full object-cover"
           />
@@ -189,7 +191,7 @@ export default function HomePage({ locale = "en", Newsletter = NewsletterBand })
               const tint = c.color === "terra" ? "224,122,78" : c.color === "leaf" ? "31,74,47" : "45,90,138";
               return (
                 <Link key={c.slug} href={href(`/journeys/${c.slug}`)} className="group relative rounded-2xl overflow-hidden block aspect-[4/3] md:aspect-[3/4]">
-                  <img src={heroImg} alt="" className="absolute inset-0 w-full h-full object-cover transition duration-700 group-hover:scale-[1.06]"/>
+                  <img src={heroImg} alt={c.name} className="absolute inset-0 w-full h-full object-cover transition duration-700 group-hover:scale-[1.06]"/>
                   {/* Soft brand-color tint, stronger near the bottom but never hiding the image */}
                   <div className="absolute inset-0" style={{background: `linear-gradient(to top, rgba(${tint},.5) 0%, rgba(${tint},.22) 55%, rgba(${tint},.08) 100%)`}}></div>
                   {/* Dark scrim concentrated at the bottom for text legibility */}
@@ -253,7 +255,7 @@ export default function HomePage({ locale = "en", Newsletter = NewsletterBand })
                     { src:"https://upload.wikimedia.org/wikipedia/commons/7/75/Dunas_e_lagoas_dos_Len%C3%A7ois_Maranhenses_%28cropped%29.jpg", label:"Lençóis Maranhenses", alt:"Lençóis Maranhenses dunes and lagoons", cls:"col-span-2 sm:col-start-1 sm:row-start-4" },
                   ].map((img, index) => (
                     <div key={img.src} className={`group relative overflow-hidden rounded-2xl shadow-[0_22px_50px_-32px_rgba(0,0,0,.75)] ${img.cls}`}>
-                      <img src={img.src} className="absolute inset-0 h-full w-full object-cover transition duration-700 group-hover:scale-[1.05]" alt={copy.places ? "" : img.alt}/>
+                      <img src={img.src} className="absolute inset-0 h-full w-full object-cover transition duration-700 group-hover:scale-[1.05]" alt={copy.places ? (copy.places[index] || img.label) : img.alt}/>
                       <div className="absolute inset-0 bg-gradient-to-t from-ink/82 via-ink/20 to-transparent"></div>
                       <div className="absolute inset-x-0 bottom-0 h-16 bg-gradient-to-t from-ink/78 to-transparent"></div>
                       <div className="absolute bottom-3 left-3 max-w-[calc(100%-1.5rem)] rounded-full bg-ink/92 px-3 py-1.5 text-[11.5px] font-bold leading-none text-cream-50 shadow-[0_14px_28px_-14px_rgba(0,0,0,.95)] ring-1 ring-cream-50/25 backdrop-blur-md [text-shadow:0_1px_2px_rgba(0,0,0,.85)]">
@@ -297,7 +299,7 @@ export default function HomePage({ locale = "en", Newsletter = NewsletterBand })
                 <Link key={t.slug} href={href(`/tours/${t.slug}`)} className="group h-full">
                   <Card className="h-full flex flex-col">
                     <div className="relative aspect-[4/3] overflow-hidden">
-                      <img src={t.img} alt="" className="w-full h-full object-cover transition duration-700 group-hover:scale-[1.05]"/>
+                      <img src={t.img} alt={t.title} className="w-full h-full object-cover transition duration-700 group-hover:scale-[1.05]"/>
                       <div className="absolute top-4 left-4 flex flex-wrap gap-2">
                         <Badge variant="inkSolid">{t.days} {copy.days}</Badge>
                         {isWomensJourney && <Badge variant="terraSolid">{copy.women}</Badge>}

@@ -1,4 +1,4 @@
-import { JsonLd, tourDescription, tourTitle, tripLd } from "@/lib/seo";
+import { JsonLd, breadcrumbLd, socialMeta, tourDescription, tourTitle, tripLd } from "@/lib/seo";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Container } from "@/components/ui/section";
@@ -111,8 +111,12 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }) {
   const { slug } = await params;
   const t = resolveTour(slug, EN, "en");
-  return { title: t ? tourTitle(t, "en") : "Journey", description: tourDescription(t, "en"), alternates: { canonical: `/tours/${slug}`, languages: languageAlternates(`/tours/${slug}`) } };
+  const title = t ? tourTitle(t, "en") : "Journey";
+  const description = tourDescription(t, "en");
+  return { title, description, ...socialMeta(title, description, t?.img), alternates: { canonical: `/tours/${slug}`, languages: languageAlternates(`/tours/${slug}`) } };
 }
+
+const TOURS_CRUMB = { en: "Brazil tours", es: "Viajes por Brasil", pt: "Roteiros pelo Brasil", fr: "Circuits au Brésil", it: "Tour in Brasile" };
 
 export async function TourRoutePage({ params, locale = "en" }) {
   const data = locale === "es" ? ES : EN;
@@ -155,6 +159,11 @@ export async function TourRoutePage({ params, locale = "en" }) {
       </Container>
 
       <JsonLd data={tripLd(tour, localePath(`/tours/${slug}`, locale), locale)}/>
+      <JsonLd data={breadcrumbLd([
+        ["Brazil Off Script", localePath("/", locale)],
+        [TOURS_CRUMB[locale] || TOURS_CRUMB.en, localePath("/tours", locale)],
+        [tour.title, localePath(`/tours/${slug}`, locale)],
+      ])}/>
       <TourPageContent tour={tour} cat={cat} dayPlanBase={dayPlanBase} locale={locale}/>
     </>
   );

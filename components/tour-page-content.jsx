@@ -32,7 +32,7 @@ export default function TourPageContent({ tour, cat, dayPlanBase, locale = "en" 
 
         {/* Hero image */}
         <div className="relative rounded-2xl overflow-hidden aspect-[16/9] shadow-[0_18px_42px_-22px_rgba(25,40,30,.28)]">
-          <img src={view.img} alt="" className="w-full h-full object-cover"/>
+          <img src={view.img} alt={tour.title} className="w-full h-full object-cover"/>
         </div>
 
         {/* Title + meta */}
@@ -185,7 +185,7 @@ export default function TourPageContent({ tour, cat, dayPlanBase, locale = "en" 
               <Link key={t.slug} href={href(`/tours/${t.slug}`)} className="group h-full">
                 <Card className="h-full flex flex-col">
                   <div className="aspect-[4/3] overflow-hidden">
-                    <img src={t.img} className="w-full h-full object-cover transition duration-700 group-hover:scale-105" alt=""/>
+                    <img src={t.img} className="w-full h-full object-cover transition duration-700 group-hover:scale-105" alt={t.title}/>
                   </div>
                   <div className="p-5 flex-1">
                     <div className="text-[11.5px] tracking-[.16em] uppercase text-terra font-semibold">{t.days} {es ? "días" : "days"}</div>

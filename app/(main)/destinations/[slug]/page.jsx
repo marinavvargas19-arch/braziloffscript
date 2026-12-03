@@ -1,5 +1,5 @@
 import { languageAlternates } from "@/lib/i18n";
-import { destinationTitle } from "@/lib/seo";
+import { JsonLd, breadcrumbLd, clipDescription, destinationTitle, placeName, socialMeta } from "@/lib/seo";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArrowRight } from "lucide-react";
@@ -17,7 +17,9 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }) {
   const { slug } = await params;
   const d = DESTINATIONS.find((x) => x.slug === slug);
-  return { title: d ? destinationTitle(slug, d.name, "en") : "Destination", description: d?.blurb, alternates: { canonical: `/destinations/${slug}`, languages: languageAlternates(`/destinations/${slug}`) } };
+  const title = d ? destinationTitle(slug, d.name, "en") : "Destination";
+  const description = clipDescription(d?.blurb);
+  return { title, description, ...socialMeta(title, description, d?.img), alternates: { canonical: `/destinations/${slug}`, languages: languageAlternates(`/destinations/${slug}`) } };
 }
 
 export default async function DestinationPage({ params }) {
@@ -30,9 +32,10 @@ export default async function DestinationPage({ params }) {
 
   return (
     <>
+      <JsonLd data={breadcrumbLd([["Brazil Off Script", "/"], [cat.name, `/journeys/${cat.slug}`], [d.name, `/destinations/${d.slug}`]])}/>
       <section className="relative">
         <div className="absolute inset-0">
-          <img src={d.img} className="w-full h-full object-cover" alt=""/>
+          <img src={d.img} className="w-full h-full object-cover" alt={d.name}/>
           <div className="absolute inset-0 bg-gradient-to-b from-black/30 via-black/10 to-leaf-d/65"></div>
         </div>
         <Container className="relative pt-16 pb-20 md:pt-20 md:pb-24 text-cream-50">
@@ -44,7 +47,7 @@ export default async function DestinationPage({ params }) {
             <span>{d.name}</span>
           </div>
           <Badge variant="light" className="mb-5">{cat.name}</Badge>
-          <h1 className="font-serif font-medium text-[clamp(40px,6.4vw,84px)] leading-[1.02] tracking-tight">{d.name}</h1>
+          <h1 className="font-serif font-medium text-[clamp(40px,6.4vw,84px)] leading-[1.02] tracking-tight"><span className="block font-sans text-[13px] sm:text-[14px] font-semibold tracking-[.22em] uppercase mb-3 opacity-90">{placeName(d.slug, "en")}</span>{d.name}</h1>
           <p className="mt-4 max-w-2xl text-[17.5px] text-cream-50/90">{d.blurb}</p>
           <div className="mt-7 flex flex-wrap gap-3">
             <Button href="/quiz" size="lg">Plan your trip to {d.name.split(" ")[0]} <ArrowRight size={16}/></Button>
@@ -85,7 +88,7 @@ export default async function DestinationPage({ params }) {
             <img src={IMG.beach} className="rounded-xl aspect-square object-cover col-span-1" alt=""/>
             <img src={IMG.market} className="rounded-xl aspect-square object-cover col-span-1" alt=""/>
             <img src={IMG.food} className="rounded-xl aspect-square object-cover col-span-1" alt=""/>
-            <img src={d.img} className="rounded-xl col-span-2 aspect-[2/1] object-cover" alt=""/>
+            <img src={d.img} className="rounded-xl col-span-2 aspect-[2/1] object-cover" alt={d.name}/>
             <img src={IMG.bossa} className="rounded-xl aspect-square object-cover col-span-1" alt=""/>
           </div>
         </Container>
@@ -121,7 +124,7 @@ export default async function DestinationPage({ params }) {
               <Link key={t.slug} href={`/tours/${t.slug}`} className="group">
                 <Card>
                   <div className="aspect-[4/3] overflow-hidden">
-                    <img src={t.img} className="w-full h-full object-cover transition duration-700 group-hover:scale-105" alt=""/>
+                    <img src={t.img} className="w-full h-full object-cover transition duration-700 group-hover:scale-105" alt={t.title}/>
                   </div>
                   <div className="p-6">
                     <div className="text-[11px] tracking-[.16em] uppercase text-terra font-semibold">{t.days} days</div>

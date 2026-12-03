@@ -271,7 +271,7 @@ export default function QuizClient({ locale = "en" }) {
                     <Link key={t.slug} href={href(`/tours/${t.slug}`)} className="group block">
                       <Card>
                         <div className="relative overflow-hidden aspect-[4/3]">
-                          <img src={t.img} className="w-full h-full object-cover transition duration-700 group-hover:scale-105" alt=""/>
+                          <img src={t.img} className="w-full h-full object-cover transition duration-700 group-hover:scale-105" alt={t.title}/>
                           <div className="absolute top-3 left-3 flex gap-2">
                             <Badge variant="light">{t.days} {es ? "días" : "days"}</Badge>
                             {i === 0 && <Badge variant="terra">{es ? "Mejor opción" : "Best match"}</Badge>}
@@ -372,7 +372,7 @@ export default function QuizClient({ locale = "en" }) {
                         )}
                       >
                         <div className="aspect-square overflow-hidden bg-line">
-                          <img src={o.img} alt="" className="w-full h-full object-cover transition group-hover:scale-105"/>
+                          <img src={o.img} alt={o.label} className="w-full h-full object-cover transition group-hover:scale-105"/>
                         </div>
                         {selected && (
                           <div className="absolute top-2 right-2 w-7 h-7 rounded-full bg-leaf text-cream-50 flex items-center justify-center shadow">

@@ -271,7 +271,7 @@ export default function ToursList({ locale = "en" }) {
                         <div className="relative aspect-[16/10] overflow-hidden">
                           <img
                             src={t.img}
-                            alt=""
+                            alt={t.title}
                             className="w-full h-full object-cover transition duration-700 group-hover:scale-[1.04]"
                           />
                           <div className="absolute top-4 left-4 right-4 flex flex-wrap gap-2">

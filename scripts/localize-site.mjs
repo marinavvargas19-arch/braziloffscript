@@ -27,7 +27,7 @@ const homeMetadata = {
   fr: ["Voyages sur mesure au Brésil", "Découvrez le Brésil avec des voyages privés sur mesure, conçus par des spécialistes locaux."],
   it: ["Viaggi su misura in Brasile", "Scopri il Brasile con viaggi privati su misura, progettati da esperti locali."],
 };
-const layoutSource = "app/(main)/layout.jsx";
+const layoutSource = "components/layout/main-chrome.jsx";
 const displayAttributes = new Set(["alt", "aria-label", "placeholder", "title", "eyebrow", "sub", "label", "summary"]);
 const technicalValues = new Set([
   "Brazil Off Script", "WhatsApp", "Trancoso", "Fernando de Noronha", "Espírito Santo",
