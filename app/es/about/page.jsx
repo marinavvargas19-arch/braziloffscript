@@ -3,6 +3,7 @@ import { languageAlternates } from "@/lib/i18n";
 import { Container, SectionHead } from "@/components/ui/section";
 import { NewsletterBand } from "@/components/layout/newsletter";
 import { Button } from "@/components/ui/button";
+import { ReviewsSection } from "@/components/reviews-section";
 import { Sparkles, Users, Compass, Heart, Shield, Phone, ArrowRight } from "lucide-react";
 
 export const metadata = {
@@ -20,7 +21,7 @@ const STEPS = [
 ];
 
 const DIFFERENCES = [
-  ["Destinos ocultos y experiencias únicas", "Te llevamos más allá de lo evidente para descubrir el Brasil real."],
+  ["Destinos ocultos y experiencias únicas", "Lugares y experiencias que la mayoría de los viajeros ni conoce."],
   ["Alojamientos boutique cuidadosamente seleccionados", "Estancias elegidas por su encanto y su conexión con cada región."],
   ["Itinerarios flexibles y personalizados", "Cada viaje se adapta a tu estilo, tu ritmo y tus intereses."],
   ["Cultura y forma de vida brasileñas", "Conecta con comunidades locales y sumérgete en tradiciones llenas de vida."],
@@ -44,10 +45,10 @@ export default function AboutPage() {
 
       <section className="py-20">
         <Container className="grid md:grid-cols-12 gap-8">
-          <div className="md:col-span-5"><SectionHead eyebrow="Nuestra filosofía" title="Viajar más allá de lo evidente."/></div>
+          <div className="md:col-span-5"><SectionHead eyebrow="Nuestra filosofía" title="Brasil, como lo vivimos aquí."/></div>
           <div className="md:col-span-7 grid sm:grid-cols-2 gap-8">
-            <div><div className="text-terra font-bold text-[14px] tracking-wide uppercase mb-2">Más allá de lo evidente</div><p className="text-ink-soft text-[16.5px] leading-relaxed">Diseñamos viajes alrededor de ese Brasil que no suele aparecer en un primer itinerario y añadimos los grandes iconos con calma y en el momento adecuado.</p></div>
-            <div><div className="text-terra font-bold text-[14px] tracking-wide uppercase mb-2">Conexiones reales, a tu medida</div><p className="text-ink-soft text-[16.5px] leading-relaxed">Sin listas turísticas, itinerarios genéricos ni experiencias previsibles. Tu viaje debe hablar de ti.</p></div>
+            <div><div className="text-terra font-bold text-[14px] tracking-wide uppercase mb-2">Los lugares que amamos</div><p className="text-ink-soft text-[16.5px] leading-relaxed">Armamos viajes por ese Brasil que casi nunca aparece en un primer itinerario y luego sumamos los lugares famosos, con calma y en el momento adecuado del día.</p></div>
+            <div><div className="text-terra font-bold text-[14px] tracking-wide uppercase mb-2">Hecho para ti</div><p className="text-ink-soft text-[16.5px] leading-relaxed">Nada de paquetes armados. Cada viaje parte de lo que te gusta, de tu forma de viajar y del tiempo que tienes, para que sea realmente tuyo.</p></div>
           </div>
         </Container>
         <Container className="mt-12"><div className="grid grid-cols-3 md:grid-cols-4 gap-3">{GALLERY.map((src, index) => <div key={src} className="overflow-hidden rounded-xl aspect-square"><img src={src} alt="" className="w-full h-full object-cover transition duration-700 hover:scale-105"/></div>)}</div></Container>
@@ -65,6 +66,8 @@ export default function AboutPage() {
       </section>
 
       <section className="py-16"><Container><div className="space-y-5">{STEPS.map(([number, title, description, Icon]) => <div key={number} className="grid md:grid-cols-12 gap-6 bg-paper border border-line rounded-2xl p-7 md:p-9"><div className="md:col-span-2 flex md:flex-col items-center md:items-start gap-3"><div className="font-serif text-[44px] leading-none text-terra">{number}</div><div className="w-10 h-10 rounded-full bg-leaf/10 text-leaf-d flex items-center justify-center"><Icon size={18}/></div></div><div className="md:col-span-10"><h3 className="font-serif text-[clamp(22px,2.4vw,30px)] text-ink leading-tight">{title}</h3><p className="mt-3 text-ink-soft text-[16.5px] leading-relaxed max-w-3xl">{description}</p></div></div>)}</div></Container></section>
+
+      <ReviewsSection locale="es" className="pb-16"/>
 
       <section className="pb-16"><Container className="text-center"><h2 className="font-serif text-[clamp(28px,3.4vw,42px)] text-ink">Cuando tú quieras.</h2><p className="mt-3 text-ink-soft max-w-xl mx-auto">Haz el test de 60 segundos, explora nuestros viajes o habla con una persona.</p><div className="mt-7 flex flex-wrap justify-center gap-3"><Button href="/es/start" size="lg">Haz el test <Sparkles size={16}/></Button><Button variant="ghost" size="lg" href="/es/talk-to-human">Habla con nosotros <ArrowRight size={16}/></Button></div></Container></section>
       <NewsletterBand locale="es"/>

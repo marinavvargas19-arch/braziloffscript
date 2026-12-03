@@ -3,6 +3,7 @@ import { languageAlternates } from "@/lib/i18n";
 import { Container, SectionHead } from "@/components/ui/section";
 import { NewsletterBand } from "@/components/layout/newsletter";
 import { Button } from "@/components/ui/button";
+import { ReviewsSection } from "@/components/reviews-section";
 import { Sparkles, Users, Compass, Heart, Shield, Phone, ArrowRight } from "lucide-react";
 
 export const metadata = { ...pageMeta("about", "en"), alternates: { canonical: "/about", languages: languageAlternates("/about") } };
@@ -43,16 +44,16 @@ export default function AboutPage() {
       <section className="py-14 sm:py-20">
         <Container className="grid md:grid-cols-12 gap-8">
           <div className="md:col-span-5">
-            <SectionHead eyebrow="Our Philosophy" title="Travel beyond the obvious."/>
+            <SectionHead eyebrow="Our Philosophy" title="Brazil, the way locals live it."/>
           </div>
           <div className="md:col-span-7 grid sm:grid-cols-2 gap-8">
             <div>
-              <div className="text-terra font-bold text-[14px] tracking-wide uppercase mb-2">Beyond the obvious</div>
-              <p className="text-ink-soft text-[16.5px] leading-relaxed">We design journeys around the parts of Brazil that don&apos;t make it onto first-time itineraries — and then we layer in the icons, but quieter and at the right hour.</p>
+              <div className="text-terra font-bold text-[14px] tracking-wide uppercase mb-2">The places we love</div>
+              <p className="text-ink-soft text-[16.5px] leading-relaxed">We build trips around the parts of Brazil that rarely make it onto a first itinerary, then add the famous sights at a calmer pace and at the right time of day.</p>
             </div>
             <div>
-              <div className="text-terra font-bold text-[14px] tracking-wide uppercase mb-2">Real connections, tailored for you</div>
-              <p className="text-ink-soft text-[16.5px] leading-relaxed">Beyond tourist checklists. Beyond generic itineraries. Beyond the expected. Beyond what your friend posted on Instagram last summer.</p>
+              <div className="text-terra font-bold text-[14px] tracking-wide uppercase mb-2">Made around you</div>
+              <p className="text-ink-soft text-[16.5px] leading-relaxed">No ready-made packages. Every trip starts from what you enjoy, how you like to travel and how much time you have, so it feels like yours.</p>
             </div>
           </div>
         </Container>
@@ -79,7 +80,7 @@ export default function AboutPage() {
           />
           <div className="grid md:grid-cols-3 gap-5 mt-10">
             {[
-              { n:"1", t:"Hidden destinations and unique experiences",    d:"We take you beyond the obvious to discover the real Brazil." },
+              { n:"1", t:"Hidden destinations and unique experiences",    d:"Places and experiences most visitors never hear about." },
               { n:"2", t:"Boutique and carefully selected accommodations", d:"Handpicked stays that reflect the charm and authenticity of each region." },
               { n:"3", t:"Flexible and personalized itineraries",         d:"Every trip is tailored to your style, pace, and interests." },
               { n:"4", t:"Authentic Brazilian culture and lifestyle",      d:"Connect with local communities and immerse yourself in vibrant traditions." },
@@ -134,6 +135,8 @@ export default function AboutPage() {
           </div>
         </Container>
       </section>
+
+      <ReviewsSection locale="en" className="pb-16"/>
 
       {/* How it works — CTA */}
       <section className="pb-16">
