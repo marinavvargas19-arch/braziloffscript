@@ -2,7 +2,7 @@
 
 *Due città molto diverse, a un'ora di volo l'una dall'altra. Come scegliere, e quando conviene visitarle entrambe.*
 
-::photo rio
+::photo riosp
 
 Per la maggior parte di chi visita il Brasile per la prima volta, **Rio de Janeiro è la scelta migliore**: le spiagge, le montagne e i luoghi simbolo che avete visto in foto sono tutti lì, concentrati in pochi quartieri che si esplorano a piedi. **San Paolo vince se viaggiate per il cibo, l'arte e la vita notturna**, oppure se il vostro volo internazionale atterra comunque a Guarulhos: in quel caso uno o due giorni in città sono tempo ben speso.
 
@@ -28,8 +28,6 @@ Un test semplice: se la vostra giornata ideale finisce con i piedi nella sabbia,
 - **Le spiagge per quartiere:** Ipanema e Leblon per l'atmosfera locale, Copacabana per il lungo lungomare, la roccia dell'Arpoador per il tramonto accolto dagli applausi.
 - **La natura in città:** il Parco Nazionale della Tijuca, una delle foreste urbane più grandi del mondo, con sentieri verso cascate e belvedere come la Pedra Bonita.
 - **La cultura:** le strade in salita di Santa Teresa, la Scalinata Selarón e la samba del lunedì sera alla Pedra do Sal.
-
-::photo ipanema
 
 ::tour /tours/rio
 
@@ -62,8 +60,6 @@ Dato che San Paolo si vive soprattutto al chiuso, tra musei e ristoranti, la sta
 Il modo più semplice è volare. I voli tra l'aeroporto Santos Dumont di Rio e Congonhas a San Paolo durano circa un'ora e atterrano vicino al centro di ciascuna città. In auto ci vogliono circa sei ore.
 
 Se avete un po' più di tempo, c'è un'opzione migliore: percorrere la costa e fermarsi due notti a **Paraty**, la cittadina coloniale che si trova tra le due città. Il giorno di trasferimento diventa uno dei momenti più belli del viaggio.
-
-::photo paraty
 
 Da Brazil Off Script di solito consigliamo di iniziare da San Paolo quando il volo atterra a Guarulhos, l'aeroporto più trafficato dell'America Latina, e di finire a Rio, così il viaggio si chiude in spiaggia e non nel traffico. Molti dei nostri clienti aggiungono poi una regione naturale, come le cascate dell'Iguaçu o i Lençóis Maranhenses, come mostriamo nel nostro itinerario di due settimane in Brasile.
 

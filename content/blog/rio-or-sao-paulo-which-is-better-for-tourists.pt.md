@@ -2,7 +2,7 @@
 
 *Duas cidades muito diferentes, a uma hora de voo uma da outra. Veja como escolher e quando vale fazer as duas.*
 
-::photo rio
+::photo riosp
 
 Para a maioria de quem visita o Brasil pela primeira vez, **o Rio de Janeiro é a melhor escolha**: as praias, as montanhas e os cartões-postais das fotos estão todos lá, concentrados em poucos bairros que dá para percorrer a pé. **São Paulo vence se você viaja por gastronomia, arte e vida noturna**, ou se o seu voo internacional chega por Guarulhos, e nesse caso um ou dois dias por lá valem muito a pena.
 
@@ -28,8 +28,6 @@ Um teste simples: se o seu dia ideal termina com o pé na areia, vá para o Rio.
 - **Praia por bairro:** Ipanema e Leblon para a cena local, Copacabana pelo calçadão, a Pedra do Arpoador para o pôr do sol aplaudido.
 - **Natureza dentro da cidade:** o Parque Nacional da Tijuca, uma das maiores florestas urbanas do mundo, com trilhas para cachoeiras e mirantes como a Pedra Bonita.
 - **Cultura:** as ladeiras de Santa Teresa, a Escadaria Selarón e o samba de segunda-feira na Pedra do Sal.
-
-::photo ipanema
 
 ::tour /tours/rio
 
@@ -62,8 +60,6 @@ Como São Paulo é uma cidade de programas em ambientes fechados, a estação pe
 O jeito mais fácil é de avião. O voo entre o Santos Dumont, no Rio, e Congonhas, em São Paulo, leva cerca de uma hora e chega perto do centro de cada cidade. De carro, são umas seis horas.
 
 Com um pouco mais de tempo, há uma opção melhor: descer pela costa e parar duas noites em **Paraty**, a cidade colonial que fica entre as duas. O dia de deslocamento vira um dos pontos altos da viagem.
-
-::photo paraty
 
 Na Brazil Off Script, costumamos recomendar começar por São Paulo quando o voo chega por Guarulhos, o aeroporto mais movimentado da América Latina, e terminar no Rio, para a viagem acabar na praia e não no trânsito. Muitos dos nossos clientes depois acrescentam uma região de natureza, como as Cataratas do Iguaçu ou os Lençóis Maranhenses, como mostramos no nosso roteiro de duas semanas pelo Brasil.
 

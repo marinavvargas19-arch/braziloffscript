@@ -2,7 +2,7 @@
 
 *Two very different cities, one short flight apart. Here's how to choose, and when to do both.*
 
-::photo rio
+::photo riosp
 
 For most first-time visitors to Brazil, **Rio de Janeiro is the better choice**: the beaches, the mountains and the landmarks you've seen in photos are all there, packed into a few neighborhoods you can explore on foot. **São Paulo wins if you travel for food, art and nightlife**, or if your international flight lands at Guarulhos anyway, in which case one or two days there is well spent.
 
@@ -28,8 +28,6 @@ A simple test: if your ideal day ends with your feet in the sand, go to Rio. If 
 - **Beaches by neighborhood:** Ipanema and Leblon for the local scene, Copacabana for the long promenade, Arpoador rock for sunset applause.
 - **Nature inside the city:** Tijuca National Park, one of the largest urban forests in the world, with trails to waterfalls and viewpoints like Pedra Bonita.
 - **Culture:** the hillside streets of Santa Teresa, the Selarón Steps and the Monday night samba at Pedra do Sal.
-
-::photo ipanema
 
 ::tour /tours/rio
 
@@ -62,8 +60,6 @@ Since São Paulo is mostly an indoor city of museums and restaurants, the season
 The easiest route is to fly between them. Flights between Rio's Santos Dumont airport and São Paulo's Congonhas take about an hour and land close to each city's center. By road, it's about six hours.
 
 If you have a little more time, there's a better option: drive along the coast and stop in **Paraty**, the colonial town that sits between the two cities, for two nights. It turns a transfer day into one of the highlights of the trip.
-
-::photo paraty
 
 At Brazil Off Script, we usually recommend starting in São Paulo when your flight lands at Guarulhos, Latin America's busiest airport, then ending in Rio, so the trip finishes with the beach rather than the traffic. Many of our clients then add a nature region, such as Iguazu Falls or the Lençóis Maranhenses, as you'll see in our two-week Brazil itinerary.
 

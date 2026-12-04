@@ -2,7 +2,7 @@
 
 *Dos ciudades muy distintas, a una hora de vuelo. Cómo elegir y cuándo conviene hacer las dos.*
 
-::photo rio
+::photo riosp
 
 Para la mayoría de quienes visitan Brasil por primera vez, **Río de Janeiro es la mejor opción**: las playas, las montañas y las postales de las fotos están ahí, concentradas en unos pocos barrios que se recorren a pie. **São Paulo gana si viajas por la comida, el arte y la vida nocturna**, o si tu vuelo internacional llega a Guarulhos, y en ese caso uno o dos días allí valen mucho la pena.
 
@@ -28,8 +28,6 @@ Una prueba sencilla: si tu día ideal termina con los pies en la arena, ve a Rí
 - **Playas por barrio:** Ipanema y Leblon para la escena local, Copacabana por su paseo marítimo, la Piedra del Arpoador para el atardecer con aplausos.
 - **Naturaleza en la ciudad:** el Parque Nacional da Tijuca, uno de los bosques urbanos más grandes del mundo, con senderos a cascadas y miradores como la Pedra Bonita.
 - **Cultura:** las calles en cuesta de Santa Teresa, la Escalera Selarón y la samba de los lunes en la Pedra do Sal.
-
-::photo ipanema
 
 ::tour /tours/rio
 
@@ -62,8 +60,6 @@ Como São Paulo es una ciudad de museos y restaurantes, la estación importa men
 Lo más fácil es volar. El vuelo entre el aeropuerto Santos Dumont, en Río, y Congonhas, en São Paulo, dura cerca de una hora y llega cerca del centro de cada ciudad. Por carretera son unas seis horas.
 
 Si tienes algo más de tiempo, hay una opción mejor: ir por la costa y quedarse dos noches en **Paraty**, el pueblo colonial que está entre las dos ciudades. El día de traslado se convierte en uno de los mejores momentos del viaje.
-
-::photo paraty
 
 En Brazil Off Script solemos recomendar empezar por São Paulo cuando el vuelo llega a Guarulhos, el aeropuerto más transitado de América Latina, y terminar en Río, para que el viaje acabe en la playa y no en el tráfico. Muchos de nuestros clientes luego suman una región de naturaleza, como las Cataratas del Iguazú o los Lençóis Maranhenses, como mostramos en nuestro itinerario de dos semanas por Brasil.
 

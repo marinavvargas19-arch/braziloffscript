@@ -2,7 +2,7 @@
 
 *Deux villes très différentes, à une heure de vol l'une de l'autre. Comment choisir, et quand faire les deux.*
 
-::photo rio
+::photo riosp
 
 Pour la plupart des voyageurs qui découvrent le Brésil, **Rio de Janeiro est le meilleur choix** : les plages, les montagnes et les monuments que vous avez vus en photo sont tous là, réunis dans quelques quartiers que l'on explore à pied. **São Paulo l'emporte si vous voyagez pour la gastronomie, l'art et la vie nocturne**, ou si votre vol international arrive de toute façon à Guarulhos : un ou deux jours sur place valent alors vraiment le détour.
 
@@ -28,8 +28,6 @@ Un test simple : si votre journée idéale se termine les pieds dans le sable, p
 - **Les plages par quartier :** Ipanema et Leblon pour l'ambiance locale, Copacabana pour sa longue promenade, le rocher de l'Arpoador pour le coucher de soleil applaudi.
 - **La nature en pleine ville :** le parc national de Tijuca, l'une des plus grandes forêts urbaines du monde, avec des sentiers vers des cascades et des points de vue comme la Pedra Bonita.
 - **La culture :** les rues en pente de Santa Teresa, l'escalier Selarón et la samba du lundi soir à la Pedra do Sal.
-
-::photo ipanema
 
 ::tour /tours/rio
 
@@ -62,8 +60,6 @@ Comme São Paulo se visite surtout en intérieur, entre musées et restaurants, 
 Le plus simple est de prendre l'avion. Les vols entre l'aéroport Santos Dumont, à Rio, et Congonhas, à São Paulo, durent environ une heure et atterrissent près du centre de chaque ville. Par la route, comptez environ six heures.
 
 Si vous avez un peu plus de temps, il existe une meilleure option : longer la côte et faire étape deux nuits à **Paraty**, la ville coloniale située entre les deux. Le jour de transfert devient l'un des temps forts du voyage.
-
-::photo paraty
 
 Chez Brazil Off Script, nous recommandons généralement de commencer par São Paulo quand votre vol arrive à Guarulhos, l'aéroport le plus fréquenté d'Amérique latine, puis de terminer à Rio, pour finir le voyage à la plage plutôt que dans les embouteillages. Beaucoup de nos clients ajoutent ensuite une région de nature, comme les chutes d'Iguaçu ou les Lençóis Maranhenses, comme dans notre itinéraire de deux semaines au Brésil.
 
