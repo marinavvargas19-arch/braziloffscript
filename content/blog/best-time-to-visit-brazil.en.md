@@ -2,7 +2,7 @@
 
 *When to go to Rio, the Amazon, the Pantanal, Lençóis Maranhenses, Noronha and more, with the calendar we use to plan real trips.*
 
-::photo lagoon
+::photo jerisunset
 
 For most first-time visitors, the best time to visit Brazil is **June to October**: the Pantanal is dry and jaguars are easy to spot, the lagoons of Lençóis Maranhenses are full, Jalapão's sand roads are open and Rio is sunny with highs around 25–28°C (77–82°F). December to March is beach and Carnival season (Carnival 2027 runs **February 6 to 9**), but it is also the hottest, wettest and most expensive stretch in much of the country.
 
@@ -53,7 +53,7 @@ Already know when you can travel? Start here. For each month, we picked the one 
 
 **July to September: wildlife and dunes.** This is the dry season inland and the best window for the Pantanal, Lençóis, Jalapão and Bonito. July is busy because of Brazilian school holidays, so book domestic flights and lodges early. August and September are our favorite months to combine nature with Rio.
 
-::photo jaguar
+::photo pantaneiro
 
 **October and November: shoulder season.** Lagoons in Lençóis shrink but still hold water into October in most years, the Pantanal is at its driest (and hottest), and the Amazon shows its river beaches. Rio warms up without the summer crowds. Good value almost everywhere.
 

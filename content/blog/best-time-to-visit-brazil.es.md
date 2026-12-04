@@ -2,7 +2,7 @@
 
 *Cuándo ir a Río, la Amazonia, el Pantanal, Lençóis Maranhenses, Noronha y más, con el calendario que usamos para diseñar viajes reales.*
 
-::photo lagoon
+::photo jerisunset
 
 Para quien viaja a Brasil por primera vez, la mejor época suele ser **de junio a octubre**: el Pantanal está seco y los jaguares se dejan ver con facilidad, las lagunas de Lençóis Maranhenses están llenas, los caminos de arena del Jalapão están abiertos y Río tiene sol con máximas de 25 a 28 °C. De diciembre a marzo es temporada de playa y de Carnaval (en 2027, **del 6 al 9 de febrero**), pero también el período más caluroso, lluvioso y caro en buena parte del país.
 
@@ -53,7 +53,7 @@ Lo importante es que las temporadas de lluvia no coinciden. En Río, el Pantanal
 
 **Julio a septiembre: fauna y dunas.** Es la estación seca en el interior y la mejor ventana para el Pantanal, Lençóis, Jalapão y Bonito. Julio está lleno por las vacaciones escolares en Brasil, así que conviene reservar vuelos internos y lodges con tiempo. Agosto y septiembre son nuestros meses favoritos para combinar naturaleza y Río.
 
-::photo jaguar
+::photo pantaneiro
 
 **Octubre y noviembre: temporada intermedia.** Las lagunas de Lençóis se achican, pero casi todos los años todavía tienen agua en octubre. El Pantanal está en su punto más seco (y más caluroso) y la Amazonia muestra sus playas de río. Río se calienta sin las multitudes del verano. Buena relación calidad-precio en casi todas partes.
 
