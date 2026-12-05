@@ -5,7 +5,8 @@ import { AGENCY_INSTAGRAM, FOUNDER_ANCHOR, FOUNDER_INSTAGRAM, FOUNDER_PHOTO, fou
 // "Meet Marina" block on the About page (all languages).
 // Compact layout: smaller photo that stays in view while the text scrolls,
 // and the trip photos as one row of thumbnails across the full width.
-export function FounderSection({ locale = "en" }) {
+export function FounderSection({ locale = "en", headingLevel = 2 }) {
+  const Heading = headingLevel === 1 ? "h1" : "h2";
   const t = founderCopy(locale);
   const trips = founderTrips(locale);
   return (
@@ -19,7 +20,7 @@ export function FounderSection({ locale = "en" }) {
           </div>
           <div className="md:col-span-8">
             <div className="text-[11px] tracking-[.22em] uppercase font-semibold text-terra mb-2">{t.eyebrow}</div>
-            <h2 className="font-serif text-[clamp(28px,3vw,40px)] leading-tight text-ink">{t.title}</h2>
+            <Heading className="font-serif text-[clamp(28px,3vw,40px)] leading-tight text-ink">{headingLevel === 1 ? "Marina Vargas" : t.title}</Heading>
             <div className="text-muted text-[14px] mt-1">{t.role}</div>
             <div className="mt-5 space-y-3 text-ink-soft text-[15.5px] leading-relaxed">
               {t.paragraphs.map((p, i) => <p key={i}>{p}</p>)}

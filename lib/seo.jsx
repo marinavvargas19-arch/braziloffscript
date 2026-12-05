@@ -191,11 +191,11 @@ export const organizationLd = {
   description: "Brazil Off Script is a Brazilian travel agency that designs private, tailor-made trips across Brazil for international travelers, plus corporate events and team offsites.",
   founder: {
     "@type": "Person",
-    "@id": `${ORIGIN}/about#marina`,
+    "@id": `${ORIGIN}/about/marina#person`,
     name: "Marina Vargas",
     jobTitle: "Founder",
     description: "Economist and former fintech product manager who founded Brazil Off Script to plan private trips across Brazil.",
-    url: `${ORIGIN}/about#marina`,
+    url: `${ORIGIN}/about/marina`,
     image: `${ORIGIN}/marina-vargas.jpg`,
     sameAs: ["https://www.instagram.com/marina.offscript/"],
   },

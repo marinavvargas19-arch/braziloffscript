@@ -4,6 +4,10 @@
 
 ::photo paraty
 
+**Short answer:** for a first trip, plan **10 to 14 days** and **2 or 3 bases**: two destinations in 7 to 10 days, three in two weeks. Brazil covers **8.5 million km² (3.3 million sq mi)**, a little more than the continental US, so moving between regions usually means a **2 to 4 hour domestic flight**, and a flight plus a road transfer often takes **six to eight hours** door to door. Choose the season by destination: **December to March** for beaches, **July to September** for the Pantanal and Lençóis Maranhenses. Book **3 to 6 months ahead**, and at least **6 months** for Carnival or New Year's Eve. Check your passport too: since **April 10, 2025**, Americans, Canadians and Australians need a **US$80.90 e-visa**, while UK and EU citizens can visit for up to **90 days** without one.
+
+Below, we go through each step the way we plan it with our travelers.
+
 Brazil is probably much bigger, more diverse and more surprising than you imagine.
 
 You might already be dreaming of Rio de Janeiro, sipping a caipirinha by the beach or watching the sunset over Sugarloaf Mountain. But Brazil is also home to endless white sand dunes filled with turquoise lagoons, extraordinary wildlife, charming coastal villages and rivers so clear they barely look real.

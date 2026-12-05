@@ -7,7 +7,7 @@ export default function SpanishHomePage() {
 
 export const metadata = {
   title: "Agencia de viajes a medida por Brasil",
-  description: "Descubre Brasil con viajes privados y a medida, diseñados por expertos locales.",
+  description: "Agencia local en Brasil que diseña viajes privados y a medida: Río, Bahía, la Amazonía, el Pantanal, los Lençóis Maranhenses y más. El Brasil real, para ti.",
   alternates: {
     canonical: "/es",
     languages: homeLanguages,

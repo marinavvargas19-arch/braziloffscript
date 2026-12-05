@@ -4,6 +4,10 @@
 
 ::photo paraty
 
+**Respuesta corta:** para un primer viaje, cuenta con **10 a 14 días** y **2 o 3 bases**: dos destinos en 7 a 10 días, tres en dos semanas. Brasil tiene **8,5 millones de km²**, unas 17 veces España, así que pasar de una región a otra suele significar un **vuelo nacional de 2 a 4 horas**, y un vuelo más un traslado por carretera puede llevar **seis a ocho horas** de puerta a puerta. Elige la época según el destino: de **diciembre a marzo** para playas, de **julio a septiembre** para el Pantanal y los Lençóis Maranhenses. Reserva con **3 a 6 meses** de antelación, y al menos **6 meses** para Carnaval o Año Nuevo. Y revisa tu pasaporte: los ciudadanos de España y de la Unión Europea no necesitan visado para estancias turísticas de hasta **90 días**; desde el **10 de abril de 2025**, estadounidenses, canadienses y australianos necesitan un **e-visa de US$ 80,90**.
+
+A continuación, repasamos cada paso tal como lo planificamos con nuestros viajeros.
+
 Brasil es probablemente mucho más grande, diverso y sorprendente de lo que imaginas.
 
 Quizá ya sueñes con Río de Janeiro, con saborear una caipirinha junto al mar o con contemplar el atardecer sobre el Pan de Azúcar. Pero Brasil también alberga interminables dunas de arena blanca salpicadas de lagunas turquesas, una fauna extraordinaria, encantadores pueblos costeros y ríos tan transparentes que casi parecen irreales.

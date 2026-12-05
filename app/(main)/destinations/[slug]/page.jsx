@@ -9,7 +9,7 @@ import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
 import { NewsletterBand } from "@/components/layout/newsletter";
 import { destinationFacts } from "@/lib/destination-facts";
-import { DESTINATIONS, CATEGORIES, TOURS, DESTINATION_HIGHLIGHTS, IMG } from "@/lib/data";
+import { DESTINATIONS, CATEGORIES, TOURS, DEST_TRIP, DESTINATION_HIGHLIGHTS, IMG } from "@/lib/data";
 
 export function generateStaticParams() {
   return DESTINATIONS.map((d) => ({ slug: d.slug }));
@@ -30,7 +30,11 @@ export default async function DestinationPage({ params }) {
   const cat = CATEGORIES.find(c=>c.slug===d.category);
   const highlights = DESTINATION_HIGHLIGHTS[d.slug] || [];
   const facts = destinationFacts(d.slug, "en");
-  const relatedTours = TOURS.filter(t => t.category===d.category || t.regions.some(r=>r.toLowerCase().includes(d.name.split(" ")[0].toLowerCase()))).slice(0,3);
+  // Sample itineraries: this destination's own itinerary first, then only tours that actually visit it.
+  const trip = DEST_TRIP[d.slug];
+  const places = (trip?.regions || [d.region]).map(r => r.toLowerCase());
+  const ownTour = { slug: d.slug, title: d.name, days: trip?.days, img: d.img, blurb: d.blurb };
+  const relatedTours = [ownTour, ...TOURS.filter(t => t.regions.some(r => places.includes(r.toLowerCase())))].slice(0,3);
 
   return (
     <>
@@ -52,7 +56,7 @@ export default async function DestinationPage({ params }) {
           <h1 className="font-serif font-medium text-[clamp(40px,6.4vw,84px)] leading-[1.02] tracking-tight"><span className="block font-sans text-[13px] sm:text-[14px] font-semibold tracking-[.22em] uppercase mb-3 opacity-90">{placeName(d.slug, "en")}</span>{d.name}</h1>
           <p className="mt-4 max-w-2xl text-[17.5px] text-cream-50/90">{d.blurb}</p>
           <div className="mt-7 flex flex-wrap gap-3">
-            <Button href="/quiz" size="lg">Plan your trip to {d.name.split(" ")[0]} <ArrowRight size={16}/></Button>
+            <Button href="/quiz" size="lg">Plan your trip to {placeName(d.slug, "en")} <ArrowRight size={16}/></Button>
             <Button variant="ghostLight" size="lg" href="/contact">Talk to a local expert</Button>
           </div>
         </Container>
@@ -122,7 +126,7 @@ export default async function DestinationPage({ params }) {
             <Button variant="ghost" href="/tours">All tours <ArrowRight size={16}/></Button>
           </div>
           <div className="grid md:grid-cols-3 gap-5">
-            {(relatedTours.length?relatedTours:TOURS.slice(0,3)).map(t=>(
+            {relatedTours.map(t=>(
               <Link key={t.slug} href={`/tours/${t.slug}`} className="group">
                 <Card>
                   <div className="aspect-[4/3] overflow-hidden">
