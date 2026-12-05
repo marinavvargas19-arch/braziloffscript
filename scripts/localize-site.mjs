@@ -23,9 +23,9 @@ const alias = file => `@/${file.replace(/\.[^.]+$/, "")}`;
 const translatedModules = new Map(modules.map(file => [alias(file), file]));
 const inventory = new Set();
 const homeMetadata = {
-  pt: ["Viagens sob medida pelo Brasil", "Descubra o Brasil com viagens privativas sob medida, criadas por especialistas locais."],
-  fr: ["Voyages sur mesure au Brésil", "Découvrez le Brésil avec des voyages privés sur mesure, conçus par des spécialistes locaux."],
-  it: ["Viaggi su misura in Brasile", "Scopri il Brasile con viaggi privati su misura, progettati da esperti locali."],
+  pt: ["Viagens sob medida pelo Brasil", "Agência brasileira que cria viagens privativas e sob medida pelo Brasil: Rio, Bahia, Amazônia, Pantanal, Lençóis Maranhenses e muito mais. O Brasil de verdade."],
+  fr: ["Voyages sur mesure au Brésil", "Agence locale qui conçoit des voyages privés et sur mesure au Brésil : Rio, Bahia, l'Amazonie, le Pantanal, les Lençóis Maranhenses et plus. Le vrai Brésil."],
+  it: ["Viaggi su misura in Brasile", "Agenzia locale che crea viaggi privati e su misura in Brasile: Rio, Bahia, l'Amazzonia, il Pantanal, i Lençóis Maranhenses e altro ancora. Il Brasile vero."],
 };
 const layoutSource = "components/layout/main-chrome.jsx";
 const displayAttributes = new Set(["alt", "aria-label", "placeholder", "title", "eyebrow", "sub", "label", "summary"]);
@@ -164,6 +164,11 @@ for (const locale of locales) {
 
 export const metadata = blogMetadata("${locale}");
 export default function Page() { return <BlogHome locale="${locale}" />; }
+`);
+    write(`app/${locale}/(localized)/about/marina/page.jsx`, `import AuthorPage, { authorMetadata } from "@/components/author-page";
+
+export const metadata = authorMetadata("${locale}");
+export default function Page() { return <AuthorPage locale="${locale}" />; }
 `);
     write(`app/${locale}/(localized)/blog/[slug]/page.jsx`, `import { notFound } from "next/navigation";
 import TravelGuide, { guideMetadata } from "@/components/travel-guide";

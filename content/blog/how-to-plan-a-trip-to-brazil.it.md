@@ -4,6 +4,10 @@
 
 ::photo paraty
 
+**In breve:** per un primo viaggio, prevedi **da 10 a 14 giorni** e **2 o 3 basi**: due destinazioni in 7-10 giorni, tre in due settimane. Il Brasile misura **8,5 milioni di km²**, circa 28 volte l'Italia, quindi spostarsi da una regione all'altra significa di solito un **volo interno di 2-4 ore**, e un volo più un transfer su strada può richiedere **sei-otto ore** porta a porta. Scegli la stagione in base alla meta: **da dicembre a marzo** per il mare, **da luglio a settembre** per il Pantanal e i Lençóis Maranhenses. Prenota **3-6 mesi prima**, e almeno **6 mesi** prima per il Carnevale o Capodanno. Controlla anche il passaporto: i cittadini italiani e dell'Unione europea non hanno bisogno del visto per soggiorni turistici fino a **90 giorni**; dal **10 aprile 2025**, americani, canadesi e australiani devono richiedere un **e-visa da 80,90 US$**.
+
+Qui sotto ripercorriamo ogni passaggio, così come lo pianifichiamo con i nostri viaggiatori.
+
 Il Brasile è probabilmente molto più grande, più vario e più sorprendente di quanto immagini.
 
 Forse sogni già Rio de Janeiro, una caipirinha in riva al mare o il tramonto sul Pan di Zucchero. Ma il Brasile è anche dune bianchissime a perdita d'occhio punteggiate di lagune turchesi, una fauna straordinaria, villaggi costieri pieni di fascino e fiumi così limpidi da sembrare irreali.

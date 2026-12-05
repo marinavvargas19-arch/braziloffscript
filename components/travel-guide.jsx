@@ -3,6 +3,11 @@ import { articles, getArticle, blogPath, blogAlternates, BLOG_ORIGIN } from '@/l
 import { blogPhotos, blogPhotoText } from '@/lib/blog-photos';
 import { LANGUAGES, localePath } from '@/lib/i18n';
 import { blogCopy } from '@/lib/blog-copy';
+import { formatGuideDate } from '@/lib/blog-dates';
+import { AUTHOR_PATH } from '@/lib/founder';
+
+const AUTHOR_URL = `${BLOG_ORIGIN}${AUTHOR_PATH}`;
+const AUTHOR_ID = `${AUTHOR_URL}#person`;
 import styles from './travel-guide.module.css';
 
 function Inline({ text }) {
@@ -35,7 +40,7 @@ export function guideMetadata(slug, locale = 'en') {
   const url = BLOG_ORIGIN + blogPath(slug, locale);
   return {
     title: { absolute: article.title }, description: article.description,
-    authors: [{ name: 'Marina Vargas', url: `${BLOG_ORIGIN}/about#marina` }],
+    authors: [{ name: 'Marina Vargas', url: AUTHOR_URL }],
     alternates: blogAlternates(slug, locale),
     openGraph: {
       title: article.title, description: article.description, type: 'article', url,
@@ -57,10 +62,18 @@ export function blogMetadata(locale = 'en') {
 }
 
 function AuthorLine({ article }) {
-  return <div className="flex items-center justify-center gap-3 text-sm mt-5 text-left">
-    <img src="/marina-vargas-avatar.jpg" width={40} height={40} alt="Marina Vargas" className="w-10 h-10 object-cover rounded-full" />
-    <div><a href="#author" className="font-semibold underline decoration-line underline-offset-4">Marina Vargas</a><div className="text-muted text-xs mt-1">{blogCopy[article.locale].founder}</div></div>
-    <span className="hidden sm:block text-muted text-xs border-l border-line pl-3 ml-1">{article.readMinutes} {blogCopy[article.locale].readTime}</span>
+  const copy = blogCopy[article.locale];
+  const authorHref = localePath(AUTHOR_PATH, article.locale);
+  return <div className="flex flex-wrap items-center justify-center gap-3 text-sm mt-5 text-left">
+    <Link href={authorHref} aria-label="Marina Vargas"><img src="/marina-vargas-avatar.jpg" width={40} height={40} alt="Marina Vargas" className="w-10 h-10 object-cover rounded-full" /></Link>
+    <div>
+      <Link href={authorHref} rel="author" className="font-semibold underline decoration-line underline-offset-4">Marina Vargas</Link>
+      <div className="text-muted text-xs mt-1">{copy.founder}</div>
+    </div>
+    <div className="text-muted text-xs border-l border-line pl-3 ml-1">
+      <div>{copy.updated} <time dateTime={article.modified}>{formatGuideDate(article.modified, article.locale)}</time></div>
+      <div className="mt-1">{article.readMinutes} {copy.readTime}</div>
+    </div>
   </div>;
 }
 
@@ -131,7 +144,7 @@ function Blocks({ blocks, locale }) {
       }
       nodes.push(<div key={`durations-${i}`} className={styles.durations}>{cards}</div>); i--;
     } else if (blocks[i] === `### ${blogCopy[locale].author}`) {
-      nodes.push(<section id="author" key="author" className={styles.author}><img src="/marina-vargas-avatar.jpg" alt="Marina Vargas" width={80} height={80} loading="lazy" className="w-20 h-20 rounded-full object-cover mb-5" />{blocks.slice(i).map((block,j) => <Block key={j} block={block} locale={locale} />)}</section>); break;
+      nodes.push(<section id="author" key="author" className={styles.author}><img src="/marina-vargas-avatar.jpg" alt="Marina Vargas" width={80} height={80} loading="lazy" className="w-20 h-20 rounded-full object-cover mb-5" />{blocks.slice(i).map((block,j) => <Block key={j} block={block} locale={locale} />)}<p><Link href={localePath(AUTHOR_PATH, locale)} rel="author" className="text-leaf-d underline underline-offset-4 font-semibold text-sm">Marina Vargas →</Link></p></section>); break;
     } else nodes.push(<Block key={i} block={blocks[i]} locale={locale} />);
   }
   return nodes;
@@ -155,7 +168,7 @@ export default function TravelGuide({ article }) {
     datePublished: article.published, dateModified: article.modified,
     mainEntityOfPage: { '@type': 'WebPage', '@id': url }, inLanguage: LANGUAGES[locale].tag,
     articleSection: article.category,
-    author: { '@type': 'Person', '@id': `${BLOG_ORIGIN}/about#marina`, name: 'Marina Vargas', jobTitle: copy.founder, url: `${BLOG_ORIGIN}/about#marina`, image: `${BLOG_ORIGIN}/marina-vargas-avatar.jpg`, sameAs: ['https://www.instagram.com/marina.offscript/'] },
+    author: { '@type': 'Person', '@id': AUTHOR_ID, name: 'Marina Vargas', jobTitle: copy.founder, url: AUTHOR_URL, image: `${BLOG_ORIGIN}/marina-vargas-avatar.jpg`, sameAs: ['https://www.instagram.com/marina.offscript/'] },
     publisher: { '@type': 'Organization', name: 'Brazil Off Script', url: BLOG_ORIGIN, logo: { '@type': 'ImageObject', url: `${BLOG_ORIGIN}/logo.png` } },
     image: [`${BLOG_ORIGIN}/blog/brazil-travel-guide-og.jpg`],
     articleBody: blocks.filter(b => !b.startsWith('::')).join('\n\n').replace(/^[#>]+ /gm, '').replace(/\*/g, ''),

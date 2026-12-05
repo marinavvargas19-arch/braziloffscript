@@ -4,6 +4,10 @@
 
 ::photo paraty
 
+**En bref :** pour un premier voyage, prévoyez **10 à 14 jours** et **2 ou 3 étapes** : deux destinations en 7 à 10 jours, trois en deux semaines. Le Brésil couvre **8,5 millions de km²**, soit plus de 15 fois la France, et passer d'une région à l'autre implique souvent un **vol intérieur de 2 à 4 heures** ; un vol suivi d'un transfert par la route peut prendre **six à huit heures** de porte à porte. Choisissez la saison selon la destination : de **décembre à mars** pour les plages, de **juillet à septembre** pour le Pantanal et les Lençóis Maranhenses. Réservez **3 à 6 mois à l'avance**, et au moins **6 mois** pour le Carnaval ou le Nouvel An. Vérifiez aussi votre passeport : les citoyens de l'Union européenne, de la Suisse et du Royaume-Uni n'ont pas besoin de visa pour un séjour touristique de **90 jours** maximum ; depuis le **10 avril 2025**, les Américains, Canadiens et Australiens doivent obtenir un **e-visa à 80,90 US$**.
+
+Voici, étape par étape, comment nous organisons ce voyage avec nos voyageurs.
+
 Le Brésil est sans doute bien plus grand, plus varié et plus surprenant que vous ne l'imaginez.
 
 Peut-être rêvez-vous déjà de Rio de Janeiro, d'une caïpirinha au bord de la mer ou du coucher de soleil sur le Pain de Sucre. Mais le Brésil, ce sont aussi des dunes de sable blanc à perte de vue parsemées de lagons turquoise, une faune extraordinaire, des villages côtiers pleins de charme et des rivières si limpides qu'elles semblent irréelles.
