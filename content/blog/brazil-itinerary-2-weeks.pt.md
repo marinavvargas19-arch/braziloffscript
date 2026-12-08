@@ -1,18 +1,19 @@
-# Roteiro de 15 dias no Brasil: 3 caminhos fora do óbvio (2027)
+# Roteiro de 15 ou 10 dias no Brasil: caminhos fora do óbvio (2027)
 
-*Como dividir 14 dias sem passar metade deles em aeroportos, com os tempos reais de deslocamento.*
+*Como dividir 10 ou 14 dias sem passar metade deles em aeroportos, com os tempos reais de deslocamento.*
 
 ::photo jangada
 
-Duas semanas no Brasil dão para **três ou quatro bases**, não seis. Os roteiros que melhor funcionam juntam o Rio de Janeiro com uma ou duas paisagens bem diferentes: Cataratas do Iguaçu e litoral da Bahia, Pantanal e Bonito, ou as dunas dos Lençóis Maranhenses e Jericoacoara, na Rota das Emoções.
+Duas semanas no Brasil dão para **três ou quatro bases**, não seis; dez dias dão para **duas**, ou três se uma delas for Foz do Iguaçu. Os roteiros que melhor funcionam juntam o Rio de Janeiro com uma ou duas paisagens bem diferentes: Cataratas do Iguaçu e litoral da Bahia, Pantanal e Bonito, ou as dunas dos Lençóis Maranhenses e Jericoacoara, na Rota das Emoções.
 
-A maioria dos roteiros de 14 dias na internet espreme cinco ou seis paradas. No mapa parece eficiente. Na prática, o Brasil é maior que a parte continental dos Estados Unidos, quase todo deslocamento é de avião e cada troca de base custa meio dia ou mais. Abaixo estão os três roteiros que mais sugerimos, com a logística sem enfeite.
+A maioria dos roteiros de 14 dias na internet espreme cinco ou seis paradas. No mapa parece eficiente. Na prática, o Brasil é maior que a parte continental dos Estados Unidos, quase todo deslocamento é de avião e cada troca de base custa meio dia ou mais. Abaixo estão os três roteiros de 14 dias que mais sugerimos, como encurtar cada um para dez dias e a logística sem enfeite.
 
-## A regra que faz 14 dias funcionarem
+## A regra que faz 10 ou 14 dias funcionarem
 
 - **No mínimo três noites por base.** A única exceção é Foz do Iguaçu, onde duas noites cobrem os dois lados das cataratas.
 - **Dia de viagem é dia de viagem.** Um voo mais traslado de carro costuma levar de seis a oito horas de porta a porta.
 - **Uma cidade e o resto natureza.** O Rio é a parte urbana; o resto da viagem deve ser completamente diferente.
+- **Dez dias são duas bases.** Três só se uma delas for Iguaçu, que pede apenas duas noites.
 
 ## Roteiro 1: Rio, Iguaçu e Bahia (primeira viagem, praias e cartões-postais)
 
@@ -21,7 +22,7 @@ A maioria dos roteiros de 14 dias na internet espreme cinco ou seis paradas. No 
 - **Dias 1–5: Rio de Janeiro.** Cristo Redentor logo cedo, Pão de Açúcar ao pôr do sol, Floresta da Tijuca, uma noite de samba na Lapa ou numa roda no subúrbio e pelo menos um dia de praia sem pressa em Ipanema.
 - **Dia 6: Voo para Foz do Iguaçu** (cerca de duas horas). À tarde, o Parque das Aves.
 - **Dia 7: Cataratas, os dois lados.** Lado brasileiro de manhã, pela vista panorâmica; depois o lado argentino, com as passarelas sobre a Garganta do Diabo. Leve o passaporte.
-- **Dia 8: Voo para Porto Seguro** (com conexão) e cerca de uma hora de estrada até **Trancoso**.
+- **Dia 8: Voo para Porto Seguro** (com conexão) e cerca de 1h30 de estrada até **Trancoso**.
 - **Dias 9–13: Trancoso e o litoral sul da Bahia.** O Quadrado à noite, as falésias e praias vazias rumo ao Espelho e um passeio de um dia até Caraíva.
 - **Dia 14: Voo de volta** via São Paulo ou Rio.
 
@@ -65,6 +66,25 @@ A época conta muito aqui: as lagoas dos Lençóis estão mais cheias mais ou me
 
 ::tour /tours/lencois
 
+## Se você tem só 10 dias
+
+Dez dias no Brasil são nove noites: duas bases, ou três se uma delas for Iguaçu. Cada roteiro acima encurta sem perder o sentido, e mais duas combinações funcionam bem nesse tamanho.
+
+- **Rio e Trancoso (Roteiro 1 sem Iguaçu).** Dias 1 a 4 no Rio, depois um voo sem escala de cerca de 1h30 até Porto Seguro e 1h30 de estrada até Trancoso, para cinco noites. É o nosso roteiro Best of Brazil, de 10 dias.
+- **Iguaçu, Bonito e Pantanal (Roteiro 2 sem o Rio).** Duas noites nas cataratas, chegando por São Paulo, três em Bonito e quatro numa pousada no Pantanal, entrando e saindo por Campo Grande.
+- **Rio e Lençóis Maranhenses (Roteiro 3 sem a Rota das Emoções).** Quatro noites no Rio e cinco nas dunas, divididas entre Barreirinhas e Atins. Só de junho a setembro.
+- **Iguaçu, Rio e Paraty.** Duas noites nas cataratas, quatro no Rio e depois 240 km pelo litoral (cerca de 4h30 de estrada) para três noites entre as ruas de pedra e as ilhas da baía de Paraty.
+- **Rio e Amazônia.** Quatro noites no Rio, um voo sem escala de cerca de quatro horas até Manaus e quatro noites num hotel de selva no Rio Negro.
+
+::tour /tours/best-of-brazil-10-days
+
+## Qual roteiro para qual mês
+
+- **Dezembro a março:** Roteiro 1 ou Rio e Trancoso, quando a Bahia está no auge do sol; Rio e Amazônia.
+- **Abril a junho:** Iguaçu, Rio e Paraty; Rio e Amazônia.
+- **Junho a setembro:** Roteiro 3 ou Rio e Lençóis, com as lagoas cheias; Roteiro 2.
+- **Setembro a novembro:** Roteiro 1; Roteiro 2, sendo julho a outubro a melhor época para ver onça no Pantanal Norte.
+
 ## O que a gente deixaria de fora
 
 Não dá para ver tudo em duas semanas, e tentar é o erro mais comum que vemos. Fernando de Noronha, Jalapão e Chapada Diamantina merecem tempo próprio. Se um deles é indispensável, tire outra base em vez de acrescentar uma quinta parada.
@@ -75,11 +95,13 @@ Na Brazil Off Script, a gente costuma recomendar escolher o roteiro pela experi�
 
 **Duas semanas são suficientes para o Brasil?** São suficientes para uma ótima primeira viagem por três ou quatro regiões. Não são suficientes para "conhecer o Brasil": o país é maior que a parte continental dos EUA.
 
+**10 dias são suficientes para o Brasil?** Sim, para duas regiões bem feitas, ou três se uma for Iguaçu. Rio com Trancoso, com a Amazônia ou com os Lençóis Maranhenses são as combinações que mais sugerimos.
+
 **Dá para fazer Rio, Iguaçu e Amazônia em 15 dias?** Dá, mas com muito avião. Foz e Manaus ficam longe uma da outra, então reserve pelo menos um dia longo de viagem entre elas.
 
 **Começo pelo Rio ou por São Paulo?** Pelo Rio, na maioria das primeiras viagens. São Paulo tem mais voos internacionais e pode servir de chegada ou saída sem que você passe dias lá.
 
-**Qual é a melhor época para um roteiro de 15 dias?** Depende do roteiro: meio do ano para Lençóis e para ver onça; o litoral da Bahia funciona bem na maior parte do ano, fora dos feriadões.
+**Qual é a melhor época para um roteiro de 15 ou 10 dias?** Depende do roteiro: veja a lista mês a mês acima. Setembro é o raro mês em que quase todos funcionam.
 
 ## Monte suas duas semanas com a gente
 
