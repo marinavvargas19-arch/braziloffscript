@@ -74,7 +74,7 @@ As lagoas se enchem com as chuvas de janeiro a maio e depois secam aos poucos.
 
 ## Qual base e quantos dias
 
-Barreirinhas tem mais passeios e hotéis. Atins é mais tranquila e mais bonita à noite. Santo Amaro deixa você mais perto das dunas. Reserve de quatro a sete dias na região, contando a estrada desde São Luís, que leva cerca de quatro horas até Barreirinhas.
+Barreirinhas tem mais hotéis, bares e restaurantes. Atins é mais tranquila. Santo Amaro deixa você mais perto das dunas. Reserve de quatro a sete dias na região, contando a estrada desde São Luís, que leva cerca de quatro horas até Barreirinhas.
 
 Na Brazil Off Script, costumamos recomendar pelo menos duas noites em Santo Amaro, pelas lagoas, e Atins ou Barreirinhas para o Rio Preguiças e dias mais tranquilos. O nosso roteiro nos Lençóis passa por São Luís, Santo Amaro, Atins e Barreirinhas, e a gente adapta aos dias que você tem.
 

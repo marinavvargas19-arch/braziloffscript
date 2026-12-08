@@ -74,7 +74,7 @@ The lagoons fill with rain from January to May and then slowly drain.
 
 ## Which base, and how many days
 
-Barreirinhas has the most tours and hotels. Atins is quieter and more beautiful at night. Santo Amaro puts you closest to the dunes. Plan four to seven days in the region, including the road from São Luís, which takes about four hours to Barreirinhas.
+Barreirinhas has the most hotels, bars and restaurants. Atins is quieter. Santo Amaro puts you closest to the dunes. Plan four to seven days in the region, including the road from São Luís, which takes about four hours to Barreirinhas.
 
 At Brazil Off Script, we usually recommend at least two nights in Santo Amaro for the lagoons, plus Atins or Barreirinhas for the Preguiças River and slower days. Our own Lençóis journey moves through São Luís, Santo Amaro, Atins and Barreirinhas, and we adapt it to the days you have.
 
