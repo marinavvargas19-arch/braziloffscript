@@ -27,6 +27,8 @@ O aeroporto é o de **Porto Seguro (BPS)**. Do Rio são cerca de 1h30 sem escala
 
 Um traslado privativo de carro executivo para até quatro pessoas custa de R$ 350 a R$ 450 por trecho na temporada 2026. Trancoso também tem um pequeno aeroporto privado, o Terravista, mas ele é exclusivo para aviação executiva.
 
+Alugar um carro vale a pena se você quiser ir ao Espelho e a Caraíva por conta própria. Há locadora na própria Trancoso.
+
 ## O que fazer em Trancoso
 
 ### O Quadrado
@@ -58,19 +60,11 @@ Trancoso não tem uma estação seca de verdade. Novembro costuma ser o mês mai
 
 Para uma estadia mais calma e mais barata, prefira de domingo a quinta, fora dos feriados.
 
-## Onde ficar
-
-- **No Quadrado ou perto dele:** jantar e voltar a pé, ideal para a primeira visita sem carro.
-- **Na praia, ao sul da vila (Rio Verde, Itapororoca):** casas e pousadas pequenas com mais espaço e silêncio. Vai precisar de carro ou motorista.
-- **Entre Trancoso e Arraial d'Ajuda:** resorts como o Club Med, práticos para conhecer as duas vilas.
-
-Alugar um carro vale a pena se você quiser ir ao Espelho e a Caraíva por conta própria. Há locadora na própria Trancoso.
-
 ## Quantos dias e como combinar
 
-Reserve de quatro a seis noites. Trancoso combina naturalmente com o Rio de Janeiro numa primeira viagem, ou com Salvador para quem quer cultura afro-brasileira antes dos dias lentos de praia. Também é um dos nossos lugares preferidos para lua de mel.
+Reserve de quatro a seis noites. Trancoso combina naturalmente com o Rio de Janeiro numa primeira viagem, ou com Salvador para quem quer cultura afro-brasileira antes dos dias lentos de praia. Também é um dos nossos lugares preferidos para lua de mel. Se você prefere um resort, o Club Med, entre Trancoso e Arraial d'Ajuda, é uma base prática para conhecer as duas vilas.
 
-Na Brazil Off Script, costumamos recomendar ficar perto do Quadrado nas primeiras noites e mudar para uma casa na praia nas últimas, para a viagem ir ficando mais lenta. O nosso roteiro Best of Brazil junta Rio e Trancoso em dez dias, e o roteiro da Bahia combina Salvador e o litoral sul.
+Na Brazil Off Script, costumamos recomendar pelo menos quatro noites, para dar tempo do Quadrado, das praias a pé e de um dia para o Espelho e outro para Caraíva. O nosso roteiro Best of Brazil junta Rio e Trancoso em dez dias, e o roteiro da Bahia combina Salvador e o litoral sul.
 
 ::tour /tours/best-of-brazil-10-days
 

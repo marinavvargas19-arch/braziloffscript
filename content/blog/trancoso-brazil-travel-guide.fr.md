@@ -27,6 +27,8 @@ Prenez un vol pour **Porto Seguro (BPS)**. Depuis Rio, le vol direct dure enviro
 
 Un transfert privé en voiture de catégorie supérieure, jusqu'à quatre personnes, coûte environ 350 à 450 R$ l'aller simple pour la saison 2026. Trancoso a aussi un petit aéroport privé, Terravista, mais il est réservé à l'aviation d'affaires.
 
+Louer une voiture est utile si vous voulez aller à Espelho et à Caraíva par vos propres moyens. Il y a une agence de location à Trancoso même.
+
 ## Que faire à Trancoso
 
 ### Le Quadrado
@@ -58,19 +60,11 @@ Trancoso n'a pas de vraie saison sèche. Novembre est en général le mois le pl
 
 Pour un séjour plus calme et moins cher, privilégiez du dimanche au jeudi, en dehors des jours fériés.
 
-## Où loger
-
-- **Sur le Quadrado ou à proximité :** dîner et rentrer à pied, idéal pour une première visite sans voiture.
-- **Sur la plage au sud du village (Rio Verde, Itapororoca) :** villas privées et petits hôtels, avec plus d'espace et de silence. Une voiture ou un chauffeur sera utile.
-- **Entre Trancoso et Arraial d'Ajuda :** des resorts comme le Club Med, pratiques pour découvrir les deux villages.
-
-Louer une voiture est utile si vous voulez aller à Espelho et à Caraíva par vos propres moyens. Il y a une agence de location à Trancoso même.
-
 ## Combien de jours, et comment le combiner
 
-Comptez quatre à six nuits. Trancoso s'associe naturellement à Rio de Janeiro pour un premier voyage, ou à Salvador si vous voulez la culture afro-brésilienne avant les journées plus lentes à la plage. C'est aussi l'un de nos endroits préférés pour un voyage de noces.
+Comptez quatre à six nuits. Trancoso s'associe naturellement à Rio de Janeiro pour un premier voyage, ou à Salvador si vous voulez la culture afro-brésilienne avant les journées plus lentes à la plage. C'est aussi l'un de nos endroits préférés pour un voyage de noces. Si vous préférez un resort, le Club Med, entre Trancoso et Arraial d'Ajuda, est une base pratique pour découvrir les deux villages.
 
-Chez Brazil Off Script, nous recommandons en général de loger près du Quadrado les premières nuits, puis de passer dans une maison sur la plage pour les dernières, afin que le voyage ralentisse au fil des jours. Notre voyage Best of Brazil associe Rio et Trancoso en dix jours, et notre voyage Bahia combine Salvador et la côte sud.
+Chez Brazil Off Script, nous recommandons en général au moins quatre nuits, pour avoir le temps de profiter du Quadrado, des plages à pied, d'une journée à Espelho et d'une autre à Caraíva. Notre voyage Best of Brazil associe Rio et Trancoso en dix jours, et notre voyage Bahia combine Salvador et la côte sud.
 
 ::tour /tours/best-of-brazil-10-days
 
