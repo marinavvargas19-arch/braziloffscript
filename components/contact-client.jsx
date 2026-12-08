@@ -188,7 +188,6 @@ export default function ContactClient({ locale = "en", leadOrigin = "contact-pag
                   src="/marina-vargas-avatar.jpg"
                   alt="Marina Vargas"
                   size={52}
-                  className="[background-size:220%] [background-position:50%_72%]"
                 />
                 <div>
                   <div className="font-semibold text-ink">Marina Vargas</div>
