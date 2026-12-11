@@ -113,7 +113,7 @@ export default function BookingPanel({ tour, locale = "en" }) {
           src="/marina-vargas-avatar.jpg"
           size={64}
           alt="Marina Vargas"
-          className="border-[3px] border-cream-50/25 relative [background-size:220%] [background-position:50%_72%]"
+          className="border-[3px] border-cream-50/25 relative"
         />
         <div className="relative">
           <div className="text-[13px] opacity-90">{es ? "Planifica con tu experta local" : "Plan with your local expert"}</div>
