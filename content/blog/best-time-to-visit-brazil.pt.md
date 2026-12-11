@@ -4,7 +4,7 @@
 
 ::photo lagoon
 
-Para quem vem ao Brasil pela primeira vez, a melhor época costuma ser **de junho a outubro**: o Pantanal está seco e as onças aparecem com facilidade, as lagoas dos Lençóis Maranhenses estão cheias, as estradas de areia do Jalapão estão abertas e o Rio tem sol com máximas entre 25 e 28°C. De dezembro a março é temporada de praia e de Carnaval (em 2027, **de 6 a 9 de fevereiro**), mas também o período mais quente, chuvoso e caro em boa parte do país.
+Para quem vem ao Brasil pela primeira vez, a melhor época costuma ser **de junho a outubro**: o Pantanal está seco e as onças aparecem com facilidade, as lagoas dos [Lençóis Maranhenses](/blog/lencois-maranhenses-tour) estão cheias, as estradas de areia do Jalapão estão abertas e o Rio tem sol com máximas entre 25 e 28°C. De dezembro a março é temporada de praia e de [Carnaval](/blog/brazil-carnival-2027-dates-tickets) (em 2027, **de 6 a 9 de fevereiro**), mas também o período mais quente, chuvoso e caro em boa parte do país.
 
 Essa é a resposta curta. A longa é que o Brasil é maior que a Europa Ocidental inteira, e "verão" quer dizer coisas muito diferentes na Amazônia, no litoral e no Pantanal. Abaixo está o calendário que usamos de verdade ao montar roteiros, destino por destino.
 
@@ -47,7 +47,7 @@ Já sabe quando vai viajar? Comece por aqui. Para cada mês, escolhemos o único
 
 ## O Brasil estação por estação
 
-**Dezembro a março: verão, praia e Carnaval.** É alta temporada para famílias brasileiras e para estrangeiros. No Rio, os termômetros passam dos 35°C com frequência, com pancadas de chuva no fim da tarde. Os preços atingem o pico entre o Natal e o Carnaval, e o Réveillon no Rio e na Bahia esgota com meses de antecedência. É ótimo para Noronha, Trancoso e Iguaçu, e fraco para Pantanal e Lençóis.
+**Dezembro a março: verão, praia e Carnaval.** É alta temporada para famílias brasileiras e para estrangeiros. No Rio, os termômetros passam dos 35°C com frequência, com pancadas de chuva no fim da tarde. Os preços atingem o pico entre o Natal e o Carnaval, e o Réveillon no Rio e na Bahia esgota com meses de antecedência. É ótimo para Noronha, [Trancoso](/blog/trancoso-brazil-travel-guide) e Iguaçu, e fraco para Pantanal e Lençóis.
 
 **Abril a junho: o segredo bem guardado.** Depois da Páscoa (28 de março em 2027), caem a lotação e o preço das passagens. O Rio fica agradável, começa a cheia na Amazônia e, no fim de junho, as lagoas dos Lençóis já estão enchendo. Litoral da Bahia e Noronha têm mais chuva nesses meses.
 
@@ -71,7 +71,7 @@ Já sabe quando vai viajar? Comece por aqui. Para cada mês, escolhemos o único
 
 ## Como planejamos em função das estações
 
-Na Brazil Off Script, a gente costuma montar a viagem a partir do destino com a janela mais curta e depois encaixar o resto. Em agosto, isso pode ser Rio, Pantanal e Lençóis em duas semanas. Em novembro, Rio, Noronha e Iguaçu funcionam muito bem. Se as suas datas já estão fechadas, fazemos o contrário e dizemos com franqueza quais lugares valem a pena no seu mês.
+Na Brazil Off Script, a gente costuma montar a viagem a partir do destino com a janela mais curta e depois encaixar o resto. Em agosto, isso pode ser Rio, Pantanal e Lençóis em [duas semanas](/blog/brazil-itinerary-2-weeks). Em novembro, Rio, Noronha e Iguaçu funcionam muito bem. Se as suas datas já estão fechadas, fazemos o contrário e dizemos com franqueza quais lugares valem a pena no seu mês.
 
 ## Perguntas frequentes
 

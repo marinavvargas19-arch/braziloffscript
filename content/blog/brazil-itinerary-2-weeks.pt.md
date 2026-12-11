@@ -4,7 +4,7 @@
 
 ::photo jangada
 
-Duas semanas no Brasil dão para **três ou quatro bases**, não seis; dez dias dão para **duas**, ou três se uma delas for Foz do Iguaçu. Os roteiros que melhor funcionam juntam o Rio de Janeiro com uma ou duas paisagens bem diferentes: Cataratas do Iguaçu e litoral da Bahia, Pantanal e Bonito, ou as dunas dos Lençóis Maranhenses e Jericoacoara, na Rota das Emoções.
+Duas semanas no Brasil dão para **três ou quatro bases**, não seis; dez dias dão para **duas**, ou três se uma delas for Foz do Iguaçu. Os roteiros que melhor funcionam juntam o Rio de Janeiro com uma ou duas paisagens bem diferentes: Cataratas do Iguaçu e litoral da Bahia, Pantanal e Bonito, ou as dunas dos [Lençóis Maranhenses](/blog/lencois-maranhenses-tour) e Jericoacoara, na Rota das Emoções.
 
 A maioria dos roteiros de 14 dias na internet espreme cinco ou seis paradas. No mapa parece eficiente. Na prática, o Brasil é maior que a parte continental dos Estados Unidos, quase todo deslocamento é de avião e cada troca de base custa meio dia ou mais. Abaixo estão os três roteiros de 14 dias que mais sugerimos, como encurtar cada um para dez dias e a logística sem enfeite.
 
@@ -26,7 +26,7 @@ A maioria dos roteiros de 14 dias na internet espreme cinco ou seis paradas. No 
 - **Dias 9–13: Trancoso e o litoral sul da Bahia.** O Quadrado à noite, as falésias e praias vazias rumo ao Espelho e um passeio de um dia até Caraíva.
 - **Dia 14: Voo de volta** via São Paulo ou Rio.
 
-Troque Trancoso por Salvador se a cultura afro-brasileira, a música e a comida pesam mais que praias tranquilas.
+Troque [Trancoso](/blog/trancoso-brazil-travel-guide) por Salvador se a cultura afro-brasileira, a música e a comida pesam mais que praias tranquilas.
 
 ::tour /tours/bahia
 
@@ -83,7 +83,7 @@ Dez dias no Brasil são nove noites: duas bases, ou três se uma delas for Igua�
 - **Dezembro a março:** Roteiro 1 ou Rio e Trancoso, quando a Bahia está no auge do sol; Rio e Amazônia.
 - **Abril a junho:** Iguaçu, Rio e Paraty; Rio e Amazônia.
 - **Junho a setembro:** Roteiro 3 ou Rio e Lençóis, com as lagoas cheias; Roteiro 2.
-- **Setembro a novembro:** Roteiro 1; Roteiro 2, sendo julho a outubro a melhor época para ver onça no Pantanal Norte.
+- **Setembro a novembro:** Roteiro 1; Roteiro 2, sendo julho a outubro a [melhor época](/blog/best-time-to-visit-brazil) para ver onça no Pantanal Norte.
 
 ## O que a gente deixaria de fora
 

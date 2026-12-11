@@ -56,7 +56,7 @@ En Pernambuco, el Carnaval es casero. En las colinas coloniales de Olinda, banda
 - **Deja los objetos de valor en el alojamiento.** Lleva el celular en una riñonera por dentro de la ropa, con una tarjeta y algo de efectivo.
 - **Toma agua** entre trago y trago: febrero es pleno verano.
 - **Usa el metro** en Río y cuenta con calles cerradas y tránsito lento.
-- **Revisa tus documentos.** Si viajas con estadounidenses o canadienses, recuérdales que necesitan e-visa.
+- **Revisa tus documentos.** Si viajas con estadounidenses o canadienses, recuérdales que necesitan [e-visa](/blog/do-i-need-a-visa-for-brazil).
 
 ---
 

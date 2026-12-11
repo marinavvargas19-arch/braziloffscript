@@ -21,7 +21,7 @@ No caixa, duas perguntas vão aparecer:
 
 Sempre em **reais**. Quando a maquininha ou o multibanco oferece cobrar em euros ou dólares, está usando a conversão dinâmica de moeda, com uma taxa de câmbio definida pelo operador e quase sempre pior que a do seu banco. Recuse todas as vezes.
 
-Vale também conferir se o seu cartão cobra taxa por compras no estrangeiro. Numa viagem de duas semanas, um cartão sem essa taxa faz diferença.
+Vale também conferir se o seu cartão cobra taxa por compras no estrangeiro. Numa viagem de [duas semanas](/blog/brazil-itinerary-2-weeks), um cartão sem essa taxa faz diferença.
 
 ## Turista pode usar Pix?
 

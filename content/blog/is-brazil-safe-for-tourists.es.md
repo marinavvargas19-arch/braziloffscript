@@ -58,7 +58,7 @@ Si algo pasa en la ciudad, la DEAT es la comisaría especializada en atender a t
 
 ::photo noronha
 
-En la naturaleza: Bonito, Fernando de Noronha, los Lençóis Maranhenses, Jalapão y el Pantanal. Allí lo que preocupa es el sol, el calor, las corrientes y los caminos aislados.
+En la naturaleza: Bonito, Fernando de Noronha, los [Lençóis Maranhenses](/blog/lencois-maranhenses-tour), Jalapão y el Pantanal. Allí lo que preocupa es el sol, el calor, las corrientes y los caminos aislados.
 
 ## Viajar sola a Brasil
 

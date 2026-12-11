@@ -4,7 +4,7 @@
 
 ::photo lagoon
 
-Per chi va in Brasile per la prima volta, il periodo migliore di solito è **da giugno a ottobre**: il Pantanal è asciutto e i giaguari si avvistano facilmente, le lagune dei Lençóis Maranhenses sono piene, le piste di sabbia del Jalapão sono percorribili e Rio è soleggiata, con massime tra 25 e 28 °C. Da dicembre a marzo è la stagione del mare e del Carnevale (nel 2027, **dal 6 al 9 febbraio**), ma anche il periodo più caldo, piovoso e caro in buona parte del paese.
+Per chi va in Brasile per la prima volta, il periodo migliore di solito è **da giugno a ottobre**: il Pantanal è asciutto e i giaguari si avvistano facilmente, le lagune dei [Lençóis Maranhenses](/blog/lencois-maranhenses-tour) sono piene, le piste di sabbia del Jalapão sono percorribili e Rio è soleggiata, con massime tra 25 e 28 °C. Da dicembre a marzo è la stagione del mare e del [Carnevale](/blog/brazil-carnival-2027-dates-tickets) (nel 2027, **dal 6 al 9 febbraio**), ma anche il periodo più caldo, piovoso e caro in buona parte del paese.
 
 Questa è la risposta breve. Quella lunga è che il Brasile è più grande degli Stati Uniti continentali, e "estate" significa cose molto diverse in Amazzonia, sulla costa atlantica e nelle zone umide. Ecco il calendario che usiamo davvero per costruire i viaggi, destinazione per destinazione.
 
@@ -47,7 +47,7 @@ Sapete già quando potete partire? Cominciate da qui. Per ogni mese abbiamo scel
 
 ## Il Brasile stagione per stagione
 
-**Da dicembre a marzo: estate, spiagge e Carnevale.** È alta stagione sia per le famiglie brasiliane sia per i viaggiatori stranieri. A Rio si superano spesso i 35 °C, con brevi temporali pomeridiani. I prezzi toccano il massimo tra Natale e Carnevale, e il Capodanno (Réveillon) a Rio e a Bahia va esaurito con mesi di anticipo. È un ottimo periodo per Noronha, Trancoso e Iguaçu, e uno scarso per il Pantanal e i Lençóis.
+**Da dicembre a marzo: estate, spiagge e Carnevale.** È alta stagione sia per le famiglie brasiliane sia per i viaggiatori stranieri. A Rio si superano spesso i 35 °C, con brevi temporali pomeridiani. I prezzi toccano il massimo tra Natale e Carnevale, e il Capodanno (Réveillon) a Rio e a Bahia va esaurito con mesi di anticipo. È un ottimo periodo per Noronha, [Trancoso](/blog/trancoso-brazil-travel-guide) e Iguaçu, e uno scarso per il Pantanal e i Lençóis.
 
 **Da aprile a giugno: il periodo tranquillo che conviene.** Dopo Pasqua (il 28 marzo nel 2027) calano la folla e i prezzi dei voli. Rio è piacevole, in Amazzonia iniziano le acque alte e, a fine giugno, le lagune dei Lençóis si stanno riempiendo. La costa di Bahia e Noronha ricevono più pioggia in questi mesi.
 
@@ -71,7 +71,7 @@ Sapete già quando potete partire? Cominciate da qui. Per ogni mese abbiamo scel
 
 ## Come organizziamo il viaggio in base alle stagioni
 
-In Brazil Off Script di solito consigliamo di costruire il viaggio intorno alla destinazione con la finestra più stretta, e poi completare con il resto. Ad agosto, può voler dire Rio, il Pantanal e i Lençóis in due settimane. A novembre, Rio, Noronha e Iguaçu funzionano benissimo. Se le vostre date sono già fissate, facciamo il contrario e vi diciamo con franchezza quali posti valgono la pena nel vostro mese.
+In Brazil Off Script di solito consigliamo di costruire il viaggio intorno alla destinazione con la finestra più stretta, e poi completare con il resto. Ad agosto, può voler dire Rio, il Pantanal e i Lençóis in [due settimane](/blog/brazil-itinerary-2-weeks). A novembre, Rio, Noronha e Iguaçu funzionano benissimo. Se le vostre date sono già fissate, facciamo il contrario e vi diciamo con franchezza quali posti valgono la pena nel vostro mese.
 
 ## Domande frequenti
 

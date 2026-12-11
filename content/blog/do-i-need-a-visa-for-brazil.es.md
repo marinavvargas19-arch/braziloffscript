@@ -37,7 +37,7 @@ Aplica solo a ciudadanos de EE. UU., Canadá y Australia, vigente desde el **10 
 - **Ten a mano un extracto bancario** por si piden prueba de fondos.
 - **Paga con tarjeta y espera.** El plazo oficial es de hasta 10 días hábiles.
 
-Nuestro consejo: tramítala con al menos **tres semanas** de anticipación, y antes si viajas en Carnaval o Año Nuevo.
+Nuestro consejo: tramítala con al menos **tres semanas** de anticipación, y antes si viajas en [Carnaval](/blog/brazil-carnival-2027-dates-tickets) o Año Nuevo.
 
 ## ¿Y si llego a Brasil en crucero?
 

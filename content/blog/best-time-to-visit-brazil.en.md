@@ -4,7 +4,7 @@
 
 ::photo lagoon
 
-For most first-time visitors, the best time to visit Brazil is **June to October**: the Pantanal is dry and jaguars are easy to spot, the lagoons of Lençóis Maranhenses are full, Jalapão's sand roads are open and Rio is sunny with highs around 25–28°C (77–82°F). December to March is beach and Carnival season (Carnival 2027 runs **February 6 to 9**), but it is also the hottest, wettest and most expensive stretch in much of the country.
+For most first-time visitors, the best time to visit Brazil is **June to October**: the Pantanal is dry and jaguars are easy to spot, the lagoons of [Lençóis Maranhenses](/blog/lencois-maranhenses-tour) are full, Jalapão's sand roads are open and Rio is sunny with highs around 25–28°C (77–82°F). December to March is beach and [Carnival](/blog/brazil-carnival-2027-dates-tickets) season (Carnival 2027 runs **February 6 to 9**), but it is also the hottest, wettest and most expensive stretch in much of the country.
 
 That's the short answer. The longer one is that Brazil is bigger than the contiguous United States, and "summer" means very different things in the Amazon, on the Atlantic coast and in the wetlands. Below is the calendar we actually use when planning trips, destination by destination.
 
@@ -47,7 +47,7 @@ Already know when you can travel? Start here. For each month, we picked the one 
 
 ## Brazil season by season
 
-**December to March: summer, beaches and Carnival.** This is high season for Brazilian families and international visitors alike. Rio often passes 35°C (95°F), with short afternoon storms. Prices peak between Christmas and Carnival; New Year's Eve (Réveillon) in Rio and Bahia books out months ahead. It's a great time for Noronha, Trancoso and Iguazu, and a poor one for the Pantanal and Lençóis.
+**December to March: summer, beaches and Carnival.** This is high season for Brazilian families and international visitors alike. Rio often passes 35°C (95°F), with short afternoon storms. Prices peak between Christmas and Carnival; New Year's Eve (Réveillon) in Rio and Bahia books out months ahead. It's a great time for Noronha, [Trancoso](/blog/trancoso-brazil-travel-guide) and Iguazu, and a poor one for the Pantanal and Lençóis.
 
 **April to June: the quiet sweet spot.** Crowds and airfares drop after Easter (March 28 in 2027). Rio is pleasant, the Amazon's high-water season begins and, by late June, the lagoons in Lençóis are filling up. Coastal Bahia and Noronha get more rain in these months.
 
@@ -71,7 +71,7 @@ Already know when you can travel? Start here. For each month, we picked the one 
 
 ## How we plan around the seasons
 
-At Brazil Off Script, we usually recommend building the trip around the destination with the tightest window, then filling in the rest. In August, that could be Rio, the Pantanal and Lençóis in two weeks. In November, Rio, Noronha and Iguazu work beautifully. If your dates are fixed, we do it the other way around and tell you honestly which places are worth it in your month.
+At Brazil Off Script, we usually recommend building the trip around the destination with the tightest window, then filling in the rest. In August, that could be Rio, the Pantanal and Lençóis in [two weeks](/blog/brazil-itinerary-2-weeks). In November, Rio, Noronha and Iguazu work beautifully. If your dates are fixed, we do it the other way around and tell you honestly which places are worth it in your month.
 
 ## FAQ
 

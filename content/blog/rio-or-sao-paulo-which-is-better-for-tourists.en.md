@@ -4,7 +4,7 @@
 
 ::photo riosp
 
-For most first-time visitors to Brazil, **Rio de Janeiro is the better choice**: the beaches, the mountains and the landmarks you've seen in photos are all there, packed into a few neighborhoods you can explore on foot. **São Paulo wins if you travel for food, art and nightlife**, or if your international flight lands at Guarulhos anyway, in which case one or two days there is well spent.
+For most [first-time visitors](/blog/brazil-travel-tips-first-time) to Brazil, **Rio de Janeiro is the better choice**: the beaches, the mountains and the landmarks you've seen in photos are all there, packed into a few neighborhoods you can explore on foot. **São Paulo wins if you travel for food, art and nightlife**, or if your international flight lands at Guarulhos anyway, in which case one or two days there is well spent.
 
 The good news is that you rarely have to choose. The two cities are about 430 km apart and connected by one of the busiest air routes in South America, with flights of roughly an hour between them.
 
@@ -61,7 +61,7 @@ The easiest route is to fly between them. Flights between Rio's Santos Dumont ai
 
 If you have a little more time, there's a better option: drive along the coast and stop in **Paraty**, the colonial town that sits between the two cities, for two nights. It turns a transfer day into one of the highlights of the trip.
 
-At Brazil Off Script, we usually recommend starting in São Paulo when your flight lands at Guarulhos, Latin America's busiest airport, then ending in Rio, so the trip finishes with the beach rather than the traffic. Many of our clients then add a nature region, such as Iguazu Falls or the Lençóis Maranhenses, as you'll see in our two-week Brazil itinerary.
+At Brazil Off Script, we usually recommend starting in São Paulo when your flight lands at Guarulhos, Latin America's busiest airport, then ending in Rio, so the trip finishes with the beach rather than the traffic. Many of our clients then add a nature region, such as Iguazu Falls or the [Lençóis Maranhenses](/blog/lencois-maranhenses-tour), as you'll see in our two-week Brazil itinerary.
 
 ## FAQ
 

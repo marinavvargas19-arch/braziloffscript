@@ -4,7 +4,7 @@
 
 ::photo jangada
 
-Two weeks in Brazil is enough for **three or four bases**, not six; ten days is enough for **two**, or three if one of them is Iguaçu Falls. The routes that work best pair Rio de Janeiro with one or two very different landscapes: Iguaçu Falls and the Bahia coast, the Pantanal and Bonito, or the Lençóis Maranhenses dunes and Jericoacoara along the Rota das Emoções.
+Two weeks in Brazil is enough for **three or four bases**, not six; ten days is enough for **two**, or three if one of them is Iguaçu Falls. The routes that work best pair Rio de Janeiro with one or two very different landscapes: Iguaçu Falls and the Bahia coast, the Pantanal and Bonito, or the [Lençóis Maranhenses](/blog/lencois-maranhenses-tour) dunes and Jericoacoara along the Rota das Emoções.
 
 Most 14-day itineraries online squeeze in five or six stops. On a map it looks efficient. In practice Brazil is larger than the contiguous United States, almost every move is a flight, and each change of base costs you half a day or more. Below are the three 14-day routes we suggest most often, how to cut each one to ten days, and the honest logistics.
 
@@ -70,7 +70,7 @@ Timing matters here: the lagoons in Lençóis are fullest from about June to Sep
 
 Ten days in Brazil means nine nights: two bases, or three if one of them is Iguaçu. Each route above cuts down cleanly, and two more combinations work well at this length.
 
-- **Rio and Trancoso (Route 1 without Iguaçu).** Days 1–4 in Rio, then a nonstop flight of about 1h30 to Porto Seguro and 1h30 by road to Trancoso for five nights. This is our own 10-day Best of Brazil journey.
+- **Rio and Trancoso (Route 1 without Iguaçu).** Days 1–4 in Rio, then a nonstop flight of about 1h30 to Porto Seguro and 1h30 by road to [Trancoso](/blog/trancoso-brazil-travel-guide) for five nights. This is our own 10-day Best of Brazil journey.
 - **Iguaçu, Bonito and the Pantanal (Route 2 without Rio).** Two nights at the falls, arriving via São Paulo, three in Bonito and four at a Pantanal lodge, flying in and out of Campo Grande.
 - **Rio and Lençóis Maranhenses (Route 3 without the Rota das Emoções).** Four nights in Rio and five in the dunes, split between Barreirinhas and Atins. June to September only.
 - **Iguaçu, Rio and Paraty.** Two nights at the falls, four in Rio, then 240 km down the coast (about 4h30 by road) for three nights in Paraty's cobblestone streets and bay islands.

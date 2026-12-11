@@ -58,7 +58,7 @@ Not a fan of crowds of a million? Carnival week is also a great time to trade th
 - **Leave valuables at home.** Carry a cheap phone or keep yours in a front pocket or pouch, plus a card and a little cash.
 - **Drink water** between drinks; February is high summer.
 - **Use the metro** in Rio and expect closed streets and slow traffic everywhere.
-- **Check your entry papers.** US, Canadian and Australian citizens need a Brazil e-visa, so apply weeks before. Demand spikes around Carnival.
+- **Check your entry papers.** US, Canadian and Australian citizens need a Brazil [e-visa](/blog/do-i-need-a-visa-for-brazil), so apply weeks before. Demand spikes around Carnival.
 
 ---
 

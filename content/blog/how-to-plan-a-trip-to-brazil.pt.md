@@ -4,7 +4,7 @@
 
 ::photo paraty
 
-**Resposta rápida:** para uma primeira viagem, reserve **10 a 14 dias** e **2 ou 3 bases**: dois destinos em 7 a 10 dias, três em duas semanas. O Brasil tem **8,5 milhões de km²**, então ir de uma região a outra costuma exigir um **voo doméstico de 2 a 4 horas**, e um voo mais um traslado por estrada pode levar **seis a oito horas** de porta a porta. Escolha a época pelo destino: **dezembro a março** para praia, **julho a setembro** para o Pantanal e os Lençóis Maranhenses. Reserve com **3 a 6 meses** de antecedência, e pelo menos **6 meses** para Carnaval ou Réveillon. E confira o passaporte: cidadãos de Portugal, da União Europeia e do Reino Unido não precisam de visto para turismo de até **90 dias**; desde **10 de abril de 2025**, americanos, canadenses e australianos precisam de um **e-visa de US$ 80,90**.
+**Resposta rápida:** para uma primeira viagem, reserve **10 a 14 dias** e **2 ou 3 bases**: dois destinos em 7 a 10 dias, três em [duas semanas](/blog/brazil-itinerary-2-weeks). O Brasil tem **8,5 milhões de km²**, então ir de uma região a outra costuma exigir um **voo doméstico de 2 a 4 horas**, e um voo mais um traslado por estrada pode levar **seis a oito horas** de porta a porta. Escolha a época pelo destino: **dezembro a março** para praia, **julho a setembro** para o Pantanal e os [Lençóis Maranhenses](/blog/lencois-maranhenses-tour). Reserve com **3 a 6 meses** de antecedência, e pelo menos **6 meses** para Carnaval ou Réveillon. E confira o passaporte: cidadãos de Portugal, da União Europeia e do Reino Unido não precisam de visto para turismo de até **90 dias**; desde **10 de abril de 2025**, americanos, canadenses e australianos precisam de um **e-visa de US$ 80,90**.
 
 A seguir, mostramos cada passo do jeito que planejamos com os nossos viajantes.
 
@@ -27,7 +27,7 @@ O Brasil é um país de contrastes extraordinários, em que cada região tem as 
 - **Cultura, praias e paisagens icônicas:** Rio de Janeiro e Salvador.
 - **Vida selvagem e natureza imersiva:** o Pantanal e a Floresta Amazônica.
 - **Paisagens que parecem irreais:** Lençóis Maranhenses, Jalapão e as Cataratas do Iguaçu.
-- **Refúgios românticos:** Trancoso e Fernando de Noronha.
+- **Refúgios românticos:** [Trancoso](/blog/trancoso-brazil-travel-guide) e Fernando de Noronha.
 - **Águas cristalinas e aventuras ao ar livre:** Bonito e o litoral de Alagoas.
 - **Manhãs sem pressa e vida tranquila à beira-mar:** Paraty, Ilha Grande e Caraíva.
 
@@ -45,7 +45,7 @@ Um dos erros mais comuns de quem vem de fora é achar que o clima é o mesmo em 
 
 Enquanto uma região atravessa a estação das chuvas, outra pode estar vivendo os seus dias de sol mais bonitos.
 
-A melhor época para visitar o Brasil depende da experiência com que você sonha.
+A [melhor época](/blog/best-time-to-visit-brazil) para visitar o Brasil depende da experiência com que você sonha.
 
 ### De dezembro a março — Verão, praia e cultura vibrante
 

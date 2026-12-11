@@ -4,7 +4,7 @@
 
 ::photo jangada
 
-Due settimane in Brasile bastano per **tre o quattro basi**, non sei; dieci giorni bastano per **due**, o tre se una di queste è l'Iguaçu. I percorsi che funzionano meglio abbinano Rio de Janeiro a uno o due paesaggi molto diversi: le cascate dell'Iguaçu e la costa di Bahia, il Pantanal e Bonito, oppure le dune dei Lençóis Maranhenses e Jericoacoara lungo la Rota das Emoções.
+Due settimane in Brasile bastano per **tre o quattro basi**, non sei; dieci giorni bastano per **due**, o tre se una di queste è l'Iguaçu. I percorsi che funzionano meglio abbinano Rio de Janeiro a uno o due paesaggi molto diversi: le cascate dell'Iguaçu e la costa di Bahia, il Pantanal e Bonito, oppure le dune dei [Lençóis Maranhenses](/blog/lencois-maranhenses-tour) e Jericoacoara lungo la Rota das Emoções.
 
 La maggior parte degli itinerari di 14 giorni online mette in fila cinque o sei tappe. Sulla mappa sembra efficiente. In pratica il Brasile è più grande degli Stati Uniti continentali, quasi ogni spostamento è un volo e ogni cambio di base costa mezza giornata o più. Ecco i tre percorsi di 14 giorni che proponiamo più spesso, come accorciarli a dieci giorni e la logistica senza abbellimenti.
 
@@ -26,7 +26,7 @@ La maggior parte degli itinerari di 14 giorni online mette in fila cinque o sei 
 - **Giorni 9–13: Trancoso e la costa sud di Bahia.** Il Quadrado la sera, le falesie e le spiagge deserte verso Espelho e una gita di un giorno a Caraíva.
 - **Giorno 14: volo di rientro** via São Paulo o Rio.
 
-Sostituite Trancoso con Salvador se vi interessano più la cultura afro-brasiliana, la musica e la cucina che le spiagge tranquille.
+Sostituite [Trancoso](/blog/trancoso-brazil-travel-guide) con Salvador se vi interessano più la cultura afro-brasiliana, la musica e la cucina che le spiagge tranquille.
 
 ::tour /tours/bahia
 
@@ -60,7 +60,7 @@ Se vedere un giaguaro è l'obiettivo principale, sostituite il Pantanal meridion
 - **Giorni 12–13: Jericoacoara.** Tramonto dalla grande duna, l'arco di roccia della Pedra Furada, la Lagoa do Paraíso e, se c'è vento, una prima lezione di kitesurf.
 - **Giorno 14: circa 300 km di strada fino a Fortaleza e volo di rientro.** L'aeroporto di Jericoacoara ha voli solo in alcune stagioni.
 
-Qui il periodo conta: le lagune dei Lençóis sono più piene più o meno da giugno a settembre, e la stagione del vento a Jericoacoara comincia verso luglio. Per questo, da luglio a settembre è il momento migliore per questo percorso.
+Qui il periodo conta: le lagune dei Lençóis sono più piene più o meno da giugno a settembre, e la stagione del vento a Jericoacoara comincia verso luglio. Per questo, da luglio a settembre è il [momento migliore](/blog/best-time-to-visit-brazil) per questo percorso.
 
 ::photo lagoonjump
 

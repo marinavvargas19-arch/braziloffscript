@@ -56,7 +56,7 @@ Não curte multidão? A semana de Carnaval também é uma ótima época para tro
 - **Deixe objetos de valor em casa.** Leve um celular reserva ou guarde o seu numa pochete por dentro da roupa, com um cartão e pouco dinheiro.
 - **Beba água** entre um drink e outro: fevereiro é auge do verão.
 - **Use o metrô** no Rio e conte com ruas fechadas e trânsito lento.
-- **Recebendo estrangeiros?** Americanos, canadenses e australianos precisam de e-visa. Avise com antecedência.
+- **Recebendo estrangeiros?** Americanos, canadenses e australianos precisam de [e-visa](/blog/do-i-need-a-visa-for-brazil). Avise com antecedência.
 
 ---
 

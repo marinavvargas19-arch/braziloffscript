@@ -33,7 +33,7 @@ O Brasil segue o princípio da reciprocidade: exige dos visitantes o que o país
 - **Tenha um extrato bancário recente** à mão, caso peçam comprovação de renda.
 - **Pague com cartão e aguarde.** O prazo oficial é de até 10 dias úteis; muita gente recebe em poucos dias.
 
-Nossa dica: peça com pelo menos **três semanas** de antecedência, e mais cedo ainda se a viagem cair no Carnaval ou no Réveillon.
+Nossa dica: peça com pelo menos **três semanas** de antecedência, e mais cedo ainda se a viagem cair no [Carnaval](/blog/brazil-carnival-2027-dates-tickets) ou no Réveillon.
 
 ## E quem chega de cruzeiro?
 

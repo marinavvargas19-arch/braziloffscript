@@ -61,7 +61,7 @@ Lo más fácil es volar. El vuelo entre el aeropuerto Santos Dumont, en Río, y 
 
 Si tienes algo más de tiempo, hay una opción mejor: ir por la costa y quedarse dos noches en **Paraty**, el pueblo colonial que está entre las dos ciudades. El día de traslado se convierte en uno de los mejores momentos del viaje.
 
-En Brazil Off Script solemos recomendar empezar por São Paulo cuando el vuelo llega a Guarulhos, el aeropuerto más transitado de América Latina, y terminar en Río, para que el viaje acabe en la playa y no en el tráfico. Muchos de nuestros clientes luego suman una región de naturaleza, como las Cataratas del Iguazú o los Lençóis Maranhenses, como mostramos en nuestro itinerario de dos semanas por Brasil.
+En Brazil Off Script solemos recomendar empezar por São Paulo cuando el vuelo llega a Guarulhos, el aeropuerto más transitado de América Latina, y terminar en Río, para que el viaje acabe en la playa y no en el tráfico. Muchos de nuestros clientes luego suman una región de naturaleza, como las Cataratas del Iguazú o los [Lençóis Maranhenses](/blog/lencois-maranhenses-tour), como mostramos en nuestro itinerario de [dos semanas](/blog/brazil-itinerary-2-weeks) por Brasil.
 
 ## Preguntas frecuentes
 

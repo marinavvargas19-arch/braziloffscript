@@ -62,7 +62,7 @@ En cas de problème en ville, Rio dispose d'un commissariat dédié aux touriste
 
 ::photo noronha
 
-Les lieux qui figurent sur la plupart des listes de rêve sont aussi les plus paisibles. À Bonito, Fernando de Noronha, dans les Lençóis Maranhenses, le Jalapão et le Pantanal, les précautions concernent surtout la nature : soleil fort, chaleur, courants et routes isolées. Noronha est une petite île à accès contrôlé où tout le monde semble se connaître.
+Les lieux qui figurent sur la plupart des listes de rêve sont aussi les plus paisibles. À Bonito, Fernando de Noronha, dans les [Lençóis Maranhenses](/blog/lencois-maranhenses-tour), le Jalapão et le Pantanal, les précautions concernent surtout la nature : soleil fort, chaleur, courants et routes isolées. Noronha est une petite île à accès contrôlé où tout le monde semble se connaître.
 
 Les parcs nationaux des chutes d'Iguaçu et du Pantanal sont expressément exclus de la zone frontalière déconseillée par les États-Unis. Sur place, les vrais risques sont la déshydratation et les sentiers glissants.
 

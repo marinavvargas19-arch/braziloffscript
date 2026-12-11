@@ -4,7 +4,7 @@
 
 ::photo trancoso
 
-Trancoso é uma vila pequena no sul da Bahia, a cerca de uma hora e meia de estrada do aeroporto de Porto Seguro, que tem voos sem escala do Rio de Janeiro e de São Paulo. Vale de quatro a seis noites pelo Quadrado, o gramado que é o coração da vila, e pelas praias que dá para alcançar a pé. Os melhores meses vão de setembro a março, fora das semanas caras entre o Réveillon e o Carnaval.
+Trancoso é uma vila pequena no sul da Bahia, a cerca de uma hora e meia de estrada do aeroporto de Porto Seguro, que tem voos sem escala do Rio de Janeiro e de São Paulo. Vale de quatro a seis noites pelo Quadrado, o gramado que é o coração da vila, e pelas praias que dá para alcançar a pé. Os melhores meses vão de setembro a março, fora das semanas caras entre o Réveillon e o [Carnaval](/blog/brazil-carnival-2027-dates-tickets).
 
 Durante séculos Trancoso foi uma vila de pescadores isolada, sem estrada. Os hippies chegaram nos anos 1970, e hoje a vila mistura o clima de vilarejo com alguns dos hotéis boutique mais charmosos do país. Veja como planejar.
 

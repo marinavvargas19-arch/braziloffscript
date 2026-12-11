@@ -4,7 +4,7 @@
 
 ::photo paraty
 
-**Respuesta corta:** para un primer viaje, cuenta con **10 a 14 días** y **2 o 3 bases**: dos destinos en 7 a 10 días, tres en dos semanas. Brasil tiene **8,5 millones de km²**, unas 17 veces España, así que pasar de una región a otra suele significar un **vuelo nacional de 2 a 4 horas**, y un vuelo más un traslado por carretera puede llevar **seis a ocho horas** de puerta a puerta. Elige la época según el destino: de **diciembre a marzo** para playas, de **julio a septiembre** para el Pantanal y los Lençóis Maranhenses. Reserva con **3 a 6 meses** de antelación, y al menos **6 meses** para Carnaval o Año Nuevo. Y revisa tu pasaporte: los ciudadanos de España y de la Unión Europea no necesitan visado para estancias turísticas de hasta **90 días**; desde el **10 de abril de 2025**, estadounidenses, canadienses y australianos necesitan un **e-visa de US$ 80,90**.
+**Respuesta corta:** para un primer viaje, cuenta con **10 a 14 días** y **2 o 3 bases**: dos destinos en 7 a 10 días, tres en [dos semanas](/blog/brazil-itinerary-2-weeks). Brasil tiene **8,5 millones de km²**, unas 17 veces España, así que pasar de una región a otra suele significar un **vuelo nacional de 2 a 4 horas**, y un vuelo más un traslado por carretera puede llevar **seis a ocho horas** de puerta a puerta. Elige la época según el destino: de **diciembre a marzo** para playas, de **julio a septiembre** para el Pantanal y los [Lençóis Maranhenses](/blog/lencois-maranhenses-tour). Reserva con **3 a 6 meses** de antelación, y al menos **6 meses** para Carnaval o Año Nuevo. Y revisa tu pasaporte: los ciudadanos de España y de la Unión Europea no necesitan visado para estancias turísticas de hasta **90 días**; desde el **10 de abril de 2025**, estadounidenses, canadienses y australianos necesitan un **e-visa de US$ 80,90**.
 
 A continuación, repasamos cada paso tal como lo planificamos con nuestros viajeros.
 
@@ -27,7 +27,7 @@ Brasil es un país de contrastes extraordinarios, donde cada región tiene sus p
 - **Cultura, playas y paisajes icónicos:** Río de Janeiro y Salvador.
 - **Fauna y naturaleza inmersiva:** El Pantanal y la selva amazónica.
 - **Paisajes que parecen casi irreales:** Lençóis Maranhenses, Jalapão y las cataratas de Iguazú.
-- **Escapadas románticas:** Trancoso y Fernando de Noronha.
+- **Escapadas románticas:** [Trancoso](/blog/trancoso-brazil-travel-guide) y Fernando de Noronha.
 - **Aguas cristalinas y aventuras al aire libre:** Bonito y la costa de Alagoas.
 - **Mañanas tranquilas y vida costera sin prisas:** Paraty, Ilha Grande y Caraíva.
 
@@ -45,7 +45,7 @@ Uno de los errores más habituales entre los viajeros internacionales es suponer
 
 Mientras una región atraviesa su temporada de lluvias, otra puede estar disfrutando de sus días más soleados y hermosos.
 
-La mejor época para visitar Brasil depende de la experiencia con la que sueñas.
+La [mejor época](/blog/best-time-to-visit-brazil) para visitar Brasil depende de la experiencia con la que sueñas.
 
 ### De diciembre a marzo — Verano, playas y cultura vibrante
 

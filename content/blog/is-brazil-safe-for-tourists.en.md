@@ -62,7 +62,7 @@ If something does happen anywhere in the city, Rio has a tourist police station,
 
 ::photo noronha
 
-The places on most bucket lists are also the calmest. In Bonito, Fernando de Noronha, the Lençóis Maranhenses, Jalapão and the Pantanal, your concerns are mostly natural ones: strong sun, heat, currents and remote roads. Noronha is a small, controlled-access island where everyone seems to know everyone.
+The places on most bucket lists are also the calmest. In Bonito, Fernando de Noronha, the [Lençóis Maranhenses](/blog/lencois-maranhenses-tour), Jalapão and the Pantanal, your concerns are mostly natural ones: strong sun, heat, currents and remote roads. Noronha is a small, controlled-access island where everyone seems to know everyone.
 
 The national parks at Iguazu Falls and the Pantanal are specifically excluded from the US "Do not travel" border zone. In those places, the bigger risks are dehydration and slippery trails.
 
@@ -98,7 +98,7 @@ If you'd rather not go completely alone, there's a middle ground: travel with a 
 
 ## Travel with people who know the ground
 
-At Brazil Off Script, we usually recommend that first-time visitors spend their city days with a local guide and their nights in neighborhoods we know well, then spend most of the trip where Brazil is calmest: in its nature. Every itinerary we plan comes with transfers, vetted hotels and a local contact you can call. Tell us how you like to travel at hello@braziloffscript.com and we'll design a trip that feels as relaxed as it looks in the photos.
+At Brazil Off Script, we usually recommend that [first-time visitors](/blog/brazil-travel-tips-first-time) spend their city days with a local guide and their nights in neighborhoods we know well, then spend most of the trip where Brazil is calmest: in its nature. Every itinerary we plan comes with transfers, vetted hotels and a local contact you can call. Tell us how you like to travel at hello@braziloffscript.com and we'll design a trip that feels as relaxed as it looks in the photos.
 
 ::cta Plan My Brazil Trip
 

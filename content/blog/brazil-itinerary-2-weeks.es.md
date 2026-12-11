@@ -4,7 +4,7 @@
 
 ::photo jangada
 
-Dos semanas en Brasil alcanzan para **tres o cuatro bases**, no seis; diez días alcanzan para **dos**, o tres si una de ellas es Iguazú. Las rutas que mejor funcionan combinan Río de Janeiro con uno o dos paisajes muy distintos: las Cataratas del Iguazú y la costa de Bahía, el Pantanal y Bonito, o las dunas de los Lençóis Maranhenses y Jericoacoara, por la Rota das Emoções.
+Dos semanas en Brasil alcanzan para **tres o cuatro bases**, no seis; diez días alcanzan para **dos**, o tres si una de ellas es Iguazú. Las rutas que mejor funcionan combinan Río de Janeiro con uno o dos paisajes muy distintos: las Cataratas del Iguazú y la costa de Bahía, el Pantanal y Bonito, o las dunas de los [Lençóis Maranhenses](/blog/lencois-maranhenses-tour) y Jericoacoara, por la Rota das Emoções.
 
 La mayoría de los itinerarios de 14 días en internet mete cinco o seis paradas. En el mapa parece eficiente. En la práctica, Brasil es más grande que Estados Unidos continental, casi cada traslado es un vuelo y cada cambio de base cuesta medio día o más. Estas son las tres rutas de 14 días que más sugerimos, cómo acortar cada una a diez días y la logística sin adornos.
 
@@ -26,7 +26,7 @@ La mayoría de los itinerarios de 14 días en internet mete cinco o seis paradas
 - **Días 9–13: Trancoso y la costa sur de Bahía.** El Quadrado de noche, los acantilados y playas vacías hacia Espelho y una excursión de un día a Caraíva.
 - **Día 14: Vuelo de regreso** vía São Paulo o Río.
 
-Cambia Trancoso por Salvador si te interesan más la cultura afrobrasileña, la música y la comida que las playas tranquilas.
+Cambia [Trancoso](/blog/trancoso-brazil-travel-guide) por Salvador si te interesan más la cultura afrobrasileña, la música y la comida que las playas tranquilas.
 
 ::tour /tours/bahia
 
@@ -83,7 +83,7 @@ Diez días en Brasil son nueve noches: dos bases, o tres si una de ellas es Igua
 - **Diciembre a marzo:** Ruta 1 o Río y Trancoso, con Bahía en su momento más soleado; Río y la Amazonía.
 - **Abril a junio:** Iguazú, Río y Paraty; Río y la Amazonía.
 - **Junio a septiembre:** Ruta 3 o Río y Lençóis, con las lagunas llenas; Ruta 2.
-- **Septiembre a noviembre:** Ruta 1; Ruta 2, con julio a octubre como la mejor época para ver jaguares en el Pantanal Norte.
+- **Septiembre a noviembre:** Ruta 1; Ruta 2, con julio a octubre como la [mejor época](/blog/best-time-to-visit-brazil) para ver jaguares en el Pantanal Norte.
 
 ## Lo que dejaríamos afuera
 

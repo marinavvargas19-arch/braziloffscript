@@ -4,7 +4,7 @@
 
 ::photo trancoso
 
-Trancoso es un pueblo pequeño en el sur de Bahía, a una hora y media por carretera del aeropuerto de Porto Seguro, que tiene vuelos sin escalas desde Río de Janeiro y São Paulo. Merece de cuatro a seis noches por el Quadrado, la plaza de césped que es el corazón del pueblo, y por playas a las que se llega a pie. Los mejores meses van de septiembre a marzo, fuera de las semanas caras entre Año Nuevo y Carnaval.
+Trancoso es un pueblo pequeño en el sur de Bahía, a una hora y media por carretera del aeropuerto de Porto Seguro, que tiene vuelos sin escalas desde Río de Janeiro y São Paulo. Merece de cuatro a seis noches por el Quadrado, la plaza de césped que es el corazón del pueblo, y por playas a las que se llega a pie. Los mejores meses van de septiembre a marzo, fuera de las semanas caras entre Año Nuevo y [Carnaval](/blog/brazil-carnival-2027-dates-tickets).
 
 Durante siglos Trancoso fue un pueblo de pescadores aislado, sin carretera. Los hippies llegaron en los años 70, y hoy mezcla el ambiente de pueblo con algunos de los hoteles boutique más encantadores del país. Así se planifica.
 

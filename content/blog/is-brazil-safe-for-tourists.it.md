@@ -62,7 +62,7 @@ Se succede qualcosa in città, a Rio c'è un commissariato dedicato ai turisti, 
 
 ::photo noronha
 
-I posti che compaiono in quasi tutte le liste dei sogni sono anche i più tranquilli. A Bonito, Fernando de Noronha, nei Lençóis Maranhenses, nel Jalapão e nel Pantanal, le attenzioni riguardano soprattutto la natura: sole forte, caldo, correnti e strade isolate. Noronha è una piccola isola ad accesso controllato dove tutti sembrano conoscersi.
+I posti che compaiono in quasi tutte le liste dei sogni sono anche i più tranquilli. A Bonito, Fernando de Noronha, nei [Lençóis Maranhenses](/blog/lencois-maranhenses-tour), nel Jalapão e nel Pantanal, le attenzioni riguardano soprattutto la natura: sole forte, caldo, correnti e strade isolate. Noronha è una piccola isola ad accesso controllato dove tutti sembrano conoscersi.
 
 I parchi nazionali delle cascate dell'Iguaçu e del Pantanal sono espressamente esclusi dalla fascia di confine sconsigliata dagli Stati Uniti. Lì i rischi maggiori sono la disidratazione e i sentieri scivolosi.
 

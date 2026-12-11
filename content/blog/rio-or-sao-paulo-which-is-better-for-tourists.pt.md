@@ -61,7 +61,7 @@ O jeito mais fácil é de avião. O voo entre o Santos Dumont, no Rio, e Congonh
 
 Com um pouco mais de tempo, há uma opção melhor: descer pela costa e parar duas noites em **Paraty**, a cidade colonial que fica entre as duas. O dia de deslocamento vira um dos pontos altos da viagem.
 
-Na Brazil Off Script, costumamos recomendar começar por São Paulo quando o voo chega por Guarulhos, o aeroporto mais movimentado da América Latina, e terminar no Rio, para a viagem acabar na praia e não no trânsito. Muitos dos nossos clientes depois acrescentam uma região de natureza, como as Cataratas do Iguaçu ou os Lençóis Maranhenses, como mostramos no nosso roteiro de duas semanas pelo Brasil.
+Na Brazil Off Script, costumamos recomendar começar por São Paulo quando o voo chega por Guarulhos, o aeroporto mais movimentado da América Latina, e terminar no Rio, para a viagem acabar na praia e não no trânsito. Muitos dos nossos clientes depois acrescentam uma região de natureza, como as Cataratas do Iguaçu ou os [Lençóis Maranhenses](/blog/lencois-maranhenses-tour), como mostramos no nosso roteiro de [duas semanas](/blog/brazil-itinerary-2-weeks) pelo Brasil.
 
 ## Perguntas frequentes
 

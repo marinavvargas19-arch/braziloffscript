@@ -54,7 +54,7 @@ Se algo acontecer na cidade, procure a DEAT (Delegacia Especial de Apoio ao Turi
 
 ::photo noronha
 
-Nos destinos de natureza: Bonito, Fernando de Noronha, Lençóis Maranhenses, Jalapão e Pantanal. Lá, as preocupações são sol, calor, correntezas e estradas isoladas. Os parques do Iguaçu e do Pantanal ficam expressamente fora da faixa de fronteira desaconselhada pelos EUA.
+Nos destinos de natureza: Bonito, Fernando de Noronha, [Lençóis Maranhenses](/blog/lencois-maranhenses-tour), Jalapão e Pantanal. Lá, as preocupações são sol, calor, correntezas e estradas isoladas. Os parques do Iguaçu e do Pantanal ficam expressamente fora da faixa de fronteira desaconselhada pelos EUA.
 
 ## Mulher viajando sozinha no Brasil
 

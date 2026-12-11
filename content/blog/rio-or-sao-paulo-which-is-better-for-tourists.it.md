@@ -61,7 +61,7 @@ Il modo più semplice è volare. I voli tra l'aeroporto Santos Dumont di Rio e C
 
 Se avete un po' più di tempo, c'è un'opzione migliore: percorrere la costa e fermarsi due notti a **Paraty**, la cittadina coloniale che si trova tra le due città. Il giorno di trasferimento diventa uno dei momenti più belli del viaggio.
 
-Da Brazil Off Script di solito consigliamo di iniziare da San Paolo quando il volo atterra a Guarulhos, l'aeroporto più trafficato dell'America Latina, e di finire a Rio, così il viaggio si chiude in spiaggia e non nel traffico. Molti dei nostri clienti aggiungono poi una regione naturale, come le cascate dell'Iguaçu o i Lençóis Maranhenses, come mostriamo nel nostro itinerario di due settimane in Brasile.
+Da Brazil Off Script di solito consigliamo di iniziare da San Paolo quando il volo atterra a Guarulhos, l'aeroporto più trafficato dell'America Latina, e di finire a Rio, così il viaggio si chiude in spiaggia e non nel traffico. Molti dei nostri clienti aggiungono poi una regione naturale, come le cascate dell'Iguaçu o i [Lençóis Maranhenses](/blog/lencois-maranhenses-tour), come mostriamo nel nostro itinerario di [due settimane](/blog/brazil-itinerary-2-weeks) in Brasile.
 
 ## Domande frequenti
 

@@ -4,7 +4,7 @@
 
 ::photo paraty
 
-**In breve:** per un primo viaggio, prevedi **da 10 a 14 giorni** e **2 o 3 basi**: due destinazioni in 7-10 giorni, tre in due settimane. Il Brasile misura **8,5 milioni di km²**, circa 28 volte l'Italia, quindi spostarsi da una regione all'altra significa di solito un **volo interno di 2-4 ore**, e un volo più un transfer su strada può richiedere **sei-otto ore** porta a porta. Scegli la stagione in base alla meta: **da dicembre a marzo** per il mare, **da luglio a settembre** per il Pantanal e i Lençóis Maranhenses. Prenota **3-6 mesi prima**, e almeno **6 mesi** prima per il Carnevale o Capodanno. Controlla anche il passaporto: i cittadini italiani e dell'Unione europea non hanno bisogno del visto per soggiorni turistici fino a **90 giorni**; dal **10 aprile 2025**, americani, canadesi e australiani devono richiedere un **e-visa da 80,90 US$**.
+**In breve:** per un primo viaggio, prevedi **da 10 a 14 giorni** e **2 o 3 basi**: due destinazioni in 7-10 giorni, tre in [due settimane](/blog/brazil-itinerary-2-weeks). Il Brasile misura **8,5 milioni di km²**, circa 28 volte l'Italia, quindi spostarsi da una regione all'altra significa di solito un **volo interno di 2-4 ore**, e un volo più un transfer su strada può richiedere **sei-otto ore** porta a porta. Scegli la stagione in base alla meta: **da dicembre a marzo** per il mare, **da luglio a settembre** per il Pantanal e i [Lençóis Maranhenses](/blog/lencois-maranhenses-tour). Prenota **3-6 mesi prima**, e almeno **6 mesi** prima per il Carnevale o Capodanno. Controlla anche il passaporto: i cittadini italiani e dell'Unione europea non hanno bisogno del visto per soggiorni turistici fino a **90 giorni**; dal **10 aprile 2025**, americani, canadesi e australiani devono richiedere un **e-visa da 80,90 US$**.
 
 Qui sotto ripercorriamo ogni passaggio, così come lo pianifichiamo con i nostri viaggiatori.
 
@@ -27,7 +27,7 @@ Il Brasile è un paese di contrasti straordinari, dove ogni regione ha i propri 
 - **Cultura, spiagge e paesaggi iconici:** Rio de Janeiro e Salvador.
 - **Fauna selvatica e natura immersiva:** il Pantanal e la foresta amazzonica.
 - **Paesaggi che sembrano irreali:** Lençóis Maranhenses, Jalapão e le Cascate dell'Iguazú.
-- **Fughe romantiche:** Trancoso e Fernando de Noronha.
+- **Fughe romantiche:** [Trancoso](/blog/trancoso-brazil-travel-guide) e Fernando de Noronha.
 - **Acque cristalline e avventure all'aria aperta:** Bonito e la costa di Alagoas.
 - **Mattine senza fretta e vita rilassata sulla costa:** Paraty, Ilha Grande e Caraíva.
 
@@ -45,7 +45,7 @@ Uno degli errori più comuni dei viaggiatori stranieri è pensare che in Brasile
 
 Mentre una regione attraversa la stagione delle piogge, un'altra può vivere le sue giornate di sole più belle.
 
-Il periodo migliore per visitare il Brasile dipende dall'esperienza che sogni.
+Il [periodo migliore](/blog/best-time-to-visit-brazil) per visitare il Brasile dipende dall'esperienza che sogni.
 
 ### Da dicembre a marzo — Estate, spiagge e cultura vivace
 

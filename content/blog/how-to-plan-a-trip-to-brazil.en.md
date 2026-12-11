@@ -4,7 +4,7 @@
 
 ::photo paraty
 
-**Short answer:** for a first trip, plan **10 to 14 days** and **2 or 3 bases**: two destinations in 7 to 10 days, three in two weeks. Brazil covers **8.5 million km² (3.3 million sq mi)**, a little more than the continental US, so moving between regions usually means a **2 to 4 hour domestic flight**, and a flight plus a road transfer often takes **six to eight hours** door to door. Choose the season by destination: **December to March** for beaches, **July to September** for the Pantanal and Lençóis Maranhenses. Book **3 to 6 months ahead**, and at least **6 months** for Carnival or New Year's Eve. Check your passport too: since **April 10, 2025**, Americans, Canadians and Australians need a **US$80.90 e-visa**, while UK and EU citizens can visit for up to **90 days** without one.
+**Short answer:** for a first trip, plan **10 to 14 days** and **2 or 3 bases**: two destinations in 7 to 10 days, three in [two weeks](/blog/brazil-itinerary-2-weeks). Brazil covers **8.5 million km² (3.3 million sq mi)**, a little more than the continental US, so moving between regions usually means a **2 to 4 hour domestic flight**, and a flight plus a road transfer often takes **six to eight hours** door to door. Choose the season by destination: **December to March** for beaches, **July to September** for the Pantanal and [Lençóis Maranhenses](/blog/lencois-maranhenses-tour). Book **3 to 6 months ahead**, and at least **6 months** for Carnival or New Year's Eve. Check your passport too: since **April 10, 2025**, Americans, Canadians and Australians need a **US$80.90 e-visa**, while UK and EU citizens can visit for up to **90 days** without one.
 
 Below, we go through each step the way we plan it with our travelers.
 
@@ -27,7 +27,7 @@ Brazil is a country of extraordinary contrasts, where each region has its own la
 - **Culture, beaches and iconic landscapes:** Rio de Janeiro and Salvador.
 - **Wildlife and immersive nature:** The Pantanal and the Amazon rainforest.
 - **Landscapes that feel almost unreal:** Lençóis Maranhenses, Jalapão and Iguaçu Falls.
-- **Romantic escapes:** Trancoso and Fernando de Noronha.
+- **Romantic escapes:** [Trancoso](/blog/trancoso-brazil-travel-guide) and Fernando de Noronha.
 - **Crystal-clear waters and outdoor adventures:** Bonito and the coast of Alagoas.
 - **Slow mornings and laid-back coastal living:** Paraty, Ilha Grande and Caraíva.
 
@@ -45,7 +45,7 @@ One of the most common mistakes international travelers make is assuming that Br
 
 While one region is experiencing its rainy season, another might be enjoying its most beautiful sunny days.
 
-The best time to visit Brazil depends on the experience you're dreaming of.
+The [best time to visit](/blog/best-time-to-visit-brazil) Brazil depends on the experience you're dreaming of.
 
 ### December to March — Summer, beaches and vibrant culture
 

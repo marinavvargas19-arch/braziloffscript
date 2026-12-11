@@ -27,7 +27,7 @@ Brazil works on reciprocity: it asks of visitors what their countries ask of Bra
 - **Be ready to show proof of funds**, such as a recent bank statement, if requested.
 - **Pay by card and wait.** The official processing time is up to 10 business days; many travelers get approval in a few days.
 
-Our advice: apply **at least three weeks** before departure, and longer if you're traveling around Carnival or New Year's, when demand spikes. Print the approval and keep a PDF on your phone.
+Our advice: apply **at least three weeks** before departure, and longer if you're traveling around [Carnival](/blog/brazil-carnival-2027-dates-tickets) or New Year's, when demand spikes. Print the approval and keep a PDF on your phone.
 
 ## Do Europeans and Brits need a visa for Brazil?
 

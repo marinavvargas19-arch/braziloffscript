@@ -4,7 +4,7 @@
 
 ::photo lagoon
 
-Para quien viaja a Brasil por primera vez, la mejor época suele ser **de junio a octubre**: el Pantanal está seco y los jaguares se dejan ver con facilidad, las lagunas de Lençóis Maranhenses están llenas, los caminos de arena del Jalapão están abiertos y Río tiene sol con máximas de 25 a 28 °C. De diciembre a marzo es temporada de playa y de Carnaval (en 2027, **del 6 al 9 de febrero**), pero también el período más caluroso, lluvioso y caro en buena parte del país.
+Para quien viaja a Brasil por primera vez, la mejor época suele ser **de junio a octubre**: el Pantanal está seco y los jaguares se dejan ver con facilidad, las lagunas de [Lençóis Maranhenses](/blog/lencois-maranhenses-tour) están llenas, los caminos de arena del Jalapão están abiertos y Río tiene sol con máximas de 25 a 28 °C. De diciembre a marzo es temporada de playa y de [Carnaval](/blog/brazil-carnival-2027-dates-tickets) (en 2027, **del 6 al 9 de febrero**), pero también el período más caluroso, lluvioso y caro en buena parte del país.
 
 Esa es la respuesta corta. La larga es que Brasil ocupa casi la mitad de Sudamérica, y "verano" significa cosas muy distintas en la Amazonia, en la costa y en los humedales. Este es el calendario que usamos de verdad al diseñar viajes, destino por destino.
 
@@ -47,7 +47,7 @@ Lo importante es que las temporadas de lluvia no coinciden. En Río, el Pantanal
 
 ## Brasil estación por estación
 
-**Diciembre a marzo: verano, playa y Carnaval.** Es temporada alta para familias brasileñas y para extranjeros, incluidos muchos argentinos y chilenos en enero. En Río se superan a menudo los 35 °C, con chaparrones por la tarde. Los precios tocan techo entre Navidad y Carnaval, y el Año Nuevo (Réveillon) en Río y Bahía se agota con meses de antelación. Es ideal para Noronha, Trancoso e Iguazú, y flojo para el Pantanal y Lençóis.
+**Diciembre a marzo: verano, playa y Carnaval.** Es temporada alta para familias brasileñas y para extranjeros, incluidos muchos argentinos y chilenos en enero. En Río se superan a menudo los 35 °C, con chaparrones por la tarde. Los precios tocan techo entre Navidad y Carnaval, y el Año Nuevo (Réveillon) en Río y Bahía se agota con meses de antelación. Es ideal para Noronha, [Trancoso](/blog/trancoso-brazil-travel-guide) e Iguazú, y flojo para el Pantanal y Lençóis.
 
 **Abril a junio: el secreto mejor guardado.** Después de Semana Santa (Pascua el 28 de marzo de 2027), bajan las multitudes y el precio de los vuelos. Río está agradable, empiezan las aguas altas en la Amazonia y, a fines de junio, las lagunas de Lençóis ya se están llenando. La costa de Bahía y Noronha tienen más lluvia en estos meses.
 
@@ -71,7 +71,7 @@ Lo importante es que las temporadas de lluvia no coinciden. En Río, el Pantanal
 
 ## Cómo planificamos según las estaciones
 
-En Brazil Off Script solemos armar el viaje a partir del destino con la ventana más corta y después encajar el resto. En agosto, eso puede ser Río, el Pantanal y Lençóis en dos semanas. En noviembre, Río, Noronha e Iguazú funcionan muy bien. Si tus fechas ya están cerradas, lo hacemos al revés y te decimos con franqueza qué lugares valen la pena en tu mes.
+En Brazil Off Script solemos armar el viaje a partir del destino con la ventana más corta y después encajar el resto. En agosto, eso puede ser Río, el Pantanal y Lençóis en [dos semanas](/blog/brazil-itinerary-2-weeks). En noviembre, Río, Noronha e Iguazú funcionan muy bien. Si tus fechas ya están cerradas, lo hacemos al revés y te decimos con franqueza qué lugares valen la pena en tu mes.
 
 ## Preguntas frecuentes
 

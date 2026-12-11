@@ -4,7 +4,7 @@
 
 ::photo trancoso
 
-Trancoso est un petit village de la côte sud de Bahia, à environ une heure et demie de route de l'aéroport de Porto Seguro, desservi par des vols directs depuis Rio de Janeiro et São Paulo. Il mérite quatre à six nuits pour sa place de village herbeuse, le Quadrado, et ses plages accessibles à pied. Les meilleurs mois vont de septembre à mars, en dehors des semaines chères entre le Nouvel An et le Carnaval.
+Trancoso est un petit village de la côte sud de Bahia, à environ une heure et demie de route de l'aéroport de Porto Seguro, desservi par des vols directs depuis Rio de Janeiro et São Paulo. Il mérite quatre à six nuits pour sa place de village herbeuse, le Quadrado, et ses plages accessibles à pied. Les meilleurs mois vont de septembre à mars, en dehors des semaines chères entre le Nouvel An et le [Carnaval](/blog/brazil-carnival-2027-dates-tickets).
 
 Pendant des siècles, Trancoso a été un village de pêcheurs isolé, sans route. Les hippies l'ont découvert dans les années 1970, et aujourd'hui il associe une ambiance de village à certains des hôtels de charme les plus séduisants du Brésil. Voici comment l'organiser.
 

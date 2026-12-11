@@ -58,7 +58,7 @@ Le folle da un milione di persone non fanno per te? La settimana di carnevale è
 - **Lascia a casa gli oggetti di valore.** Porta un telefono economico, o tieni il tuo in una tasca davanti o in un marsupio, con una carta e pochi contanti.
 - **Bevi acqua** tra un drink e l’altro: febbraio è piena estate.
 - **Usa la metropolitana** a Rio, e aspettati strade chiuse e traffico lento ovunque.
-- **Controlla i documenti d’ingresso.** I cittadini dell’Unione europea non hanno bisogno del visto per turismo. Se viaggi con americani, canadesi o australiani, loro hanno bisogno di un e-visa: va richiesto settimane prima, e le domande aumentano molto intorno al carnevale.
+- **Controlla i documenti d’ingresso.** I cittadini dell’Unione europea non hanno bisogno del visto per turismo. Se viaggi con americani, canadesi o australiani, loro hanno bisogno di un [e-visa](/blog/do-i-need-a-visa-for-brazil): va richiesto settimane prima, e le domande aumentano molto intorno al carnevale.
 
 ---
 

@@ -58,7 +58,7 @@ Les foules d’un million de personnes, très peu pour vous ? La semaine du carn
 - **Laissez les objets de valeur à la maison.** Prenez un téléphone bon marché, ou gardez le vôtre dans une poche avant ou une pochette, avec une carte et un peu de liquide.
 - **Buvez de l’eau** entre deux verres : février, c’est le plein été.
 - **Prenez le métro** à Rio, et attendez-vous à des rues fermées et à une circulation lente partout.
-- **Vérifiez vos papiers d’entrée.** Les citoyens de l’Union européenne n’ont pas besoin de visa pour un séjour touristique. Si vous voyagez avec des Américains, des Canadiens ou des Australiens, ils ont besoin d’un e-visa : la demande se fait plusieurs semaines avant, et elle explose autour du carnaval.
+- **Vérifiez vos papiers d’entrée.** Les citoyens de l’Union européenne n’ont pas besoin de visa pour un séjour touristique. Si vous voyagez avec des Américains, des Canadiens ou des Australiens, ils ont besoin d’un [e-visa](/blog/do-i-need-a-visa-for-brazil) : la demande se fait plusieurs semaines avant, et elle explose autour du carnaval.
 
 ---
 

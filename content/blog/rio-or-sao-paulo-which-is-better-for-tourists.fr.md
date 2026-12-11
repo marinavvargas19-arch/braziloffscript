@@ -61,7 +61,7 @@ Le plus simple est de prendre l'avion. Les vols entre l'aéroport Santos Dumont,
 
 Si vous avez un peu plus de temps, il existe une meilleure option : longer la côte et faire étape deux nuits à **Paraty**, la ville coloniale située entre les deux. Le jour de transfert devient l'un des temps forts du voyage.
 
-Chez Brazil Off Script, nous recommandons généralement de commencer par São Paulo quand votre vol arrive à Guarulhos, l'aéroport le plus fréquenté d'Amérique latine, puis de terminer à Rio, pour finir le voyage à la plage plutôt que dans les embouteillages. Beaucoup de nos clients ajoutent ensuite une région de nature, comme les chutes d'Iguaçu ou les Lençóis Maranhenses, comme dans notre itinéraire de deux semaines au Brésil.
+Chez Brazil Off Script, nous recommandons généralement de commencer par São Paulo quand votre vol arrive à Guarulhos, l'aéroport le plus fréquenté d'Amérique latine, puis de terminer à Rio, pour finir le voyage à la plage plutôt que dans les embouteillages. Beaucoup de nos clients ajoutent ensuite une région de nature, comme les chutes d'Iguaçu ou les [Lençóis Maranhenses](/blog/lencois-maranhenses-tour), comme dans notre itinéraire de [deux semaines](/blog/brazil-itinerary-2-weeks) au Brésil.
 
 ## FAQ
 

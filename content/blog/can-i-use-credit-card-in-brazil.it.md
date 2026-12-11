@@ -6,7 +6,7 @@
 
 Sì. **Le carte Visa e Mastercard, di credito e di debito, sono accettate quasi ovunque nelle città brasiliane**: ristoranti, supermercati, taxi e molti chioschi in spiaggia. Il pagamento contactless è comune. American Express è accettata molto meno, quindi non partire solo con quella. La vera sorpresa per chi viaggia, però, non è la carta: è il **Pix**, il sistema di pagamento istantaneo che i brasiliani usano per quasi tutto e che i turisti, di base, non possono usare.
 
-Ecco come funzionano davvero i soldi in Brasile, e come evitare le piccole commissioni che in due settimane di viaggio si sommano.
+Ecco come funzionano davvero i soldi in Brasile, e come evitare le piccole commissioni che in [due settimane](/blog/brazil-itinerary-2-weeks) di viaggio si sommano.
 
 ## In Brasile si paga spesso con la carta?
 

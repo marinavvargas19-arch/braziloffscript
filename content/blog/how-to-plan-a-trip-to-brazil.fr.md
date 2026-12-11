@@ -4,7 +4,7 @@
 
 ::photo paraty
 
-**En bref :** pour un premier voyage, prévoyez **10 à 14 jours** et **2 ou 3 étapes** : deux destinations en 7 à 10 jours, trois en deux semaines. Le Brésil couvre **8,5 millions de km²**, soit plus de 15 fois la France, et passer d'une région à l'autre implique souvent un **vol intérieur de 2 à 4 heures** ; un vol suivi d'un transfert par la route peut prendre **six à huit heures** de porte à porte. Choisissez la saison selon la destination : de **décembre à mars** pour les plages, de **juillet à septembre** pour le Pantanal et les Lençóis Maranhenses. Réservez **3 à 6 mois à l'avance**, et au moins **6 mois** pour le Carnaval ou le Nouvel An. Vérifiez aussi votre passeport : les citoyens de l'Union européenne, de la Suisse et du Royaume-Uni n'ont pas besoin de visa pour un séjour touristique de **90 jours** maximum ; depuis le **10 avril 2025**, les Américains, Canadiens et Australiens doivent obtenir un **e-visa à 80,90 US$**.
+**En bref :** pour un premier voyage, prévoyez **10 à 14 jours** et **2 ou 3 étapes** : deux destinations en 7 à 10 jours, trois en [deux semaines](/blog/brazil-itinerary-2-weeks). Le Brésil couvre **8,5 millions de km²**, soit plus de 15 fois la France, et passer d'une région à l'autre implique souvent un **vol intérieur de 2 à 4 heures** ; un vol suivi d'un transfert par la route peut prendre **six à huit heures** de porte à porte. Choisissez la saison selon la destination : de **décembre à mars** pour les plages, de **juillet à septembre** pour le Pantanal et les [Lençóis Maranhenses](/blog/lencois-maranhenses-tour). Réservez **3 à 6 mois à l'avance**, et au moins **6 mois** pour le Carnaval ou le Nouvel An. Vérifiez aussi votre passeport : les citoyens de l'Union européenne, de la Suisse et du Royaume-Uni n'ont pas besoin de visa pour un séjour touristique de **90 jours** maximum ; depuis le **10 avril 2025**, les Américains, Canadiens et Australiens doivent obtenir un **e-visa à 80,90 US$**.
 
 Voici, étape par étape, comment nous organisons ce voyage avec nos voyageurs.
 
@@ -27,7 +27,7 @@ Le Brésil est un pays aux contrastes extraordinaires, où chaque région a ses 
 - **Culture, plages et paysages emblématiques :** Rio de Janeiro et Salvador.
 - **Faune sauvage et nature en immersion :** le Pantanal et la forêt amazonienne.
 - **Des paysages presque irréels :** les Lençóis Maranhenses, le Jalapão et les chutes d'Iguaçu.
-- **Escapades romantiques :** Trancoso et Fernando de Noronha.
+- **Escapades romantiques :** [Trancoso](/blog/trancoso-brazil-travel-guide) et Fernando de Noronha.
 - **Eaux cristallines et aventures en plein air :** Bonito et la côte de l'Alagoas.
 - **Matinées sans hâte et vie paisible au bord de la mer :** Paraty, Ilha Grande et Caraíva.
 
@@ -45,7 +45,7 @@ L'une des erreurs les plus fréquentes des voyageurs étrangers est de croire qu
 
 Pendant qu'une région traverse sa saison des pluies, une autre peut profiter de ses plus belles journées ensoleillées.
 
-La meilleure période pour visiter le Brésil dépend de l'expérience dont vous rêvez.
+La [meilleure période](/blog/best-time-to-visit-brazil) pour visiter le Brésil dépend de l'expérience dont vous rêvez.
 
 ### De décembre à mars — Été, plages et culture vibrante
 
