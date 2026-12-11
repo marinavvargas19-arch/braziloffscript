@@ -116,9 +116,9 @@ export default function BookingPanel({ tour, locale = "en" }) {
           className="border-[3px] border-cream-50/25 relative"
         />
         <div className="relative">
-          <div className="text-[13px] opacity-90">{es ? "Planifica con tu experta local" : "Plan with your local expert"}</div>
+          <div className="text-[13px] opacity-90">{es ? "Planifica con tu experta en Brasil" : "Plan with your Brazil expert"}</div>
           <div className="font-serif text-[26px] leading-none mt-1">Marina Vargas</div>
-          <div className="text-[12px] opacity-80 mt-1">{es ? "Experta local y diseñadora de viajes" : "Local Expert & Trip Designer"}</div>
+          <div className="text-[12px] opacity-80 mt-1">{es ? "Experta en Brasil y diseñadora de viajes" : "Brazil Expert & Trip Designer"}</div>
         </div>
       </div>
 
