@@ -136,7 +136,12 @@ function Block({ block, locale }) {
   if (block.startsWith('::cta ')) return <Link className={styles.cta} href={localePath('/quiz', locale)}>{block.slice(6)} <span className="ml-5" aria-hidden="true">→</span></Link>;
   if (block.startsWith('### ')) return <h3><Inline text={block.slice(4)} locale={locale} /></h3>;
   if (block.startsWith('- ')) return <ul>{block.split('\n').map((line, i) => <li key={i}><Inline text={line.slice(2)} locale={locale} /></li>)}</ul>;
-  if (block.startsWith('> ')) return <blockquote className={styles.quote}>{block.slice(2)}</blockquote>;
+  if (block.startsWith('> ')) {
+    const text = block.replace(/^> ?/gm, '');
+    const labelled = text.match(/^\*\*(.+?)\s*:\s*\*\*\s*([\s\S]*)$/);
+    if (labelled) return <aside className={styles.callout}><p className={styles.calloutLabel}>{labelled[1]}</p><p className={styles.calloutText}><Inline text={labelled[2].charAt(0).toUpperCase() + labelled[2].slice(1)} locale={locale} /></p></aside>;
+    return <blockquote className={styles.quote}><Inline text={text} locale={locale} /></blockquote>;
+  }
   if (block === '---') return null;
   if (/^\*\*(?:Off Script Tip|Consejo Off Script|Dica Off Script|Conseil Off Script|Consiglio Off Script)\s*:/.test(block)) return <aside className={styles.tip}><Inline text={block} locale={locale} /></aside>;
   return <p><Inline text={block} locale={locale} /></p>;
