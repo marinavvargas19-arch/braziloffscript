@@ -268,7 +268,7 @@ export default function BookingPanel({ tour, locale = "en" }) {
 
             <div className="mt-6 pt-6 border-t border-line">
               <div className="font-serif text-[21px] text-ink">{es ? "Tus datos de contacto" : "Your contact details"}</div>
-              <p className="mt-1 text-[13px] leading-relaxed text-ink-soft">{es ? "Una experta local te responderá en un máximo de 48 horas." : "A local expert will reply within 48 hours."}</p>
+              <p className="mt-1 text-[13px] leading-relaxed text-ink-soft">{es ? "Una experta en Brasil te responderá en un máximo de 48 horas." : "A Brazil expert will reply within 48 hours."}</p>
             </div>
 
             <label className="block text-[11px] tracking-[.14em] uppercase text-muted font-bold mt-4 mb-2">
@@ -366,11 +366,11 @@ export default function BookingPanel({ tour, locale = "en" }) {
             </a>
 
             <p className="mt-4 text-[12px] text-muted text-center leading-relaxed">
-              {es ? "Viajes a medida · Respuesta en 48 horas · Diseñados por expertas locales" : "Tailor-made journeys · Reply within 48 hours · Designed by local experts"}
+              {es ? "Viajes a medida · Respuesta en 48 horas · Diseñados por expertas en Brasil" : "Tailor-made journeys · Reply within 48 hours · Designed by Brazil experts"}
             </p>
 
             <div className="mt-5 pt-5 border-t border-line flex justify-between gap-3 text-[12px] text-muted">
-              {(es ? ["100 % a medida", "Expertas locales", "Protección financiera"] : ["100% tailor-made", "Local experts", "Financially protected"]).map((x) => (
+              {(es ? ["100 % a medida", "Expertas en Brasil", "Protección financiera"] : ["100% tailor-made", "Brazil experts", "Financially protected"]).map((x) => (
                 <span key={x} className="flex items-center gap-1.5">
                   <Check size={14} className="text-leaf" />
                   {x}

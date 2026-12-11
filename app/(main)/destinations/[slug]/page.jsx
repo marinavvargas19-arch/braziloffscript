@@ -57,7 +57,7 @@ export default async function DestinationPage({ params }) {
           <p className="mt-4 max-w-2xl text-[17.5px] text-cream-50/90">{d.blurb}</p>
           <div className="mt-7 flex flex-wrap gap-3">
             <Button href="/quiz" size="lg">Plan your trip to {placeName(d.slug, "en")} <ArrowRight size={16}/></Button>
-            <Button variant="ghostLight" size="lg" href="/contact">Talk to a local expert</Button>
+            <Button variant="ghostLight" size="lg" href="/contact">Talk to a Brazil expert</Button>
           </div>
         </Container>
       </section>

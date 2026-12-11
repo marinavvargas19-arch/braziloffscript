@@ -6,13 +6,13 @@ import { localePath } from "@/lib/i18n";
 
 const COPY = {
   en: {
-    intro: "Tailor-made journeys planned by local experts in Brazil. Slow travel, real stays, real people — the country, off the obvious path.",
+    intro: "Tailor-made journeys planned by Brazil experts. Slow travel, real stays, real people — the country, off the obvious path.",
     explore: "Explore", journeys: "Our Journeys", tours: "All Tours", find: "Find my journey",
     company: "Company", about: "About us", how: "How it works", faq: "FAQ", contact: "Contact",
     touch: "Get in touch", conversation: "Start a conversation", copyright: "Tailor-made journeys.", care: "Made with care in Espírito Santo, Brazil.",
   },
   es: {
-    intro: "Viajes a medida diseñados por expertos locales en Brasil. Viajes sin prisas, alojamientos auténticos y personas reales: el país más allá de las rutas habituales.",
+    intro: "Viajes a medida diseñados por expertos en Brasil. Viajes sin prisas, alojamientos auténticos y personas reales: el país más allá de las rutas habituales.",
     explore: "Explora", journeys: "Nuestros viajes", tours: "Todos los circuitos", find: "Encuentra tu viaje",
     company: "Empresa", about: "Quiénes somos", how: "Cómo funciona", faq: "Preguntas frecuentes", contact: "Contacto",
     touch: "Ponte en contacto", conversation: "Empezar una conversación", copyright: "Viajes a medida.", care: "Creado con cariño en Espírito Santo, Brasil.",

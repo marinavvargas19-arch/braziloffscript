@@ -65,11 +65,11 @@ const TOUR_TITLE = {
   it: (p, d) => `Itinerario privato: ${p} (${d} giorni)`,
 };
 const TOUR_DESC = {
-  en: d => `Private ${d}-day itinerary, fully tailor-made by a local expert.`,
-  es: d => `Itinerario privado de ${d} días, totalmente a medida y diseñado por una experta local.`,
-  pt: d => `Roteiro privativo de ${d} dias, totalmente sob medida, criado por uma especialista local.`,
-  fr: d => `Itinéraire privé de ${d} jours, entièrement sur mesure, conçu par une experte locale.`,
-  it: d => `Itinerario privato di ${d} giorni, completamente su misura, creato da un'esperta locale.`,
+  en: d => `Private ${d}-day itinerary, fully tailor-made by a Brazil expert.`,
+  es: d => `Itinerario privado de ${d} días, totalmente a medida y diseñado por una experta en Brasil.`,
+  pt: d => `Roteiro privativo de ${d} dias, totalmente sob medida, criado por uma especialista em Brasil.`,
+  fr: d => `Itinéraire privé de ${d} jours, entièrement sur mesure, conçu par une experte du Brésil.`,
+  it: d => `Itinerario privato di ${d} giorni, completamente su misura, creato da un'esperta del Brasile.`,
 };
 
 export const CATEGORY_TITLE = {
@@ -121,14 +121,14 @@ export const PAGE_SEO = {
   },
 
   contact: {
-    en: ["Contact a Local Brazil Travel Expert", "Get in touch with Brazil Off Script by WhatsApp or email and start planning a private, tailor-made trip to Brazil with a local expert."],
-    es: ["Contacto con una experta local en Brasil", "Escríbenos por WhatsApp o correo y empieza a planificar un viaje privado y a medida por Brasil con una experta local."],
+    en: ["Contact a Brazil Travel Expert", "Get in touch with Brazil Off Script by WhatsApp or email and start planning a private, tailor-made trip to Brazil with a Brazil expert."],
+    es: ["Contacto con una experta en Brasil", "Escríbenos por WhatsApp o correo y empieza a planificar un viaje privado y a medida por Brasil con una experta en Brasil."],
     pt: ["Contato: planeje sua viagem pelo Brasil", "Fale com a Brazil Off Script por WhatsApp ou e-mail e comece a planejar uma viagem privativa e sob medida pelo Brasil."],
-    fr: ["Contacter une experte locale du Brésil", "Contactez Brazil Off Script par WhatsApp ou e-mail et commencez à préparer un voyage privé et sur mesure au Brésil."],
-    it: ["Contatta un'esperta locale del Brasile", "Contatta Brazil Off Script via WhatsApp o e-mail e inizia a organizzare un viaggio privato e su misura in Brasile."],
+    fr: ["Contacter une experte du Brésil", "Contactez Brazil Off Script par WhatsApp ou e-mail et commencez à préparer un voyage privé et sur mesure au Brésil."],
+    it: ["Contatta un'esperta del Brasile", "Contatta Brazil Off Script via WhatsApp o e-mail e inizia a organizzare un viaggio privato e su misura in Brasile."],
   },
   start: {
-    en: ["Start Planning Your Brazil Trip", "Tell us how you like to travel and receive a first tailor-made Brazil itinerary proposal from a local expert within 48 hours, with no commitment."],
+    en: ["Start Planning Your Brazil Trip", "Tell us how you like to travel and receive a first tailor-made Brazil itinerary proposal from a Brazil expert within 48 hours, with no commitment."],
     es: ["Empieza a planificar tu viaje a Brasil", "Cuéntanos cómo te gusta viajar y recibe en 48 horas una primera propuesta de itinerario a medida por Brasil, sin compromiso."],
     pt: ["Comece a planejar sua viagem pelo Brasil", "Conte como você gosta de viajar e receba em até 48 horas uma primeira proposta de roteiro sob medida pelo Brasil, sem compromisso."],
     fr: ["Commencez à préparer votre voyage au Brésil", "Dites-nous comment vous aimez voyager et recevez sous 48 heures une première proposition d'itinéraire sur mesure, sans engagement."],
@@ -149,11 +149,11 @@ export const PAGE_SEO = {
     it: ["Quale Brasile ti sta chiamando? Quiz delle destinazioni", "Un quiz breve e visivo che rivela il Brasile più adatto a te — spiagge, natura, cultura o avventura — e da dove iniziare."],
   },
   talk: {
-    en: ["Talk to a Local Brazil Travel Expert", "Book a free call with a local Brazil travel expert — a real person, not a call center — to shape your private, tailor-made trip."],
-    es: ["Habla con una experta local en viajes a Brasil", "Reserva una llamada gratuita con una experta local — una persona real, no un call center — para diseñar tu viaje privado y a medida por Brasil."],
-    pt: ["Fale com uma especialista local em viagens pelo Brasil", "Agende uma conversa gratuita com uma especialista local — uma pessoa de verdade, não uma central de atendimento — para criar sua viagem sob medida."],
-    fr: ["Parlez à une experte locale du Brésil", "Réservez un appel gratuit avec une experte locale — une vraie personne, pas un centre d'appels — pour construire votre voyage sur mesure."],
-    it: ["Parla con un'esperta locale del Brasile", "Prenota una chiamata gratuita con un'esperta locale — una persona vera, non un call center — per costruire il tuo viaggio su misura."],
+    en: ["Talk to a Brazil Travel Expert", "Book a free call with a Brazil travel expert — a real person, not a call center — to shape your private, tailor-made trip."],
+    es: ["Habla con una experta en viajes a Brasil", "Reserva una llamada gratuita con una experta en Brasil — una persona real, no un call center — para diseñar tu viaje privado y a medida por Brasil."],
+    pt: ["Fale com uma especialista em viagens pelo Brasil", "Agende uma conversa gratuita com uma especialista em Brasil — uma pessoa de verdade, não uma central de atendimento — para criar sua viagem sob medida."],
+    fr: ["Parlez à une experte du Brésil", "Réservez un appel gratuit avec une experte du Brésil — une vraie personne, pas un centre d'appels — pour construire votre voyage sur mesure."],
+    it: ["Parla con un'esperta del Brasile", "Prenota una chiamata gratuita con un'esperta del Brasile — una persona vera, non un call center — per costruire il tuo viaggio su misura."],
   },
   journeys: {
     en: ["Brazil Journeys by Travel Style", "Explore Brazil Off Script journeys by travel style: iconic Brazil done differently, wild nature and wildlife, and barefoot-luxury beaches and lagoons."],

@@ -325,8 +325,8 @@ export default function QuizClient({ locale = "en" }) {
         eyebrow={s.type === "contact" ? (es ? "Planifica tu viaje" : "Plan your journey") : (es ? "Formulario rápido" : "60-second quiz")}
         title={s.type === "contact" ? (es ? "Cuéntanos cómo imaginas tu viaje." : "Tell us about your trip.") : (es ? "Descubre tu versión de Brasil." : "Discover your version of Brazil.")}
         body={s.type === "contact"
-          ? (es ? "Comparte tus datos y una experta local te responderá en 48 horas con una propuesta personalizada, sin compromiso." : "Share your details and a real local expert will reply within 48 hours with a personalized proposal - no obligation.")
-          : (es ? "Una experta local te responderá en 48 horas con una propuesta personalizada, sin compromiso." : "A real local expert will reply within 48 hours with a personalized proposal - no obligation.")
+          ? (es ? "Comparte tus datos y una experta en Brasil te responderá en 48 horas con una propuesta personalizada, sin compromiso." : "Share your details and a real Brazil expert will reply within 48 hours with a personalized proposal - no obligation.")
+          : (es ? "Una experta en Brasil te responderá en 48 horas con una propuesta personalizada, sin compromiso." : "A real Brazil expert will reply within 48 hours with a personalized proposal - no obligation.")
         }
       />
 

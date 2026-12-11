@@ -14,7 +14,7 @@ export const metadata = {
 
 const STEPS = [
   ["01", "Cuéntanos tu sueño", "Haz nuestro test de 60 segundos o escríbenos. Queremos conocer tu estilo, tu ritmo y el Brasil que imaginas.", Sparkles],
-  ["02", "Conoce a tu experta local", "Te pondremos en contacto con una especialista en Brasil que conoce de primera mano las regiones que quieres explorar. Una persona real, nunca un centro de llamadas.", Users],
+  ["02", "Conoce a tu experta en Brasil", "Te pondremos en contacto con una especialista en Brasil que conoce de primera mano las regiones que quieres explorar. Una persona real, nunca un centro de llamadas.", Users],
   ["03", "Diseñamos una propuesta", "En un máximo de 48 horas recibirás una propuesta personalizada con alojamientos, traslados, experiencias y costes, sin compromiso.", Compass],
   ["04", "La perfeccionamos contigo", "Hacemos todas las revisiones necesarias hasta que encaje contigo: cambiamos días, alojamientos y experiencias a tu ritmo.", Heart],
   ["05", "Confirma y relájate", "Confirma el viaje mediante un enlace de pago seguro. Reservamos cada detalle, te enviamos la documentación final y seguimos a tu lado.", Shield],

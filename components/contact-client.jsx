@@ -49,9 +49,9 @@ export default function ContactClient({ locale = "en", leadOrigin = "contact-pag
     <>
       <section className="bg-paper border-b border-line">
         <Container className="py-12">
-          <div className="text-[11px] tracking-[.22em] uppercase font-semibold text-terra mb-3">{humanFlow ? (es ? "Habla con una experta local" : "Talk to a local expert") : (es ? "Contacta con nosotros" : "Get in touch")}</div>
+          <div className="text-[11px] tracking-[.22em] uppercase font-semibold text-terra mb-3">{humanFlow ? (es ? "Habla con una experta en Brasil" : "Talk to a Brazil expert") : (es ? "Contacta con nosotros" : "Get in touch")}</div>
           <h1 className="font-serif text-[clamp(34px,4.5vw,56px)] leading-tight text-ink max-w-3xl">{humanFlow ? (es ? "Cuéntanos cómo imaginas tu viaje." : <>Tell us how you&apos;re imagining your trip.</>) : (es ? "Cuéntanos qué estás imaginando." : <>Tell us what you&apos;re imagining.</>)}</h1>
-          <p className="mt-4 text-ink-soft text-[17px] max-w-2xl leading-relaxed">{es ? "Una experta local en Brasil te responderá en un máximo de 48 horas, normalmente el mismo día laborable. Sin llamadas comerciales ni compromiso." : "A real Brazilian destination expert replies within 48 hours — usually the same business day. No newsletters, no sales calls, no obligation."}</p>
+          <p className="mt-4 text-ink-soft text-[17px] max-w-2xl leading-relaxed">{es ? "Una experta en Brasil te responderá en un máximo de 48 horas, normalmente el mismo día laborable. Sin llamadas comerciales ni compromiso." : "A real Brazilian destination expert replies within 48 hours — usually the same business day. No newsletters, no sales calls, no obligation."}</p>
         </Container>
       </section>
 

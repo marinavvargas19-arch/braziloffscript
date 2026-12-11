@@ -8,7 +8,7 @@ export const metadata = {
     default: "Brazil Off Script — Viajes a medida por Brasil",
     template: "%s · Brazil Off Script",
   },
-  description: "Viajes a medida por Brasil, diseñados por expertos locales.",
+  description: "Viajes a medida por Brasil, diseñados por expertos en Brasil.",
   other: { "content-language": "es-ES" },
 };
 
