@@ -12,7 +12,7 @@ Aqui está todo o resto que eu gostaria que um amigo soubesse antes de chegar, d
 
 ### 1. Confira primeiro o visto
 
-Se você tem passaporte dos EUA, do Canadá ou da Austrália, precisa do visto eletrônico antes de embarcar. O Brasil voltou a exigi-lo em 10 de abril de 2025, e a regra continua valendo. Faça o pedido só no portal oficial, brazil.vfsevisa.com, com pelo menos três semanas de antecedência. Europeus não precisam de visto para viagens de até 90 dias, e a maioria dos sul-americanos entra só com a carteira de identidade. Para outros passaportes, confira com o consulado brasileiro antes de comprar a passagem. Explico o processo completo no meu guia de vistos.
+Se você tem passaporte dos EUA, do Canadá ou da Austrália, precisa do visto eletrônico antes de embarcar. O Brasil voltou a exigi-lo em 10 de abril de 2025, e a regra continua valendo. Faça o pedido só no portal oficial, brazil.vfsevisa.com, com pelo menos três semanas de antecedência. Europeus não precisam de visto para viagens de até 90 dias, e a maioria dos sul-americanos entra só com a carteira de identidade. Para outros passaportes, confira com o consulado brasileiro antes de comprar a passagem. Explico o processo completo no meu [guia de vistos](/blog/do-i-need-a-visa-for-brazil).
 
 ### 2. Resolva as vacinas com um mês de antecedência
 
@@ -34,7 +34,7 @@ Carregadores de celular e notebook com "100–240V" na etiqueta funcionam em qua
 
 ### 4. Cartão e Pix resolvem quase tudo
 
-Cartão e pagamento por aproximação são comuns nas cidades brasileiras, e o Pix, o nosso sistema de pagamento instantâneo, está em todo lugar. Alguns aplicativos internacionais já permitem que turistas paguem QR codes de Pix. Guarde um pouco de dinheiro vivo para a praia e cidades pequenas. Explico quais cartões funcionam, e onde sacar, no meu guia sobre como pagar no Brasil.
+Cartão e pagamento por aproximação são comuns nas cidades brasileiras, e o Pix, o nosso sistema de pagamento instantâneo, está em todo lugar. Alguns aplicativos internacionais já permitem que turistas paguem QR codes de Pix. Guarde um pouco de dinheiro vivo para a praia e cidades pequenas. Explico quais cartões funcionam, e onde sacar, no meu [guia sobre como pagar no Brasil](/blog/can-i-use-credit-card-in-brazil).
 
 ### 5. Os 10% da conta são a gorjeta
 
@@ -48,7 +48,7 @@ O jantar costuma começar depois das 20h. No almoço, procure um restaurante por
 
 ### 7. O Brasil é enorme: entre regiões, vá de avião
 
-O Brasil é o quinto maior país do mundo, maior que os 48 estados contíguos dos EUA. Um voo direto do Rio a Manaus leva cerca de quatro horas. Por isso nunca planejo mais de duas ou três bases em 10 dias. O meu guia de roteiro de duas semanas mostra rotas que cabem no tempo.
+O Brasil é o quinto maior país do mundo, maior que os 48 estados contíguos dos EUA. Um voo direto do Rio a Manaus leva cerca de quatro horas. Por isso nunca planejo mais de duas ou três bases em 10 dias. O meu [guia de roteiro de duas semanas](/blog/brazil-itinerary-2-weeks) mostra rotas que cabem no tempo.
 
 ### 8. Uber, 99 ou táxi oficial
 
@@ -72,7 +72,7 @@ O Brasil é o único país da América do Sul que tem o português como língua 
 
 ### 12. Informe-se sobre segurança, sem pânico
 
-A maioria das viagens ao Brasil acontece sem problemas. Os riscos reais são roubo de celular e pequenos furtos nas grandes cidades. Escrevi um guia honesto sobre segurança no Brasil com os hábitos que evitam dor de cabeça.
+A maioria das viagens ao Brasil acontece sem problemas. Os riscos reais são roubo de celular e pequenos furtos nas grandes cidades. Escrevi um [guia honesto sobre segurança no Brasil](/blog/is-brazil-safe-for-tourists) com os hábitos que evitam dor de cabeça.
 
 ## Como eu planejo primeiras viagens
 

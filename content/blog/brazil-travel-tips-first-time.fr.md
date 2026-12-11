@@ -12,7 +12,7 @@ Voici tout ce que j'aimerais qu'un ami sache avant d'atterrir, des 10 % sur l'ad
 
 ### 1. Commencez par le visa
 
-Si vous avez un passeport américain, canadien ou australien, il vous faut un e-visa avant de prendre l'avion. Le Brésil l'a réintroduit le 10 avril 2025, et il est toujours exigé. Faites la demande uniquement sur le portail officiel, brazil.vfsevisa.com, au moins trois semaines à l'avance. Les Européens n'ont pas besoin de visa pour un séjour de 90 jours maximum, et la plupart des Sud-Américains peuvent entrer avec leur seule carte d'identité. Pour tout autre passeport, renseignez-vous auprès du consulat du Brésil avant de réserver. J'explique toute la démarche dans mon guide des visas.
+Si vous avez un passeport américain, canadien ou australien, il vous faut un e-visa avant de prendre l'avion. Le Brésil l'a réintroduit le 10 avril 2025, et il est toujours exigé. Faites la demande uniquement sur le portail officiel, brazil.vfsevisa.com, au moins trois semaines à l'avance. Les Européens n'ont pas besoin de visa pour un séjour de 90 jours maximum, et la plupart des Sud-Américains peuvent entrer avec leur seule carte d'identité. Pour tout autre passeport, renseignez-vous auprès du consulat du Brésil avant de réserver. J'explique toute la démarche dans mon [guide des visas](/blog/do-i-need-a-visa-for-brazil).
 
 ### 2. Pensez aux vaccins un mois avant
 
@@ -34,7 +34,7 @@ Les chargeurs de téléphone et d'ordinateur marqués « 100–240V » fonctionn
 
 ### 4. La carte et le Pix suffisent presque partout
 
-La carte et le paiement sans contact sont courants dans les villes brésiliennes, et le Pix, notre système de paiement instantané, est partout. Certaines applis internationales permettent désormais aux visiteurs de payer des QR codes Pix. Gardez un peu d'espèces pour la plage et les petites villes. J'explique quelles cartes fonctionnent, et où retirer de l'argent, dans mon guide sur les paiements au Brésil.
+La carte et le paiement sans contact sont courants dans les villes brésiliennes, et le Pix, notre système de paiement instantané, est partout. Certaines applis internationales permettent désormais aux visiteurs de payer des QR codes Pix. Gardez un peu d'espèces pour la plage et les petites villes. J'explique quelles cartes fonctionnent, et où retirer de l'argent, dans mon [guide sur les paiements au Brésil](/blog/can-i-use-credit-card-in-brazil).
 
 ### 5. Les 10 % sur l'addition, c'est le pourboire
 
@@ -48,7 +48,7 @@ Le dîner commence souvent après 20 h. Le midi, cherchez un restaurant *por qui
 
 ### 7. Le Brésil est immense : prenez l'avion entre les régions
 
-Le Brésil est le cinquième plus grand pays du monde, plus vaste que les 48 États contigus des États-Unis. Un vol direct de Rio à Manaus dure environ quatre heures. C'est pour ça que je ne prévois jamais plus de deux ou trois étapes en 10 jours. Mon guide d'itinéraire de deux semaines montre des parcours qui tiennent vraiment.
+Le Brésil est le cinquième plus grand pays du monde, plus vaste que les 48 États contigus des États-Unis. Un vol direct de Rio à Manaus dure environ quatre heures. C'est pour ça que je ne prévois jamais plus de deux ou trois étapes en 10 jours. Mon [guide d'itinéraire de deux semaines](/blog/brazil-itinerary-2-weeks) montre des parcours qui tiennent vraiment.
 
 ### 8. Uber, 99 ou un taxi officiel
 
@@ -72,7 +72,7 @@ Le Brésil est le seul pays d'Amérique du Sud dont la langue officielle est le 
 
 ### 12. Informez-vous sur la sécurité, sans paniquer
 
-La plupart des voyages au Brésil se passent sans souci. Les vrais risques sont le vol de téléphone et la petite délinquance dans les grandes villes. J'ai écrit un guide honnête sur la sécurité au Brésil, avec les bons réflexes pour éviter les ennuis.
+La plupart des voyages au Brésil se passent sans souci. Les vrais risques sont le vol de téléphone et la petite délinquance dans les grandes villes. J'ai écrit un [guide honnête sur la sécurité au Brésil](/blog/is-brazil-safe-for-tourists), avec les bons réflexes pour éviter les ennuis.
 
 ## Comment je prépare les premiers voyages
 

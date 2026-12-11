@@ -12,7 +12,7 @@ Here is everything else I'd want a friend to know before landing, from the 10% o
 
 ### 1. Check your visa first
 
-If you hold a US, Canadian or Australian passport, you need an e-visa before you fly. Brazil brought it back on April 10, 2025, and it is still required. Apply only on the official portal, brazil.vfsevisa.com, at least three weeks ahead. Europeans don't need a visa for stays of up to 90 days, and most South Americans can enter with just their national ID card. For any other passport, check with the Brazilian consulate before you book. I explain the whole process in my visa guide.
+If you hold a US, Canadian or Australian passport, you need an e-visa before you fly. Brazil brought it back on April 10, 2025, and it is still required. Apply only on the official portal, brazil.vfsevisa.com, at least three weeks ahead. Europeans don't need a visa for stays of up to 90 days, and most South Americans can enter with just their national ID card. For any other passport, check with the Brazilian consulate before you book. I explain the whole process in my [visa guide](/blog/do-i-need-a-visa-for-brazil).
 
 ### 2. Sort out vaccines a month ahead
 
@@ -34,7 +34,7 @@ Phone and laptop chargers that say "100–240V" work anywhere. Check hair dryers
 
 ### 4. Cards and Pix cover almost everything
 
-Cards and contactless payments are common in Brazilian cities, and Pix, our instant-payment system, is everywhere. Some international apps now let visitors pay Pix QR codes. Keep a little cash for the beach and small towns. I cover which cards work, and where to withdraw, in my guide to paying in Brazil.
+Cards and contactless payments are common in Brazilian cities, and Pix, our instant-payment system, is everywhere. Some international apps now let visitors pay Pix QR codes. Keep a little cash for the beach and small towns. I cover which cards work, and where to withdraw, in my [guide to paying in Brazil](/blog/can-i-use-credit-card-in-brazil).
 
 ### 5. The 10% on your bill is the tip
 
@@ -48,7 +48,7 @@ Dinner often starts after 8 pm. At lunchtime, look for a *por quilo* restaurant:
 
 ### 7. Brazil is huge, so fly between regions
 
-Brazil is the fifth-largest country in the world, larger than the 48 contiguous US states. A nonstop flight from Rio to Manaus takes about four hours. That's why I never plan more than two or three bases in 10 days. My two-week itinerary guide shows routes that actually fit.
+Brazil is the fifth-largest country in the world, larger than the 48 contiguous US states. A nonstop flight from Rio to Manaus takes about four hours. That's why I never plan more than two or three bases in 10 days. My [two-week itinerary guide](/blog/brazil-itinerary-2-weeks) shows routes that actually fit.
 
 ### 8. Uber, 99 or an official taxi
 
@@ -72,7 +72,7 @@ Brazil is the only country in South America where Portuguese is the official lan
 
 ### 12. Read up on safety, without panicking
 
-Most trips to Brazil go smoothly. The real risks are phone theft and petty crime in big cities. I wrote an honest guide to safety in Brazil with the habits that keep you out of trouble.
+Most trips to Brazil go smoothly. The real risks are phone theft and petty crime in big cities. I wrote an [honest guide to safety in Brazil](/blog/is-brazil-safe-for-tourists) with the habits that keep you out of trouble.
 
 ## How I plan first trips
 

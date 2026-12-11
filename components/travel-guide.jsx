@@ -10,10 +10,20 @@ const AUTHOR_URL = `${BLOG_ORIGIN}${AUTHOR_PATH}`;
 const AUTHOR_ID = `${AUTHOR_URL}#person`;
 import styles from './travel-guide.module.css';
 
-function Inline({ text }) {
-  return text.split(/(\*\*[^*]+\*\*|\*[^*]+\*)/g).map((part, i) =>
-    part.startsWith('**') ? <strong key={i}>{part.slice(2, -2)}</strong> :
-    part.startsWith('*') ? <em key={i}>{part.slice(1, -1)}</em> : part);
+const INLINE_LINK = /^\[([^\]]+)\]\(([^)\s]+)\)$/;
+function Inline({ text, locale = 'en' }) {
+  return text.split(/(\[[^\]]+\]\([^)\s]+\)|\*\*[^*]+\*\*|\*[^*]+\*)/g).map((part, i) => {
+    const link = part.match(INLINE_LINK);
+    if (link) {
+      const [, label, href] = link;
+      const className = 'text-leaf-d underline underline-offset-4 font-semibold';
+      return href.startsWith('/')
+        ? <Link key={i} href={localePath(href, locale)} className={className}>{label}</Link>
+        : <a key={i} href={href} target="_blank" rel="noopener noreferrer" className={className}>{label}</a>;
+    }
+    return part.startsWith('**') ? <strong key={i}>{part.slice(2, -2)}</strong> :
+      part.startsWith('*') ? <em key={i}>{part.slice(1, -1)}</em> : part;
+  });
 }
 export function Photo({ id, locale = 'en', hero = false, compact = false, eager = false, ratio, bare = false }) {
   const photo = blogPhotos[id];
@@ -124,12 +134,12 @@ function Block({ block, locale }) {
   if (block.startsWith('::tour ')) return <p><Link className="text-leaf-d underline underline-offset-4 font-semibold text-sm" href={localePath(block.slice(7), locale)}>{blogCopy[locale].tour} →</Link></p>;
   if (block.startsWith('::quiz ')) return <Link className={styles.cta} href={localePath('/quiz-discovery', locale)}>{block.slice(7)} <span className="ml-5" aria-hidden="true">→</span></Link>;
   if (block.startsWith('::cta ')) return <Link className={styles.cta} href={localePath('/quiz', locale)}>{block.slice(6)} <span className="ml-5" aria-hidden="true">→</span></Link>;
-  if (block.startsWith('### ')) return <h3><Inline text={block.slice(4)} /></h3>;
-  if (block.startsWith('- ')) return <ul>{block.split('\n').map((line, i) => <li key={i}><Inline text={line.slice(2)} /></li>)}</ul>;
+  if (block.startsWith('### ')) return <h3><Inline text={block.slice(4)} locale={locale} /></h3>;
+  if (block.startsWith('- ')) return <ul>{block.split('\n').map((line, i) => <li key={i}><Inline text={line.slice(2)} locale={locale} /></li>)}</ul>;
   if (block.startsWith('> ')) return <blockquote className={styles.quote}>{block.slice(2)}</blockquote>;
   if (block === '---') return null;
-  if (/^\*\*(?:Off Script Tip|Consejo Off Script|Dica Off Script|Conseil Off Script|Consiglio Off Script)\s*:/.test(block)) return <aside className={styles.tip}><Inline text={block} /></aside>;
-  return <p><Inline text={block} /></p>;
+  if (/^\*\*(?:Off Script Tip|Consejo Off Script|Dica Off Script|Conseil Off Script|Consiglio Off Script)\s*:/.test(block)) return <aside className={styles.tip}><Inline text={block} locale={locale} /></aside>;
+  return <p><Inline text={block} locale={locale} /></p>;
 }
 
 function Blocks({ blocks, locale }) {
@@ -171,7 +181,7 @@ export default function TravelGuide({ article }) {
     author: { '@type': 'Person', '@id': AUTHOR_ID, name: 'Marina Vargas', jobTitle: copy.founder, url: AUTHOR_URL, image: `${BLOG_ORIGIN}/marina-vargas-avatar.jpg`, sameAs: ['https://www.instagram.com/marina.offscript/'] },
     publisher: { '@type': 'Organization', name: 'Brazil Off Script', url: BLOG_ORIGIN, logo: { '@type': 'ImageObject', url: `${BLOG_ORIGIN}/logo.png` } },
     image: [`${BLOG_ORIGIN}/blog/brazil-travel-guide-og.jpg`],
-    articleBody: blocks.filter(b => !b.startsWith('::')).join('\n\n').replace(/^[#>]+ /gm, '').replace(/\*/g, ''),
+    articleBody: blocks.filter(b => !b.startsWith('::')).join('\n\n').replace(/^[#>]+ /gm, '').replace(/\[([^\]]+)\]\([^)\s]+\)/g, '$1').replace(/\*/g, ''),
   };
   return <article lang={LANGUAGES[locale].tag} className={`${styles.article} max-w-[1080px] mx-auto px-5 sm:px-8 pt-6 sm:pt-8 pb-16`}>
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema).replace(/</g, '\\u003c') }} />

@@ -12,7 +12,7 @@ Aquí va todo lo demás que me gustaría que un amigo supiera antes de llegar, d
 
 ### 1. Revisa primero la visa
 
-Si tienes pasaporte de EE. UU., Canadá o Australia, necesitas la visa electrónica antes de volar. Brasil volvió a exigirla el 10 de abril de 2025, y sigue vigente. Los europeos no necesitan visa para viajes de hasta 90 días, y la mayoría de los sudamericanos, como argentinos, uruguayos, paraguayos, chilenos y colombianos, entra solo con su documento de identidad. Si tienes otro pasaporte, confirma las reglas con el consulado de Brasil en tu país. Si la necesitas, solicítala solo en el portal oficial, brazil.vfsevisa.com, con al menos tres semanas de antelación. Explico el proceso en mi guía de visas.
+Si tienes pasaporte de EE. UU., Canadá o Australia, necesitas la visa electrónica antes de volar. Brasil volvió a exigirla el 10 de abril de 2025, y sigue vigente. Los europeos no necesitan visa para viajes de hasta 90 días, y la mayoría de los sudamericanos, como argentinos, uruguayos, paraguayos, chilenos y colombianos, entra solo con su documento de identidad. Si tienes otro pasaporte, confirma las reglas con el consulado de Brasil en tu país. Si la necesitas, solicítala solo en el portal oficial, brazil.vfsevisa.com, con al menos tres semanas de antelación. Explico el proceso en mi [guía de visas](/blog/do-i-need-a-visa-for-brazil).
 
 ### 2. Organiza las vacunas con un mes de antelación
 
@@ -34,7 +34,7 @@ Los cargadores de móvil y portátil que indican "100–240V" funcionan en cualq
 
 ### 4. Tarjeta y Pix resuelven casi todo
 
-Las tarjetas y el pago sin contacto son comunes en las ciudades brasileñas, y el Pix, nuestro sistema de pago instantáneo, está en todas partes. Algunas apps internacionales ya permiten a los turistas pagar códigos QR de Pix. Guarda algo de efectivo para la playa y los pueblos pequeños. Explico qué tarjetas funcionan, y dónde retirar dinero, en mi guía sobre cómo pagar en Brasil.
+Las tarjetas y el pago sin contacto son comunes en las ciudades brasileñas, y el Pix, nuestro sistema de pago instantáneo, está en todas partes. Algunas apps internacionales ya permiten a los turistas pagar códigos QR de Pix. Guarda algo de efectivo para la playa y los pueblos pequeños. Explico qué tarjetas funcionan, y dónde retirar dinero, en mi [guía sobre cómo pagar en Brasil](/blog/can-i-use-credit-card-in-brazil).
 
 ### 5. El 10% de la cuenta es la propina
 
@@ -48,7 +48,7 @@ La cena suele empezar después de las 8 de la noche. Al mediodía, busca un rest
 
 ### 7. Brasil es enorme: entre regiones, vuela
 
-Brasil es el quinto país más grande del mundo, más extenso que los 48 estados contiguos de EE. UU. Un vuelo directo de Río a Manaos dura unas cuatro horas. Por eso nunca planeo más de dos o tres bases en 10 días. Mi guía de itinerario de dos semanas muestra rutas que encajan de verdad.
+Brasil es el quinto país más grande del mundo, más extenso que los 48 estados contiguos de EE. UU. Un vuelo directo de Río a Manaos dura unas cuatro horas. Por eso nunca planeo más de dos o tres bases en 10 días. Mi [guía de itinerario de dos semanas](/blog/brazil-itinerary-2-weeks) muestra rutas que encajan de verdad.
 
 ### 8. Uber, 99 o taxi oficial
 
@@ -72,7 +72,7 @@ Brasil es el único país de Sudamérica cuyo idioma oficial es el portugués, a
 
 ### 12. Infórmate sobre seguridad, sin pánico
 
-La mayoría de los viajes a Brasil transcurren sin problemas. Los riesgos reales son el robo de móviles y los pequeños hurtos en las grandes ciudades. Escribí una guía honesta sobre seguridad en Brasil con los hábitos que te evitan problemas.
+La mayoría de los viajes a Brasil transcurren sin problemas. Los riesgos reales son el robo de móviles y los pequeños hurtos en las grandes ciudades. Escribí una [guía honesta sobre seguridad en Brasil](/blog/is-brazil-safe-for-tourists) con los hábitos que te evitan problemas.
 
 ## Cómo planeo los primeros viajes
 
