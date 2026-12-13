@@ -57,6 +57,7 @@ export function resolveTour(slug, data = EN, locale = "en") {
   const base = {
     slug:     d.slug,
     title:    d.name,
+    tagline:  d.tagline,
     days:     a.days,
     price:    a.price,
     category: d.category,
