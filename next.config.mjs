@@ -11,6 +11,10 @@ const nextConfig = {
   },
   async redirects() {
     return [
+      // Old /destinations/<slug> pages were thin duplicates with no internal links;
+      // the full destination content lives on /tours/<slug>.
+      { source: "/destinations/:slug", destination: "/tours/:slug", permanent: true },
+      { source: "/:lang(es|pt|fr|it)/destinations/:slug", destination: "/:lang/tours/:slug", permanent: true },
       // Old site URLs reported as 404 in Google Search Console
       { source: "/about-us", destination: "/about", permanent: true },
       { source: "/nossos-roteiros", destination: "/pt/tours", permanent: true },
