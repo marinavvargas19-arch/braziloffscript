@@ -23,7 +23,7 @@ Rio's Carnival has two faces.
 Tickets are sold by Liesa, the samba-school league, through **Ticketmaster Brasil**:
 
 - **Grandstands (sectors 2 to 11, except 9):** R$ 250 per night (half price, R$ 125, only for those eligible under Brazilian law).
-- **Three-night pass:** R$ 499, sold since March 2026, if still available.
+- **Three-night pass:** sold out. The R$ 499 passes were gone within 30 minutes of going on sale in March 2026.
 - **Frisas** (boxes by the parade track, for up to six people): R$ 1,835 to R$ 10,200 per night.
 
 One catch for foreigners: online purchases are capped and tied to a **CPF**, the Brazilian taxpayer number. Many visitors buy through authorized resellers or travel agencies instead. Whoever you buy from, check that the ticket is official before you pay.
@@ -31,6 +31,16 @@ One catch for foreigners: online purchases are capped and tied to a **CPF**, the
 Pace yourself: each school parades for over an hour, and a full night at the Sambódromo runs from late evening until after sunrise. Many locals pick one night and arrive for the schools they care about most.
 
 **The blocos** are the other Rio, free and on the street. Hundreds of them parade through Centro, Santa Teresa, Botafogo, Ipanema and beyond, from tiny neighborhood groups to crowds of hundreds of thousands. Wear a costume, follow the brass band, and you're in.
+
+### Which night to go: the 2027 parade order
+
+Twelve schools compete in the Grupo Especial, four per night. The order was drawn in April 2026:
+
+- **Sunday, February 7:** União de Maricá, Beija-Flor, Paraíso do Tuiuti and Vila Isabel.
+- **Monday, February 8:** Mocidade, Unidos da Tijuca, Salgueiro and Imperatriz Leopoldinense.
+- **Tuesday, February 9:** Portela, Viradouro (the 2026 champion), Grande Rio and Mangueira.
+
+If there's a school you've always wanted to see, buy a ticket for its night. Can't decide? The Champions' Parade on Saturday, February 13 brings back the top six schools, so you see the best of the year in a single night.
 
 ## Salvador: the biggest street party on Earth
 
@@ -46,7 +56,7 @@ In Pernambuco, Carnival is homemade. In Olinda, the colonial hills fill with *fr
 
 ## Off script: Carnival in nature
 
-Not a fan of crowds of a million? Carnival week is also a great time to trade the blocos for nature. Three places we love in February:
+Not a fan of crowds of a million? Carnival week is also a great time to trade the blocos for nature. Three places I'd suggest in February:
 
 - **Ilha Grande (Rio de Janeiro state):** no cars, Atlantic Forest trails and beaches like Lopes Mendes. It's about three hours from Rio, so it pairs well with a night at the Sambódromo. The village gets busy over Carnival, so the farther beaches are the best part.
 - **Chapada Diamantina (Bahia):** summer is when waterfalls like Fumaça and Buracão are full and the natural pools are at their best. It's an easy escape after a few days of Carnival in Salvador. Afternoon showers are common, so hikes start early.
@@ -55,7 +65,7 @@ Not a fan of crowds of a million? Carnival week is also a great time to trade th
 ## Practical tips for Carnival in Brazil
 
 - **Book now.** Hotels and rentals fill early and many require minimum stays during Carnival week.
-- **Leave valuables at home.** Carry a cheap phone or keep yours in a front pocket or pouch, plus a card and a little cash.
+- **Leave valuables at home.** Carry a cheap phone or keep yours in a front pocket or pouch, plus a card and a little cash. My [honest guide to safety in Brazil](/blog/is-brazil-safe-for-tourists) has more habits that work in a crowd.
 - **Drink water** between drinks; February is high summer.
 - **Use the metro** in Rio and expect closed streets and slow traffic everywhere.
 - **Check your entry papers.** US, Canadian and Australian citizens need a Brazil [e-visa](/blog/do-i-need-a-visa-for-brazil), so apply weeks before. Demand spikes around Carnival.
@@ -68,6 +78,8 @@ Not a fan of crowds of a million? Carnival week is also a great time to trade th
 
 **When are the Rio Sambódromo parades in 2027?** February 7, 8 and 9, with the Champions' Parade on February 13.
 
+**Which samba schools parade on which night in 2027?** Sunday, February 7: União de Maricá, Beija-Flor, Paraíso do Tuiuti and Vila Isabel. Monday, February 8: Mocidade, Unidos da Tijuca, Salgueiro and Imperatriz. Tuesday, February 9: Portela, Viradouro, Grande Rio and Mangueira.
+
 **How much are Rio Carnival tickets?** Grandstands start at R$ 250 per night; frisas cost R$ 1,835 to R$ 10,200.
 
 **Is Carnival in Brazil free?** The street parties in Rio, Salvador, Olinda and Recife are free. You pay for the Sambódromo, abadás and camarotes.
@@ -76,7 +88,7 @@ Not a fan of crowds of a million? Carnival week is also a great time to trade th
 
 ## Your Carnival, your way
 
-At Brazil Off Script, we design personalized trips that put you in the right Carnival for you, whether that's a Sambódromo night, a bloco in Santa Teresa or the flowers of Iemanjá in Bahia. Want help planning February? Write to us at **hello@braziloffscript.com**.
+I plan every trip privately, with trusted local guides, to put you in the right Carnival for you, whether that's a Sambódromo night, a bloco in Santa Teresa or the flowers of Iemanjá in Bahia. Want help planning February? Write to me at **hello@braziloffscript.com**.
 
 ::cta Plan My Brazil Trip
 

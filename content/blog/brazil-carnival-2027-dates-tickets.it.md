@@ -23,7 +23,7 @@ Il carnevale di Rio ha due facce.
 I biglietti sono venduti dalla Liesa, la lega delle scuole di samba, tramite **Ticketmaster Brasil**:
 
 - **Tribune (settori dal 2 all’11, tranne il 9):** 250 reais a serata (metà prezzo, 125 reais, solo per chi ne ha diritto secondo la legge brasiliana).
-- **Abbonamento tre serate:** 499 reais, in vendita da marzo 2026, se ancora disponibile.
+- **Abbonamento tre serate:** esaurito. Gli abbonamenti da 499 reais sono finiti in meno di 30 minuti dall’apertura delle vendite, a marzo 2026.
 - **Frisas** (palchi a bordo pista, fino a sei persone): da 1.835 a 10.200 reais a serata.
 
 Un dettaglio per gli stranieri: gli acquisti online hanno un limite e sono legati a un **CPF**, il codice fiscale brasiliano. Molti visitatori comprano quindi tramite rivenditori autorizzati o agenzie di viaggio. Da chiunque compri, verifica che il biglietto sia ufficiale prima di pagare.
@@ -31,6 +31,16 @@ Un dettaglio per gli stranieri: gli acquisti online hanno un limite e sono legat
 Dosa le energie: ogni scuola sfila per più di un’ora, e una notte intera al Sambódromo va da tarda sera fino a dopo l’alba. Molti cariocas scelgono una sola notte e arrivano per le scuole a cui tengono di più.
 
 **I blocos** sono l’altra Rio, gratuita e in strada. Centinaia di gruppi sfilano nel Centro, a Santa Teresa, Botafogo, Ipanema e oltre, dal piccolo gruppo di quartiere a folle di centinaia di migliaia di persone. Mettiti un costume, segui la banda e sei dentro.
+
+### Quale notte scegliere: l’ordine delle sfilate 2027
+
+Nel Grupo Especial gareggiano dodici scuole, quattro per notte. L’ordine è stato sorteggiato ad aprile 2026:
+
+- **Domenica 7 febbraio:** União de Maricá, Beija-Flor, Paraíso do Tuiuti e Vila Isabel.
+- **Lunedì 8 febbraio:** Mocidade, Unidos da Tijuca, Salgueiro e Imperatriz Leopoldinense.
+- **Martedì 9 febbraio:** Portela, Viradouro (campionessa 2026), Grande Rio e Mangueira.
+
+Se c’è una scuola che hai sempre sognato di vedere, compra il biglietto per la sua notte. Indeciso? La Sfilata delle Campionesse, sabato 13 febbraio, riporta in pista le prime sei: vedi il meglio dell’anno in una sola notte.
 
 ## Salvador: la più grande festa di strada del mondo
 
@@ -46,7 +56,7 @@ In Pernambuco il carnevale è fatto in casa. A Olinda le colline coloniali si ri
 
 ## Lontano dalla folla: il carnevale nella natura
 
-Le folle da un milione di persone non fanno per te? La settimana di carnevale è anche un ottimo momento per scambiare i blocos con la natura. Tre posti che amiamo a febbraio:
+Le folle da un milione di persone non fanno per te? La settimana di carnevale è anche un ottimo momento per scambiare i blocos con la natura. Tre posti che ti suggerisco a febbraio:
 
 - **Ilha Grande (stato di Rio de Janeiro):** niente auto, sentieri nella Foresta Atlantica e spiagge come Lopes Mendes. È a circa tre ore da Rio, quindi si abbina bene a una notte al Sambódromo. Durante il carnevale il villaggio è affollato: le spiagge più lontane sono il meglio del viaggio.
 - **Chapada Diamantina (Bahia):** d’estate cascate come la Fumaça e il Buracão sono piene e le piscine naturali sono al loro meglio. È una fuga facile dopo qualche giorno di carnevale a Salvador. Gli acquazzoni pomeridiani sono frequenti, quindi le escursioni partono presto.
@@ -55,7 +65,7 @@ Le folle da un milione di persone non fanno per te? La settimana di carnevale è
 ## Consigli pratici per il carnevale in Brasile
 
 - **Prenota subito.** Hotel e appartamenti si riempiono presto, e molti chiedono un soggiorno minimo nella settimana di carnevale.
-- **Lascia a casa gli oggetti di valore.** Porta un telefono economico, o tieni il tuo in una tasca davanti o in un marsupio, con una carta e pochi contanti.
+- **Lascia a casa gli oggetti di valore.** Porta un telefono economico, o tieni il tuo in una tasca davanti o in un marsupio, con una carta e pochi contanti. La mia [guida onesta alla sicurezza in Brasile](/blog/is-brazil-safe-for-tourists) ha altre abitudini utili in mezzo alla folla.
 - **Bevi acqua** tra un drink e l’altro: febbraio è piena estate.
 - **Usa la metropolitana** a Rio, e aspettati strade chiuse e traffico lento ovunque.
 - **Controlla i documenti d’ingresso.** I cittadini dell’Unione europea non hanno bisogno del visto per turismo. Se viaggi con americani, canadesi o australiani, loro hanno bisogno di un [e-visa](/blog/do-i-need-a-visa-for-brazil): va richiesto settimane prima, e le domande aumentano molto intorno al carnevale.
@@ -68,6 +78,8 @@ Le folle da un milione di persone non fanno per te? La settimana di carnevale è
 
 **Quando sono le sfilate del Sambódromo di Rio nel 2027?** Il 7, 8 e 9 febbraio, con la Sfilata delle Campionesse il 13 febbraio.
 
+**Quali scuole di samba sfilano ogni notte nel 2027?** Domenica 7 febbraio: União de Maricá, Beija-Flor, Paraíso do Tuiuti e Vila Isabel. Lunedì 8: Mocidade, Unidos da Tijuca, Salgueiro e Imperatriz. Martedì 9: Portela, Viradouro, Grande Rio e Mangueira.
+
 **Quanto costano i biglietti per il carnevale di Rio?** Le tribune partono da 250 reais a serata; le frisas costano da 1.835 a 10.200 reais.
 
 **Il carnevale in Brasile è gratis?** Le feste di strada di Rio, Salvador, Olinda e Recife sono gratuite. Si pagano il Sambódromo, gli abadás e i camarotes.
@@ -76,7 +88,7 @@ Le folle da un milione di persone non fanno per te? La settimana di carnevale è
 
 ## Il tuo carnevale, a modo tuo
 
-Da Brazil Off Script creiamo viaggi su misura che ti portano al carnevale giusto per te: una notte al Sambódromo, un bloco a Santa Teresa o i fiori di Iemanjá a Bahia. Vuoi aiuto per organizzare febbraio? Scrivici a **hello@braziloffscript.com**.
+Organizzo ogni viaggio in privato, con guide locali di fiducia, per portarti al carnevale giusto per te: una notte al Sambódromo, un bloco a Santa Teresa o i fiori di Iemanjá a Bahia. Vuoi aiuto per organizzare febbraio? Scrivimi a **hello@braziloffscript.com**.
 
 ::cta Organizza il mio viaggio in Brasile
 
