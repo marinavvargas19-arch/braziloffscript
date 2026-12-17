@@ -1,93 +1,97 @@
-# Best Time to Visit Brazil: A Month-by-Month Guide by Destination (2027)
+# Best Time to Visit Brazil in 2027: Month by Month and by Destination
 
-*When to go to Rio, the Amazon, the Pantanal, Lençóis Maranhenses, Noronha and more, with the calendar we use to plan real trips.*
+*When to go to Rio, the Amazon, the Pantanal, Lençóis Maranhenses, Noronha and more, with the calendar I use to plan real trips.*
 
 ::photo lagoon
 
-For most first-time visitors, the best time to visit Brazil is **June to October**: the Pantanal is dry and jaguars are easy to spot, the lagoons of [Lençóis Maranhenses](/blog/lencois-maranhenses-tour) are full, Jalapão's sand roads are open and Rio is sunny with highs around 25–28°C (77–82°F). December to March is beach and [Carnival](/blog/brazil-carnival-2027-dates-tickets) season (Carnival 2027 runs **February 6 to 9**), but it is also the hottest, wettest and most expensive stretch in much of the country.
+For most first trips, the best time to visit Brazil is **June to October**: the Pantanal is dry and jaguars are easier to spot, the lagoons of [Lençóis Maranhenses](/blog/lencois-maranhenses-tour) are full until September, and Rio is sunny with highs around 25–28°C (77–82°F). If you want beach weather in Bahia or Fernando de Noronha, September to January is better.
 
-That's the short answer. The longer one is that Brazil is bigger than the contiguous United States, and "summer" means very different things in the Amazon, on the Atlantic coast and in the wetlands. Below is the calendar we actually use when planning trips, destination by destination.
+That's the short answer. The honest one is that there's no bad month for Brazil, only bad matches between a month and a place. So start with your dates or with your dream destination, and I'll help you with the other half.
 
-## Why Brazil has no single "best month"
+## Why there's no single best month
 
-Brazil runs from just north of the equator to the subtropics, so rain matters far more than temperature. Seasons are the reverse of North America and Europe: summer is December to March, winter is June to August.
+Brazil runs from just north of the equator to the subtropics, so rain matters much more than temperature. Seasons are the reverse of North America and Europe: summer is December to March, winter is June to August.
 
-The catch is that rainy seasons don't line up. In Rio, the Pantanal and central Brazil, most rain falls from November to March. On the northern coast, where Lençóis Maranhenses sits, the rain comes from January to June. In the Amazon it rains all year, but the river rises and falls by more than 10 meters, and that changes the whole trip.
+The catch is that the rainy seasons don't line up. In Rio, the Pantanal and central Brazil, most rain falls from November to March. On the northern coast, where Lençóis is, it comes from January to June. In the Amazon it rains all year, but the river rises and falls by more than 10 meters, and that changes the whole trip.
 
-## Best time to visit Brazil at a glance
+## The best time for each destination
 
-- **Rio de Janeiro:** April–June and August–November, when it's warm, drier and less crowded. Think twice from late December to Carnival (prices) and in January–February (heat).
-- **The Amazon (Manaus):** all year, with two different trips. High water (May–July) means canoeing through flooded forest; low water (September–November) brings river beaches and more trails.
-- **Pantanal:** July–October, for jaguars on the riverbanks near Porto Jofre. Think twice in January–March (floods, some lodges close).
-- **Lençóis Maranhenses:** June–September, fullest in July and August, for blue lagoons between the dunes. Think twice in January–May (heavy rain) and November–December (lagoons drying).
-- **Jalapão:** May–September, for clear springs, dunes and dry trails. Think twice in December–March (rain on sand roads).
-- **Bonito:** good all year, with the clearest water from May to September. Heavy summer storms can cloud the rivers for a few days.
-- **Fernando de Noronha:** August–January, for calm, clear water on most beaches. Think twice in March–July (the rainiest months).
-- **Iguazu Falls:** all year, with the biggest flow from December to March and cooler walks in winter. January and July bring the crowds.
-- **Trancoso and southern Bahia:** September–March, for sunny beach days. Think twice in April–July (the rainiest months).
+- **Rio de Janeiro:** April to June and August to November. Warm, drier and less crowded.
+- **The Amazon (Manaus):** all year, with two different trips. From May to July you canoe through flooded forest; from September to November you get river beaches and more trails.
+- **Pantanal:** July to October, for jaguars on the riverbanks near Porto Jofre. I'd avoid January to March, when floods close some lodges.
+- **Lençóis Maranhenses:** June to September, with the fullest lagoons in July and August.
+- **Jalapão:** May to September, when the sand roads are dry.
+- **Bonito:** good all year, with the clearest water from May to September.
+- **Fernando de Noronha:** August to January, for calm, clear water on most beaches.
+- **Iguazu Falls:** all year. The biggest flow is from December to March, and winter is better for walking.
+- **Trancoso and southern Bahia:** September to March. April to July are the rainiest months.
 
-## The Brazil Off Script calendar: where we'd send you each month
+## Where I'd send you, month by month
 
-Already know when you can travel? Start here. For each month, we picked the one place in Brazil that is at its very best.
+Already know when you can travel? For each month I picked one place.
 
-- **January: Iguazu Falls.** The falls are at full power, with the biggest flow of the year.
-- **February: Trancoso.** Peak summer in southern Bahia: hot, sunny days and the sea at its warmest.
-- **March: Bonito.** The summer crowds are gone and the water is warm for snorkeling in the rivers.
-- **April: Rio de Janeiro.** The heat eases, the city calms down and the beaches are still warm.
-- **May: The Amazon.** High water season, when you canoe through the flooded forest.
-- **June: Lençóis Maranhenses.** The lagoons are already full of water, and you get the dunes before the July holiday crowds.
-- **July: Jalapão.** Dry season at its best: the sand roads are dry enough to reach every spring and dune.
-- **August: Pantanal.** Our favorite month for jaguars on the riverbanks near Porto Jofre.
-- **September: Fernando de Noronha.** Dry days and calm, clear water on most beaches.
-- **October: The Amazon again.** Low water brings a different trip: river beaches and more trails.
-- **November: Rio de Janeiro again.** Spring weather before the summer rush and high season prices.
-- **December: Trancoso.** The best place in Brazil to spend the holidays by the sea. Book months ahead.
-
-**What about Carnival?** It usually falls in February or March (February 6 to 9 in 2027). If your trip lands on Carnival week, that's where we'd send you: Rio de Janeiro, Salvador or Olinda, the three biggest Carnivals in Brazil. Rio has the samba school parades, Salvador the street parties behind the trios elétricos, and Olinda the frevo and giant puppets on its hillside streets.
-
-## Brazil season by season
-
-**December to March: summer, beaches and Carnival.** This is high season for Brazilian families and international visitors alike. Rio often passes 35°C (95°F), with short afternoon storms. Prices peak between Christmas and Carnival; New Year's Eve (Réveillon) in Rio and Bahia books out months ahead. It's a great time for Noronha, [Trancoso](/blog/trancoso-brazil-travel-guide) and Iguazu, and a poor one for the Pantanal and Lençóis.
-
-**April to June: the quiet sweet spot.** Crowds and airfares drop after Easter (March 28 in 2027). Rio is pleasant, the Amazon's high-water season begins and, by late June, the lagoons in Lençóis are filling up. Coastal Bahia and Noronha get more rain in these months.
-
-**July to September: wildlife and dunes.** This is the dry season inland and the best window for the Pantanal, Lençóis, Jalapão and Bonito. July is busy because of Brazilian school holidays, so book domestic flights and lodges early. August and September are our favorite months to combine nature with Rio.
+- **January: Iguazu Falls.** The falls are at full power.
+- **February: Trancoso.** Peak summer, with the sea at its warmest.
+- **March: Bonito.** The summer crowds are gone and the water is warm for snorkeling.
+- **April: Rio de Janeiro.** The heat eases and the beaches are still warm.
+- **May: The Amazon.** High water, the season for canoeing through the trees.
+- **June: Lençóis Maranhenses.** The lagoons are full and the July holidays haven't started.
+- **July: Jalapão.** The sand roads are dry enough to reach every spring and dune.
+- **August: Pantanal.** My pick for jaguars.
+- **September: Fernando de Noronha.** Dry days and calm water.
+- **October: The Amazon again.** Low water, river beaches and more trails.
+- **November: Rio again.** Spring weather before the summer prices.
+- **December: Trancoso.** For the holidays by the sea. Book months ahead.
 
 ::photo jaguar
 
-**October and November: shoulder season.** Lagoons in Lençóis shrink but still hold water into October in most years, the Pantanal is at its driest (and hottest), and the Amazon shows its river beaches. Rio warms up without the summer crowds. Good value almost everywhere.
+## When is low season in Brazil in 2027?
 
-::tour /tours/pantanal
+Low season runs from **April to mid-June** and from **August to November**, outside the long weekends. That's when I'd look for better prices and quieter beaches.
 
-## Best time for what you want to do
+But low season doesn't mean the same thing everywhere. August and September are the peak for jaguars in the Pantanal, so book those lodges well ahead. And April and May are cheap in Trancoso for a reason: it's the rainy season.
 
-- **See jaguars:** July to October in the northern Pantanal. Sightings are possible all year, but in the dry season the animals concentrate along the rivers.
-- **Swim in the Lençóis lagoons:** June to August are the safest bet. Rainfall varies, so in a dry year we check conditions before confirming dates.
-- **Beach time:** September to March for Bahia and Noronha; the Rio beaches work almost all year.
-- **Carnival:** February 6 to 9, 2027. Expect hotel prices up to three times higher and minimum stays of four or five nights.
-- **Lower prices:** April to June and August to November, outside holidays.
+If saving money is the goal, two combinations that work well are Rio with Iguazu in May, or Rio with the Amazon in October.
+
+## The 2027 dates that change prices
+
+- **Late December to early January:** New Year's Eve, when Rio and the Bahia coast book out months ahead.
+- **February 6 to 9:** Carnival. Hotels can cost up to three times more, with minimum stays of four or five nights. My [Carnival 2027 guide](/blog/brazil-carnival-2027-dates-tickets) has the details.
+- **March 26 to 28:** Easter weekend.
+- **June 24 to July 25:** the [Women's World Cup](/blog/womens-world-cup-2027-brazil-travel-guide), in eight cities: Rio, São Paulo, Belo Horizonte, Brasília, Porto Alegre, Salvador, Recife and Fortaleza. If you're not coming for the matches, keep your Rio days away from the opening on June 24 and the final on July 25.
+- **July:** school vacation. Brazilian families travel, and flights and lodges fill up early.
+- **September 7, October 12 and November 2:** all three holidays fall on a Tuesday, so many Brazilians will take the Monday off and make it a four-day weekend.
+
+## The best time for what you want to do
+
+- **See jaguars:** July to October, in the northern Pantanal.
+- **Swim in the Lençóis lagoons:** June to August is the safest bet. Rain varies from year to year, so I check conditions before confirming dates.
+- **Beach time:** September to March in Bahia, August to January in Noronha. Rio's beaches work almost all year.
+- **See more than one region:** September. It's the rare month when almost every route works.
 
 ::tour /tours/lencois
 
-## How we plan around the seasons
+## How I plan around the seasons
 
-At Brazil Off Script, we usually recommend building the trip around the destination with the tightest window, then filling in the rest. In August, that could be Rio, the Pantanal and Lençóis in [two weeks](/blog/brazil-itinerary-2-weeks). In November, Rio, Noronha and Iguazu work beautifully. If your dates are fixed, we do it the other way around and tell you honestly which places are worth it in your month.
+When someone visits Brazil for the first time, I usually start with the place that has the tightest window and fit the rest around it. In August, that could be Rio, the Pantanal and Lençóis in [two weeks](/blog/brazil-itinerary-2-weeks). In November, Rio, Noronha and Iguazu go well together. If your dates are fixed, I do it the other way around and tell you honestly which places are worth it that month.
+
+::tour /tours/pantanal
 
 ## FAQ
 
-**What is the cheapest time to travel to Brazil?** April to June and August to November, avoiding Easter, July school holidays and long weekends. The most expensive period runs from mid-December to Carnival.
+**What is the cheapest time to go to Brazil?** April to mid-June and August to November, outside Easter and the long weekends. The most expensive stretch is from mid-December to Carnival.
 
-**When is the rainy season in Brazil?** It depends on the region. In Rio and central Brazil it runs from about November to March. On the northern coast, including Lençóis, it's January to June. The Amazon gets rain all year, with most of it between December and May.
+**When is the rainy season in Brazil?** It depends on the region. In Rio and central Brazil, about November to March. On the northern coast, including Lençóis, January to June. In southern Bahia, April to July. The Amazon gets rain all year.
 
-**Is Carnival a good time to visit Brazil?** Yes, if Carnival is the reason for the trip. Book six months ahead and expect high prices. If you mainly want nature, travel at another time.
+**What is the best month to see jaguars?** August or September, in the northern Pantanal. July and October are close behind.
 
-**What is the best month to see jaguars in Brazil?** August and September are the peak, with July and October close behind, in the northern Pantanal.
+**Is July 2027 a good time to visit?** Yes for the Pantanal, Lençóis, Jalapão and Bonito. Book earlier than usual, because school vacation and the Women's World Cup fall in the same month.
 
-**Is July a good time to visit Brazil?** Yes for the Pantanal, Lençóis, Jalapão and Bonito. It's also winter vacation in Brazil, so domestic flights and lodges fill up early.
+**Is Carnival a good time to visit Brazil?** Yes, if Carnival is the reason for the trip. If you mainly want nature, come at another time.
 
 ## Planning your dates?
 
-Tell us when you can travel and what you want to see, and we'll suggest the route that makes sense for your month. Write to hello@braziloffscript.com.
+Tell me when you can travel and what you want to see, and I'll suggest the route that makes sense for your month. Write to hello@braziloffscript.com.
 
 ::cta Plan My Brazil Trip
 
