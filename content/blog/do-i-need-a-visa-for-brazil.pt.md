@@ -10,7 +10,7 @@ Essa é a resposta curta. Abaixo, o que mais nos perguntam, inclusive o erro que
 
 ## Português precisa de visto para o Brasil?
 
-Não. Portugueses entram no Brasil como turistas sem visto e podem ficar até 90 dias por viagem. Basta o passaporte válido. Na imigração, podem pedir a passagem de volta e o endereço de hospedagem, então deixe tudo à mão no celular. A mesma regra vale para espanhóis, franceses, italianos, alemães, britânicos e demais europeus.
+Não. Portugueses entram no Brasil como turistas sem visto, só com o passaporte válido. Desde março de 2026, cidadãos da União Europeia podem ficar no máximo **90 dias a cada período de 180 dias**, e a conta olha sempre os últimos 180 dias. Não dá para prorrogar como turista. Se você pretende voltar ao Brasil antes de seis meses, conte os dias antes de comprar a passagem. Na imigração, podem pedir a passagem de volta e o endereço de hospedagem, então deixe tudo à mão no celular. A mesma regra vale para espanhóis, franceses, italianos, alemães e demais cidadãos da União Europeia. Britânicos também entram sem visto, por até 90 dias.
 
 Vai ficar mais de 90 dias para estudar, trabalhar ou fazer voluntariado? Aí é outro visto (o VITEM), pedido no consulado brasileiro, qualquer que seja a nacionalidade.
 
@@ -52,6 +52,8 @@ Se você fica na área internacional e troca de voo no mesmo terminal, em geral 
 **Dá para tirar o visto na chegada?** Não. O e-visa precisa estar aprovado antes do embarque.
 
 **Criança precisa de e-visa?** Sim. Cada viajante faz o próprio pedido e paga os mesmos US$ 80,90.
+
+**Dá para prorrogar a estadia no Brasil?** Depende do passaporte. Cidadãos da União Europeia, não: o limite é de 90 dias a cada 180. Com e-visa (EUA, Canadá, Austrália), dá para pedir prorrogação à Polícia Federal antes de completar 90 dias (taxa de R$ 110,44), até 180 dias a cada 12 meses. Outras nacionalidades devem consultar o consulado brasileiro antes da viagem.
 
 **Preciso de vacina para entrar no Brasil?** Não há exigência geral, mas a vacina contra febre amarela é recomendada para várias regiões, como partes da Amazônia e do Pantanal.
 

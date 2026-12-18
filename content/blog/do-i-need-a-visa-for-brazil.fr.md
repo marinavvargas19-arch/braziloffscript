@@ -28,7 +28,7 @@ Méfiez-vous des sites intermédiaires qui facturent bien plus cher pour le mêm
 
 ## Et pour les Européens ?
 
-Rien ne change : les citoyens de l’Union européenne et du Royaume-Uni entrent sans visa pour du tourisme, jusqu’à 90 jours. Il faut un passeport en cours de validité et, souvent, la compagnie aérienne demande à voir un billet de retour ou de sortie du pays.
+Les citoyens de l’Union européenne et du Royaume-Uni entrent sans visa pour du tourisme. Pour les citoyens de l’UE, la limite est de **90 jours sur toute période de 180 jours**, sans prolongation possible en tant que touriste : si vous revenez au Brésil dans les six mois, comptez vos jours avant de réserver. Il faut un passeport en cours de validité et, souvent, la compagnie aérienne demande à voir un billet de retour ou de sortie du pays.
 
 ## Le cas de la croisière
 
@@ -52,7 +52,7 @@ Si vous restez dans la zone de transit international et ne passez pas l’immigr
 
 **Mon compagnon est américain. Que doit-il faire ?** Demander l’e-visa sur brazil.vfsevisa.com avant le départ. Comptez jusqu’à 10 jours ouvrés.
 
-**Peut-on prolonger son séjour ?** Oui. Il faut demander une prolongation à la Police fédérale avant la fin des 90 jours (taxe de 110,44 réais). Le total ne peut pas dépasser 180 jours sur 12 mois.
+**Peut-on prolonger son séjour ?** Cela dépend du passeport. Les citoyens de l’UE, non : la limite est de 90 jours sur 180. Avec un e-visa (États-Unis, Canada, Australie), on peut demander une prolongation à la Police fédérale avant la fin des 90 jours (taxe de 110,44 réais), jusqu’à 180 jours sur 12 mois.
 
 **Le visa est-il nécessaire pour une croisière ?** Oui, pour les passagers qui en ont besoin à l’arrivée en avion : chaque escale au Brésil compte comme une entrée.
 

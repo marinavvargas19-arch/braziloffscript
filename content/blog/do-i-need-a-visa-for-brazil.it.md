@@ -28,7 +28,7 @@ Attenzione ai siti intermediari che fanno pagare molto di più per lo stesso ser
 
 ## E per gli europei?
 
-Niente cambia: i cittadini dell’Unione europea e del Regno Unito entrano senza visto per turismo, fino a 90 giorni. Serve un passaporto valido e spesso la compagnia aerea chiede di vedere un biglietto di ritorno o di uscita dal paese.
+I cittadini dell’Unione europea e del Regno Unito entrano senza visto per turismo. Per i cittadini UE il limite è di **90 giorni in qualsiasi periodo di 180 giorni**, senza proroga come turisti: se torni in Brasile entro sei mesi, conta i giorni prima di prenotare. Serve un passaporto valido e spesso la compagnia aerea chiede di vedere un biglietto di ritorno o di uscita dal paese.
 
 ## Il caso della crociera
 
@@ -52,7 +52,7 @@ Se resti nell’area di transito internazionale e non passi l’immigrazione, di
 
 **Il mio compagno è americano. Cosa deve fare?** Richiedere l’e-visa su brazil.vfsevisa.com prima della partenza. Calcola fino a 10 giorni lavorativi.
 
-**Posso prolungare il soggiorno?** Sì. Devi chiedere una proroga alla Polizia federale prima che scadano i 90 giorni (tassa di 110,44 reais). Il totale non può superare 180 giorni in 12 mesi.
+**Posso prolungare il soggiorno?** Dipende dal passaporto. I cittadini UE no: il limite è di 90 giorni su 180. Con l’e-visa (Stati Uniti, Canada, Australia) puoi chiedere una proroga alla Polizia federale prima che scadano i 90 giorni (tassa di 110,44 reais), fino a 180 giorni in 12 mesi.
 
 **Il visto serve anche in crociera?** Sì, per chi ne ha bisogno arrivando in aereo: ogni scalo in Brasile conta come ingresso.
 

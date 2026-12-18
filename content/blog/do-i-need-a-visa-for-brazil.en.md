@@ -31,7 +31,7 @@ Our advice: apply **at least three weeks** before departure, and longer if you'r
 
 ## Do Europeans and Brits need a visa for Brazil?
 
-No. Citizens of the UK and EU countries (Portugal, Spain, France, Germany, Italy and the rest) enter visa-free as tourists for up to 90 days. You'll still need a valid passport, and immigration may ask for your return ticket and accommodation details, so keep them handy.
+No. Citizens of the UK and EU countries (Portugal, Spain, France, Germany, Italy and the rest) enter visa-free as tourists. EU citizens can stay up to **90 days in any 180-day period**, counted on a rolling basis, and there’s no tourist extension beyond that. If you’re coming back to Brazil within six months, count your days before you book. UK citizens can also stay up to 90 days. You’ll still need a valid passport, and immigration may ask for your return ticket and accommodation details, so keep them handy.
 
 ## What about cruise passengers?
 
@@ -61,7 +61,7 @@ If you stay airside and connect within the same terminal, you generally don't pa
 
 **Do children need their own e-visa?** Yes. Every traveler applies separately and pays the same US$80.90 fee.
 
-**Can I extend my stay in Brazil?** Yes. Request an extension from the Federal Police before your 90 days are up (fee: R$110.44). Your total stay can't exceed 180 days in a 12-month period.
+**Can I extend my stay in Brazil?** It depends on your passport. EU citizens can’t: the limit is 90 days in any 180-day period. With an e-visa (US, Canada, Australia), you can request an extension from the Federal Police before your 90 days are up (fee: R$110.44), up to 180 days in a 12-month period. Other nationalities should check with the Brazilian consulate before the trip.
 
 ## Let the paperwork be the easy part
 

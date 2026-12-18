@@ -16,7 +16,7 @@ Si tu país no aparece en esta lista (por ejemplo, México o países de Centroam
 
 ## ¿Los españoles necesitan visa para Brasil?
 
-No. Españoles y demás europeos entran como turistas sin visa por hasta 90 días, con pasaporte vigente. En migraciones pueden pedirte el pasaje de vuelta y la dirección de tu alojamiento, así que tenlos a mano.
+No. Españoles y demás ciudadanos de la Unión Europea entran como turistas sin visa, con pasaporte vigente. Desde marzo de 2026, pueden quedarse como máximo **90 días en cualquier período de 180 días**, y la cuenta mira siempre los últimos 180 días. No hay prórroga como turista. Si piensas volver a Brasil antes de seis meses, cuenta tus días antes de comprar el pasaje. En migraciones pueden pedirte el pasaje de vuelta y la dirección de tu alojamiento, así que tenlos a mano.
 
 Si quieres quedarte más de 90 días para estudiar, trabajar o hacer voluntariado, necesitas otro tipo de visa (VITEM), que se pide en un consulado brasileño.
 
@@ -51,7 +51,7 @@ La e-visa vale para entradas **por aire, mar o tierra**. Un crucero que hace esc
 
 **¿Los argentinos necesitan pasaporte para ir a Brasil?** No. Pueden entrar con el DNI vigente.
 
-**¿Cuánto tiempo puedo quedarme en Brasil como turista?** Hasta 90 días. Puedes pedir una prórroga a la Policía Federal antes de que se cumplan (tasa de R$ 110,44), siempre que el total no supere 180 días cada 12 meses.
+**¿Cuánto tiempo puedo quedarme en Brasil como turista?** Depende de tu pasaporte. Españoles y demás ciudadanos de la Unión Europea: hasta 90 días en cualquier período de 180 días, sin prórroga. Con e-visa (EE. UU., Canadá, Australia): hasta 90 días, con prórroga posible en la Policía Federal antes de que se cumplan (tasa de R$ 110,44), hasta 180 días cada 12 meses. Si tienes otra nacionalidad, consulta al consulado de Brasil antes del viaje.
 
 **¿Necesito vacunas para entrar a Brasil?** No hay una exigencia general, pero se recomienda la vacuna contra la fiebre amarilla para varias regiones, como partes de la Amazonía y el Pantanal.
 
