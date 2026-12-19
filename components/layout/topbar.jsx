@@ -9,7 +9,7 @@ export function TopBar() {
           <span className="w-1.5 h-1.5 rounded-full bg-gold inline-block mr-2"></span>
           Talk to a Brazil specialist · {SITE.phone}
         </div>
-        <div className="md:hidden">Local experts. Real Brazil.</div>
+        <div className="md:hidden">Brazil experts. Real Brazil.</div>
         <div className="flex items-center gap-4 text-[#e7dfc4]/80">
           <a href="/about" className="hover:text-cream-50">About</a>
           <a href="/contact" className="hover:text-cream-50">Contact</a>
