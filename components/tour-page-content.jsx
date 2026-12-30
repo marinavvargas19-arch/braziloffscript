@@ -134,14 +134,14 @@ export default function TourPageContent({ tour, cat, dayPlanBase, locale = "en" 
                 "Todos los traslados privados y vuelos domésticos dentro de Brasil",
                 "Alojamiento boutique o ecolujo seleccionado",
                 "Guías locales privados para todas las excursiones",
-                "Asistencia local 24 horas durante el viaje",
+                "Asistencia 24/7 durante el viaje",
                 "Desayuno diario",
                 "Experiencias seleccionadas y reservadas con antelación",
               ] : [
                 "All private transfers and domestic flights within Brazil",
                 "Hand-picked boutique or eco-luxury accommodation",
                 "Private local guides for every excursion",
-                "24/7 in-country support during your trip",
+                "24/7 support during your trip",
                 "Daily breakfast",
                 "Curated experiences booked in advance",
               ]).map(x => (

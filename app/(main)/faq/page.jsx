@@ -23,7 +23,7 @@ export default function FaqPage() {
         <Container className="grid md:grid-cols-12 gap-10">
           <div className="md:col-span-4">
             <h3 className="font-serif text-[22px] text-ink">Still have questions?</h3>
-            <p className="mt-3 text-ink-soft text-[15px] leading-relaxed">There&apos;s a real human at the other end. We answer everything within one business day — usually the same hour.</p>
+            <p className="mt-3 text-ink-soft text-[15px] leading-relaxed">There&apos;s a real human at the other end. We answer everything within one business day.</p>
             <div className="mt-6 space-y-3">
               <Button href="/contact" className="w-full justify-center">Send us a message</Button>
               <a href={`https://wa.me/${SITE.whatsapp}`} target="_blank" rel="noreferrer" className="w-full inline-flex items-center justify-center gap-2 rounded-full bg-[#25D366] hover:bg-[#1ebe5d] text-white font-semibold py-3 transition">WhatsApp us</a>

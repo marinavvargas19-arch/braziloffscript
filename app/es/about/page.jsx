@@ -18,7 +18,7 @@ const STEPS = [
   ["03", "Diseñamos una propuesta", "En un máximo de 48 horas recibirás una propuesta personalizada con alojamientos, traslados, experiencias y costes, sin compromiso.", Compass],
   ["04", "La perfeccionamos contigo", "Hacemos todas las revisiones necesarias hasta que encaje contigo: cambiamos días, alojamientos y experiencias a tu ritmo.", Heart],
   ["05", "Confirma y relájate", "Confirma el viaje mediante un enlace de pago seguro. Reservamos cada detalle, te enviamos la documentación final y seguimos a tu lado.", Shield],
-  ["06", "Viaja con asistencia completa", "Tendrás asistencia local las 24 horas durante el viaje. Si cambia el tiempo o los planes, nosotros nos ocupamos.", Phone],
+  ["06", "Viaja con asistencia completa", "Durante el viaje, puedes contactarnos 24/7 si necesitas ayuda. Si cambia el tiempo o los planes, nosotros nos ocupamos.", Phone],
 ];
 
 const DIFFERENCES = [

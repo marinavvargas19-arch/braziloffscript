@@ -268,7 +268,7 @@ export default function BookingPanel({ tour, locale = "en" }) {
 
             <div className="mt-6 pt-6 border-t border-line">
               <div className="font-serif text-[21px] text-ink">{es ? "Tus datos de contacto" : "Your contact details"}</div>
-              <p className="mt-1 text-[13px] leading-relaxed text-ink-soft">{es ? "Una experta en Brasil te responderá en un máximo de 48 horas." : "A Brazil expert will reply within 48 hours."}</p>
+              <p className="mt-1 text-[13px] leading-relaxed text-ink-soft">{es ? "Una experta en Brasil te responderá en un día hábil." : "A Brazil expert will reply within one business day."}</p>
             </div>
 
             <label className="block text-[11px] tracking-[.14em] uppercase text-muted font-bold mt-4 mb-2">
@@ -366,7 +366,7 @@ export default function BookingPanel({ tour, locale = "en" }) {
             </a>
 
             <p className="mt-4 text-[12px] text-muted text-center leading-relaxed">
-              {es ? "Viajes a medida · Respuesta en 48 horas · Diseñados por expertas en Brasil" : "Tailor-made journeys · Reply within 48 hours · Designed by Brazil experts"}
+              {es ? "Viajes a medida · Respuesta en un día hábil · Diseñados por expertas en Brasil" : "Tailor-made journeys · Reply within one business day · Designed by Brazil experts"}
             </p>
 
             <div className="mt-5 pt-5 border-t border-line flex justify-between gap-3 text-[12px] text-muted">

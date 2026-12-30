@@ -15,7 +15,7 @@ const HOW_STEPS = [
   { n: "03", t: "We design a draft",       d: "Within 48 hours, your expert sends a personalized proposal — accommodations, transfers, experiences, costs. Transparent, no obligation.",                                      icon: Compass  },
   { n: "04", t: "Refine it together",      d: "Unlimited revisions until it feels right. Move days, swap stays, add or remove experiences — we iterate as long as you need.",                                                 icon: Heart    },
   { n: "05", t: "Pay & relax",             d: "Confirm with a deposit through a secure payment link. We book and confirm everything, send your final document, and stay on call.",                                            icon: Shield   },
-  { n: "06", t: "Travel, fully supported", d: "24/7 in-country contact during your trip. Things change, weather happens, plans flex. We handle it — you keep traveling.",                                                    icon: Phone    },
+  { n: "06", t: "Travel, fully supported", d: "During your trip, you can reach us 24/7 if you need help. Things change, weather happens, plans flex. We handle it — you keep traveling.",                                                    icon: Phone    },
 ];
 
 const GALLERY = [

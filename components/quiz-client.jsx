@@ -250,11 +250,11 @@ export default function QuizClient({ locale = "en" }) {
                 {(es ? [
                   { n:"01", t:"Revisamos personalmente tus respuestas" },
                   { n:"02", t:"Preparamos una propuesta a medida" },
-                  { n:"03", t:"Te respondemos en un máximo de 48 horas" },
+                  { n:"03", t:"Te respondemos en un día hábil" },
                 ] : [
                   { n:"01", t:"We review your answers by hand" },
                   { n:"02", t:"We craft a tailored proposal" },
-                  { n:"03", t:"You hear from us within 48 hours" },
+                  { n:"03", t:"You hear from us within one business day" },
                 ]).map(it => (
                   <div key={it.n} className="rounded-xl border border-line bg-paper p-4">
                     <div className="font-serif text-[22px] text-leaf-d">{it.n}</div>

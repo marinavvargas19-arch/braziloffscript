@@ -51,7 +51,7 @@ export default function ContactClient({ locale = "en", leadOrigin = "contact-pag
         <Container className="py-12">
           <div className="text-[11px] tracking-[.22em] uppercase font-semibold text-terra mb-3">{humanFlow ? (es ? "Habla con una experta en Brasil" : "Talk to a Brazil expert") : (es ? "Contacta con nosotros" : "Get in touch")}</div>
           <h1 className="font-serif text-[clamp(34px,4.5vw,56px)] leading-tight text-ink max-w-3xl">{humanFlow ? (es ? "Cuéntanos cómo imaginas tu viaje." : <>Tell us how you&apos;re imagining your trip.</>) : (es ? "Cuéntanos qué estás imaginando." : <>Tell us what you&apos;re imagining.</>)}</h1>
-          <p className="mt-4 text-ink-soft text-[17px] max-w-2xl leading-relaxed">{es ? "Una experta en Brasil te responderá en un máximo de 48 horas, normalmente el mismo día laborable. Sin llamadas comerciales ni compromiso." : "A real Brazilian destination expert replies within 48 hours — usually the same business day. No newsletters, no sales calls, no obligation."}</p>
+          <p className="mt-4 text-ink-soft text-[17px] max-w-2xl leading-relaxed">{es ? "Una experta en Brasil te responderá en un día hábil. Sin llamadas comerciales ni compromiso." : "A real Brazilian destination expert replies within one business day. No newsletters, no sales calls, no obligation."}</p>
         </Container>
       </section>
 
@@ -62,7 +62,7 @@ export default function ContactClient({ locale = "en", leadOrigin = "contact-pag
               <div className="bg-paper border border-line rounded-2xl p-10 text-center">
                 <div className="w-14 h-14 rounded-full bg-leaf text-cream-50 flex items-center justify-center mx-auto mb-5"><Check size={28}/></div>
                 <h2 className="font-serif text-[28px] text-ink">{es ? "Mensaje recibido." : "Message received."}</h2>
-                <p className="mt-3 text-ink-soft max-w-md mx-auto">{es ? `Nos pondremos en contacto contigo en un máximo de 48 horas${data.email ? ` en ${data.email}` : ""}.` : <>We&apos;ll be in touch within 48 hours{data.email?` at ${data.email}`:""}.</>}</p>
+                <p className="mt-3 text-ink-soft max-w-md mx-auto">{es ? `Nos pondremos en contacto contigo en un día hábil${data.email ? ` en ${data.email}` : ""}.` : <>We&apos;ll be in touch within one business day{data.email?` at ${data.email}`:""}.</>}</p>
                 <div className="mt-6 flex justify-center gap-3 flex-wrap">
                   <Button variant="ghost" href={href("/journeys")}>{es ? "Explorar viajes" : "Explore journeys"}</Button>
                 </div>
