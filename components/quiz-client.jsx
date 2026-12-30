@@ -11,6 +11,7 @@ import * as EN from "@/lib/data";
 import * as BASE_DATA from "@/lib/data.js";
 import * as ES from "@/lib/data-es";
 import { localePath } from "@/lib/i18n";
+import { useQuizTracking } from "@/lib/quiz-tracking";
 
 function cn(...classes) { return classes.filter(Boolean).join(" "); }
 
@@ -117,6 +118,13 @@ export default function QuizClient({ locale = "en" }) {
   const total = QUIZ_STEPS.length;
   const s = QUIZ_STEPS[step];
   const isLast = step === total - 1;
+  const answer = answers[s.id];
+  const { trackDone } = useQuizTracking({
+    quiz: "journey",
+    step,
+    answered: Array.isArray(answer) ? answer.length > 0 : Boolean(answer),
+    finished: done,
+  });
 
   useEffect(() => {
     try {
@@ -187,6 +195,7 @@ export default function QuizClient({ locale = "en" }) {
       const json = await res.json();
       if (!json.ok) throw new Error(json.error || "Could not send quiz request");
       try { sessionStorage.removeItem("bos-lead-source"); } catch {}
+      trackDone();
       setDone(true);
     } catch (err) {
       setSubmitError(es ? "No hemos podido enviar el formulario. Inténtalo de nuevo o contacta con soporte en hello@braziloffscript.com." : "We couldn't send your quiz yet. Please try again or contact support at hello@braziloffscript.com.");

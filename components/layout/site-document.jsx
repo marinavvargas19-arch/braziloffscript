@@ -1,6 +1,7 @@
 import localFont from "next/font/local";
 import { Analytics } from "@vercel/analytics/next";
 import "@/app/globals.css";
+import { ContactClickTracker } from "@/components/layout/contact-click-tracker";
 import { JsonLd, organizationLd, websiteLd } from "@/lib/seo";
 
 const serif = localFont({
@@ -28,6 +29,7 @@ export function SiteDocument({ lang = "en", children }) {
         <JsonLd data={websiteLd}/>
         {children}
         <Analytics />
+        <ContactClickTracker />
       </body>
     </html>
   );

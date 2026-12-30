@@ -10,6 +10,7 @@ import * as EN from "@/lib/data";
 import * as BASE_DATA from "@/lib/data.js";
 import * as ES from "@/lib/data-es";
 import { localePath } from "@/lib/i18n";
+import { useQuizTracking } from "@/lib/quiz-tracking";
 
 function cn(...classes) { return classes.filter(Boolean).join(" "); }
 
@@ -78,6 +79,14 @@ export default function QuizDiscoveryClient({ locale = "en" }) {
   const q = DISCO_QUESTIONS[step];
   const isLast = step === total - 1;
   const canContinue = answers[q.id] != null;
+  const { trackDone, restart } = useQuizTracking({
+    quiz: "discovery",
+    step,
+    answered: canContinue,
+    ready: hydrated,
+    finished: done,
+    storageKey: "disco-quiz-attempt",
+  });
 
   // Restore from localStorage after hydration
   useEffect(() => {
@@ -103,6 +112,7 @@ export default function QuizDiscoveryClient({ locale = "en" }) {
 
   function select(idx) { setAnswers(a => ({ ...a, [q.id]: idx })); }
   function reset() {
+    restart();
     setAnswers({}); setStep(0); setDone(false);
     try { localStorage.removeItem(LS_KEY); } catch (e) {}
   }
@@ -348,7 +358,7 @@ export default function QuizDiscoveryClient({ locale = "en" }) {
             </button>
             {isLast ? (
               <button
-                onClick={() => canContinue && setDone(true)}
+                onClick={() => { if (canContinue) { trackDone(); setDone(true); } }}
                 disabled={!canContinue}
                 className={cn(
                   "flex-1 inline-flex items-center justify-center gap-2 rounded-full px-5 py-3 font-semibold text-[14px] transition",

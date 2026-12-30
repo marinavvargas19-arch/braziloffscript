@@ -169,6 +169,44 @@ The Analytics dashboard provides:
 
 Tracking is loaded globally from `app/layout.jsx`, so it automatically covers English and Spanish pages, including dynamic destination, tour, journey, and blog routes. No analytics environment variable is required.
 
+### WhatsApp and email clicks
+
+`components/layout/contact-click-tracker.jsx` counts clicks on every WhatsApp and email link and saves them through `/api/contact-click` in the Supabase table `public.contact_clicks` (date, channel, button, page and language; no personal data):
+
+```sql
+create table public.contact_clicks (
+  id bigint generated always as identity primary key,
+  created_at timestamptz not null default now(),
+  channel text not null check (channel in ('whatsapp', 'email')),
+  button text not null,
+  page text not null,
+  locale text not null
+);
+alter table public.contact_clicks enable row level security;
+revoke all on public.contact_clicks from anon, authenticated;
+grant select, insert on public.contact_clicks to service_role;
+```
+
+### Quiz progress
+
+`lib/quiz-tracking.js` counts which question each quiz visit reached and whether it was finished, through `/api/quiz-progress` in the Supabase table `public.quiz_progress` (question number only, no answers):
+
+```sql
+create table public.quiz_progress (
+  id bigint generated always as identity primary key,
+  created_at timestamptz not null default now(),
+  attempt uuid not null,
+  quiz text not null check (quiz in ('journey', 'discovery')),
+  event text not null check (event in ('view', 'answer', 'done')),
+  step smallint not null,
+  locale text not null,
+  unique (attempt, event, step)
+);
+alter table public.quiz_progress enable row level security;
+revoke all on public.quiz_progress from anon, authenticated;
+grant select, insert on public.quiz_progress to service_role;
+```
+
 ## 8. Replacing placeholder photos
 
 Most photos are placeholder Unsplash URLs in `lib/data.js`. When you have real photos:
